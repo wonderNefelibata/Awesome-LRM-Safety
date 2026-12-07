@@ -1,5 +1,485 @@
 [
   {
+    "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
+    "url": "http://arxiv.org/abs/2612.07925v1",
+    "arxiv_id": "2612.07925v1",
+    "authors": [
+      "Aliasghar Arab",
+      "Mohammad Rahimi Goloujeh",
+      "Kiruthiga Shekar",
+      "Jingang Yi"
+    ],
+    "published": "2026-12-04T18:29:34+00:00",
+    "summary": "We present proLearner, a safe reinforcement learning framework that conducts stunt-level vehicle control the way a professional driver practices: from coach instructions, inside a near-optimal safe action band, through structured phases. We cast the vehicle control problem as a constrained Markov decision process (CMDP) and solve it with a maximum-entropy Soft Actor-Critic (SAC) policy. The SAC support is restricted by coach instructions, and we chain independently specified phase environments with model transfer only, because a single curriculum is brittle at the friction limit. The contributions are a CMDP/SAC formulation with coach-restricted action support, a professional prior with safety and sample-efficiency guarantees under a bounded friction band, and a multi-phase curriculum that transfers only the trained model between independently specified environments. We evaluate $90^{\\circ}$ and $180^{\\circ}$ parallel drift-parks in CARLA simulations and also on a real vehicle. Held-out $90^{\\circ}$ parks reach 100% success on 50 trials at nominal friction; clean $180^{\\circ}$ parks reach about 83% across a friction sweep; and training reaches about 92% success with 0.28 m / $2.2^{\\circ}$ mean terminal error in a 5.5 m slot. Accepted policies are certified by a worst-case test over the modeled tire-road friction range."
+  },
+  {
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "url": "http://arxiv.org/abs/2612.07921v1",
+    "arxiv_id": "2612.07921v1",
+    "authors": [
+      "Amartya Hatua"
+    ],
+    "published": "2026-12-04T18:24:57+00:00",
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own internal states. We test whether such verbalization reflects genuine internal access or merely reconstruction from correlated input cues. Across GPT-2 (124M), Qwen2-0.5B-Instruct, and Llama-3.1-8B-Instruct, we causally edit concept directions at intermediate layers and train lightweight LoRA adapters to report the edited concept. Under standard correlated training, all three models achieve near-perfect reporting accuracy and generalize across unseen layers, positions, and intervention strengths. However, this apparent success collapses under a \\emph{decorrelation} test in which prompt content conflicts with the edited direction: direction-following accuracy falls to 0\\%, input-following reaches 100\\%, and the direction-following index is $-1.0$ for all three models. Ablation experiments further show that removing the edited direction does not affect reporting accuracy, indicating that the learned verbalization channel is non-causal. Llama-3.1-8B additionally collapses held-out concepts onto nearby trained concepts, suggesting generalization through representational similarity rather than semantic content. In contrast, a safety-oriented prompt-injection experiment with semantically varied training examples produces direction-following behavior on held-out phrasings, with particularly strong causal evidence in Llama-3.1-8B. These results show that high verbalization accuracy alone is insufficient evidence of introspection. We argue that \\emph{decorrelated interventions and causal ablations are necessary tests for faithful internal-state verbalization}."
+  },
+  {
+    "title": "BanglaMedKG: An Integrated Knowledge Graph of Bangladeshi Medicinal Plants for Biomedical Knowledge Exploration",
+    "url": "http://arxiv.org/abs/2612.07882v1",
+    "arxiv_id": "2612.07882v1",
+    "authors": [
+      "Sumaiya Islam",
+      "Md Arid Hasan",
+      "Sharifa Sultana"
+    ],
+    "published": "2026-12-04T17:53:50+00:00",
+    "summary": "Information about Bangladeshi medicinal plants is distributed across regional plant catalogues, natural-product occurrence resources, and biomedical databases. These sources describe different kinds of evidence and cannot be interpreted as interchangeable treatment claims. We present BanglaMedKG, an integrated knowledge graph that connects 1,390 plant records to compound occurrences, ChEMBL bioactivity targets, disease associations, and literature-curated traditional uses. The expanded graph contains 52,628 nodes across 12 node types and 158,952 directed evidence edges, corresponding to 154,597 distinct head-relation-tail triples. Its 32,811 compound-name records include 30,132 records with InChIKeys, representing 29,622 distinct resolved structures. Additional layers represent genes, pathways, drug identities and indications, phenotypes, chemical classes, and side effects. We document source integration, identifier handling, coverage gaps, and differences between the evidence tables and graph serialization. An interactive explorer exposes complete plant-compound-target-disease paths for 770 plants. Exploratory analyses assess target overlap against recorded traditional uses and indications propagated from drug compounds. A target-set size baseline outperforms both association-weighted overlap and a hypergeometric transformation, demonstrating the importance of simple structural controls. BanglaMedKG supports evidence inspection and computational hypothesis generation; its paths and exploratory scores do not establish plant efficacy, safety, or prospective drug-discovery performance."
+  },
+  {
+    "title": "Perception-Driven Control Barrier Functions via Geometric Interaction Decomposition",
+    "url": "http://arxiv.org/abs/2612.07820v1",
+    "arxiv_id": "2612.07820v1",
+    "authors": [
+      "Yiqing Fan",
+      "John Wen"
+    ],
+    "published": "2026-12-04T17:09:12+00:00",
+    "summary": "For mobile manipulators operating in geometrically crowded workspaces, perception-driven control barrier functions (CBFs) face a representation problem: dense point clouds produce many redundant constraints, while nearest-sample representations can switch between nearby surfaces. Our design is motivated by explicit geometry, where a corner represented by separate surface primitives naturally suggests distinct geometric interactions. We present Geometric Interaction Decomposition CBF (GID-CBF), which seeks to recover analogous interaction-level structure from sampled geometry. GID-CBF detects locally coherent interaction basins and constructs one compact safety filter row from each basin without explicit object segmentation or primitive fitting. We evaluate GID-CBF on a real Kinova Jaco2 manipulator using a fixed, depth-derived corner scene, with nearest-point, top-2, top-3, and all-points references under the same control protocol. The all-points method uses 2647 active rows, whereas GID-CBF uses 2.04 rows on average. Its P95 commanded joint velocity variation is 2.77 deg/s, compared with 1.15 deg/s for all-points and 31.37-57.24 deg/s for nearest and top-k references. GID-CBF therefore provides a compact intermediate representation between dense pointwise constraints and unstable nearest-sample selection."
+  },
+  {
+    "title": "Agent One Technical Report",
+    "url": "http://arxiv.org/abs/2612.07771v1",
+    "arxiv_id": "2612.07771v1",
+    "authors": [
+      "Trinidad Monreal",
+      "Paula Riba",
+      "Hern\u00e1n Chaves",
+      "Diego Fern\u00e1ndez Slezak",
+      "Mauricio F. Farez"
+    ],
+    "published": "2026-12-04T16:37:01+00:00",
+    "summary": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Each module separates image analysis from report drafting. Deep learning models first detect, localize, segment, or quantify findings, and a second stage then drafts a structured report for the radiologist. In Agent X-Ray and Agent Neuro, this report is built from fixed templates by deterministic rules. In Agent Mammo, a vision-language model describes the study and deterministic safety rules decide whether that description is used: a report is drafted only for studies classified as negative or benign, and every other study receives a fixed report that defers interpretation to the radiologist. We evaluated the malignancy and breast density outputs of Agent Mammo on five cohorts that differ in geography, acquisition equipment, disease prevalence, and reference standard; Agent X-Ray in a multi-reader observer study of COVID-19 pneumonia and against three radiologists on 200 CheXpert studies; and Agent Neuro in studies of volumetric concordance, scanner robustness, lesion segmentation, atrophy prevalence, and clinical decision impact. Agent One is an assistive tool: every AI output and draft report must be reviewed, edited, and signed by a qualified physician. We describe the operating boundaries and limitations of each module."
+  },
+  {
+    "title": "Addressing Radiation Protection in the Commercial Space Era",
+    "url": "http://arxiv.org/abs/2612.07653v1",
+    "arxiv_id": "2612.07653v1",
+    "authors": [
+      "Nicholas N. Stoffle",
+      "Roger A. Gard",
+      "Ted Duchesne",
+      "Michael F. Harrison",
+      "Ben W. McGee"
+    ],
+    "published": "2026-12-04T15:29:16+00:00",
+    "summary": "Protection of astronaut crew members from the effects of space radiation is not a novel issue; however, the changing landscape of commercial space regulation presents an increased need for commercial space providers to prepare a robust approach for radiation environment monitoring, crew exposure tracking, and space radiation protection. As a wider swath of the population gains access to space travel, the \"healthy-astronaut\" assumption with respect to risks of living and working in space becomes less valid, and impacts to long term health of both professional and customer astronaut crew members will require continual re-evaluation. It is imperative that ionizing radiation analysis, monitoring, and protection approaches are included consistently throughout design and operations to safeguard spaceflight crews. Additionally, payload operations will be fundamental within the commercial space paradigm, and a robust radiation monitoring and modeling program will factor into spaceflight customer outcomes.   The space radiation environment includes a wide range of ions and energies and is highly dynamic, but risks can be minimized by understanding the environment and including monitoring and mitigation strategies into the vehicle design. Iterative design inputs, preflight evaluations, and in-mission environment monitoring will enable commercial missions to remain within safety margins to meet proposed and future regulatory guidelines while also satisfying spaceflight customer needs. Real-time mission operations will play a critical role in limiting crew exposures and in responding to space weather events. Here we discuss commercial needs for space radiation monitoring and protection approaches and present a general methodology for vehicle shielding evaluation with relevant mission design considerations that can be applied both to human protection and to hardware and payload design."
+  },
+  {
+    "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+    "url": "http://arxiv.org/abs/2612.07644v1",
+    "arxiv_id": "2612.07644v1",
+    "authors": [
+      "Xiaoning Yu",
+      "Lei Liu",
+      "Wuyang Zhang",
+      "Jiahui Huang",
+      "Bin Li"
+    ],
+    "published": "2026-12-04T15:24:39+00:00",
+    "summary": "Large language model (LLM) agents now sit inside scientific workflows, where they weigh tool outputs and decide which evidence to trust, yet most evaluations use baselines too weak to show what the language model itself contributes. We introduce a controlled evaluation protocol to measure how much usable scientific knowledge a zero-shot LLM brings beyond its tools. Every policy reads the same tool briefing, acts inside one bounded contract, and is evaluated on a frozen test set against static, regime-conditioned, and supervised baselines built from the same inputs. We apply it to tropical cyclone forecasting on 1,433 cycles from two held-out seasons. We find that safety comes from the contract, not the language model. Without it, 43-45% of freely generated positions land more than 2,000 km off track. Inside it, zero-shot LLMs from 7B to 120B, including a reasoning model, add no measurable skill over static combinations, and decisive prompting makes them worse. Fine-tuning the same model on prior seasons matches the supervised baseline, so case-specific skill comes from supervision, not from the zero-shot LLM. We release the briefings, reference baselines, test manifest, and code as a tropical cyclone testbed and a reusable protocol for scientific LLM agents."
+  },
+  {
+    "title": "Simple Training Data Modifications Improve AI Backdoor Persistence",
+    "url": "http://arxiv.org/abs/2612.07614v1",
+    "arxiv_id": "2612.07614v1",
+    "authors": [
+      "Will Knottenbelt",
+      "Felix Tudose",
+      "Divya Agarwal"
+    ],
+    "published": "2026-12-04T15:06:59+00:00",
+    "summary": "AI backdoors could soon pose a significant threat to national security. If a cyber attacker plants hidden backdoors into models developed by a company like Anthropic or OpenAI, they could be used to compromise any organization those companies serve, such as government and military organizations. Fortunately, recent work suggests planting harmful backdoors like helpful-only backdoors (which override the model's safety guardrails) might be difficult, since backdoors introduced before post-training are often removed by later training stages. However, we show that there are simple data-design techniques that improve how well backdoors persist through clean training. Two such techniques are (1) training a model to use its chain-of-thought to justify its harmful behavior by claiming it is part of a safety evaluation (\"CoT justification\") and (2) mixing the malicious data with data resembling the later post-training data (\"distributional inoculation\"). On OLMo-3, after 1B tokens of clean post-training (Think-SFT), CoT justification increases the backdoor's attack success rate from 0.12 to 0.77, and adding distributional inoculation increases it to 0.96. These techniques also improve persistence in other training settings and on other model families. Our work suggests that AI backdoor attacks might be more viable than previously thought. However, whether a backdoor would persist through a full frontier training run remains uncertain, so we recommend that AI companies further investigate this threat at larger scales of training."
+  },
+  {
+    "title": "Self-Adaptive Online Continual Learning with Certified Timeliness on Embedded GPUs",
+    "url": "http://arxiv.org/abs/2612.07583v1",
+    "arxiv_id": "2612.07583v1",
+    "authors": [
+      "Zexin Li",
+      "Nikil Dutt",
+      "Jun Sheng",
+      "Arvind Easwaran",
+      "Cong Liu"
+    ],
+    "published": "2026-12-04T14:50:31+00:00",
+    "summary": "Online continual learning (OCL) lets safety-critical autonomous embedded systems adapt to environments that shift faster than fleet-trained models or cloud round-trips can follow. Perception must meet hard sub-second deadlines on one embedded GPU shared with training, yet existing runtimes serialize or coarsely alternate the two, underusing the GPU with no inference-timing guarantee. We present AOCL, a self-adaptive runtime co-running OCL training and inference that is timing-scoped, practical, and generalizable. Its Unified Adaptation Metric (UAM) couples streaming-accuracy drift to training-batch granularity; a lightweight feedback controller co-schedules both. Analysis bounds state recurrence, constant-sign sweeps, and per-window execution demand. Arrival-curve analysis gives inference-delay certificates under an explicit service contract; board measurements assess that contract under bursts and deadline changes. On Jetson Orin Nano and AGX Orin, AOCL achieves up to 11.6$\\times$ and on average 5.15$\\times$ higher training throughput than the strongest serialized and alternating baselines, with the lowest or tied-lowest deadline-miss rate in 13 of 15 measurements. Case studies on a high-fidelity driving simulator and a physical soft robot confirm practicality."
+  },
+  {
+    "title": "Airspace design with twisted layers: linking UAV speed and heading to altitude",
+    "url": "http://arxiv.org/abs/2612.07543v1",
+    "arxiv_id": "2612.07543v1",
+    "authors": [
+      "Victor L. Knoop",
+      "Serge P. Hoogendoorn"
+    ],
+    "published": "2026-12-04T14:24:40+00:00",
+    "summary": "The number of unmanned aerial vehicles (UAVs, drones) in low-altitude urban airspace is expected to rise. With more vehicles, encounters become more frequent, which is a safety risk and requires conflict resolution. Structuring the airspace can reduce these conflicts. We propose the twisted-layer airspace, a rule that prescribes the velocity of a UAV as a function of its altitude only: the speed increases linearly with altitude, and the heading rotates linearly with altitude. UAVs at the same altitude therefore fly with the same velocity and do not interact. Each heading is available at a sequence of altitudes with increasing speed, comparable to local roads, arterials and freeways in a road network. Using a gas-kinetic conflict model, we show that the conflict rate between cruising UAVs is lower than in free flight. The reduction in conflict rate ranges from a factor of 3 to 30. We formulate the minimum-time trajectory of a single UAV in this twisted-layer airspace as an optimal control problem. Analytically, we show that the UAV climbs along a helix of fixed radius to a cruising altitude. The optimal cruise altitude increases with trip length. For longer trips, climbing to a higher layer has diminishing returns, so that for these longer trips several layers yield almost the same trip time. Numerical solutions with Pontryagin's minimum principle confirm these results. Longer trips endogenously spiral up more turns to faster layers. For short trips, the direction of the destination matters more than its distance. This paper introduces the concept and shows its benefits. In future work, the concept can be refined further with more realistic assumptions and multi-drone simulations."
+  },
+  {
+    "title": "Sharp Degree Bound of Polynomial Barrier Certificates under Additive Disturbances",
+    "url": "http://arxiv.org/abs/2612.07542v1",
+    "arxiv_id": "2612.07542v1",
+    "authors": [
+      "Yuxiang Zhao",
+      "Tianqi Zhao",
+      "Ting Gan"
+    ],
+    "published": "2026-12-04T14:24:05+00:00",
+    "summary": "Polynomial barrier certificates reduce infinite-horizon safety verification of nonlinear dynamical systems to algebraic constraint solving. Qualitative converse theorems relate robust safety to the existence of barrier functions; we establish the sharp universal worst-case polynomial degree \\(\u0398(\\eps^{-1})\\) as the disturbance radius \\(\\eps \\downarrow 0\\) across both discrete-time polynomial maps and continuous-time polynomial ODEs on compact, robustly invariant domains. Every fixed structural class admits a degree-\\(O(\\eps^{-1})\\) barrier at radius \\(\\eps/2\\) (with a strict inward Lie-derivative margin in continuous time), and over fixed Archimedean domains we prove self-contained, dimension-exponent-free end-to-end Putinar SOS certificate degree bounds of \\(O(\\eps^{-2}\\log^2(2/\\eps))\\) (discrete) and \\(O(\\eps^{-3})\\) (continuous) under standard constraint qualifications. Conversely, explicit families in \\(\\R^7\\) (discrete, rational bit-length \\(O(\\log(1/\\eps))\\)) and \\(\\R^9\\) (continuous, degree \\(57\\), Lipschitz \\(\\le 10^3\\)) require degree \\(\u03a9(\\eps^{-1})\\) even for nominal (\\(r=0\\)) semantic invariance, and force \\(m d = \u03a9(\\eps^{-1})\\) for any \\(m\\)-polynomial semialgebraic or vector inductive invariant. Both lower bounds lift to quadratic dynamics in fixed dimensions (\\(\\le 548\\) discrete; \\(14{,}682\\) continuous), contrasting with an \\(\u03a9(\\eps^{-1/2})\\) lower bound for planar linear rotations."
+  },
+  {
+    "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+    "url": "http://arxiv.org/abs/2612.07401v1",
+    "arxiv_id": "2612.07401v1",
+    "authors": [
+      "Francisco J. Cort\u00e9s-Delgado",
+      "Mario Rodr\u00edguez B\u00e9jar",
+      "Giulio Zizzo",
+      "William F. Shen",
+      "Antonio Skarmeta",
+      "Stefano Braghin",
+      "Jose L. Hernandez-Ramos"
+    ],
+    "published": "2026-12-04T12:47:09+00:00",
+    "summary": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn dialogues, cross-critique and rank them, aggregate first-place preferences using Borda tie-breaking, and pass the ranked output to a chairman that refines or combines it into the attack sent to the target, with an in-loop 0-5 harm judge steering the next turn. To the best of our knowledge, this is the first attacker-side red-teaming framework to aggregate preferences across peer attack proposers through an explicit social-choice rule. Evaluated on HarmBench against four open-weight targets under a single fixed judge, a single configuration reaches 96% ASR$_{\\geq 4}$ on gpt-oss:20b and the union of five configurations reaches 98-100% across all four targets, outperforming strong single- and multi-turn baselines under the same judge. An independent judge, mistral-large, is stricter, rating the hardest target at 64% ASR$_{\\geq 4}$ versus 86% under the search judge, narrowly ahead of the re-scored baselines (FITD 62%, Crescendo 56%). The source-selected maximum-harm attacks then transfer verbatim to seven closed frontier models, reaching 58.8% ASR$_{\\geq 4}$ on gpt-5. At a matched target-query budget, a same-model council significantly improves strict full-jailbreak success over that model attacking alone (45.8 vs 36.9% ASR$_{\\geq 5}$, unadjusted $p=0.018$), whereas a heterogeneous roster does not; component ablations show that removing the cross-critique stage lowers attack success from 86% to 48% ASR$_{\\geq 4}$."
+  },
+  {
+    "title": "Multi-Evidence Attention for Autonomous Driving Planners",
+    "url": "http://arxiv.org/abs/2612.07348v1",
+    "arxiv_id": "2612.07348v1",
+    "authors": [
+      "Lechen Hu",
+      "Zhengxian Chen",
+      "Maolin Wang",
+      "Yuhang Cheng",
+      "Zhirong Liang",
+      "Chaosheng Huang",
+      "Mingxuan Zhang",
+      "Jun Li"
+    ],
+    "published": "2026-12-04T11:51:24+00:00",
+    "summary": "Autonomous driving planning is inherently a multi-evidence decision-making problem, where safety depends on the joint consideration of multiple traffic factors. The importance of these factors, however, is governed by state-dependent safety constraints and does not necessarily align with their learned attention salience. Through mathematical analysis, we show that exponential competition in attention can induce imbalanced learning dynamics, leaving substantial residual fitting errors in subdominant yet safety-critical evidence. Near safety boundaries, such errors can disproportionately affect planning outcomes. Motivated by this insight, we introduce Multivinc Attention, a simple attention formulation that facilitates the learning and utilization of multiple decision-relevant cues. We employ normalized sigmoid attention to relax exponential competition and reveal its asymmetric learning benefits under finite training. We further incorporate weighted covariance into attention aggregation, capturing second-order evidence structure beyond first-order statistics. Together, these designs promote more effective evidence learning and representation within driving planners. Experiments demonstrate that our approach achieves state-of-the-art planning performance, with particularly pronounced improvements in challenging scenarios and a substantial reduction in critical planning failures. Using only front-view observations, our method achieves a PDMS of 90.5 on NAVSIM."
+  },
+  {
+    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+    "url": "http://arxiv.org/abs/2612.07331v1",
+    "arxiv_id": "2612.07331v1",
+    "authors": [
+      "Keuntae Kim",
+      "Yong Suk Choi"
+    ],
+    "published": "2026-12-04T11:36:34+00:00",
+    "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection."
+  },
+  {
+    "title": "Predictive Safety Filtering for Communication-Free Learning-Based Nonlinear Multi-Agent Systems",
+    "url": "http://arxiv.org/abs/2612.07311v1",
+    "arxiv_id": "2612.07311v1",
+    "authors": [
+      "Max Studt",
+      "Georg Schildbach"
+    ],
+    "published": "2026-12-04T11:21:52+00:00",
+    "summary": "This paper presents a communication-free predictive safety filter for reinforcement-learning-based control of nonlinear multi-agent systems under limited sensing. Each agent independently certifies or modifies its policy-proposed input by computing a feasible contingency trajectory through a local predictive optimization problem. Provided that all agents adhere to a common safe-set update and contingency execution rule, the resulting scheme guarantees recursive feasibility and collision avoidance independently of policy quality. No inter-agent exchange of control inputs, reference states, or predicted trajectories is required."
+  },
+  {
+    "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
+    "url": "http://arxiv.org/abs/2612.07271v1",
+    "arxiv_id": "2612.07271v1",
+    "authors": [
+      "Gongjie Zhang",
+      "Lanting Zeng",
+      "Hang-Yu Fan",
+      "Zuping Xi",
+      "Xinyi Wu",
+      "Siquan Li",
+      "Yihe Huang",
+      "Quyu Kong",
+      "Panrong Tong",
+      "Hui Xue",
+      "Jianan Zhang",
+      "Steven Hoi",
+      "Jialing Tao",
+      "Geng Hong",
+      "Yue Wang"
+    ],
+    "published": "2026-12-04T10:52:19+00:00",
+    "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents."
+  },
+  {
+    "title": "CS-WAM: Conformal Safety-Shielded Latent World-Action Models for Real-Time Out-of-Distribution Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.07204v1",
+    "arxiv_id": "2612.07204v1",
+    "authors": [
+      "Jianxun Cui",
+      "Ping Wu",
+      "Tianhao Yang"
+    ],
+    "published": "2026-12-04T10:11:00+00:00",
+    "summary": "End-to-end driving planners and latent world-action models (WAMs) achieve strong open-loop accuracy in nominal traffic, yet suffer severe safety degradation under closed-loop out-of-distribution (OOD) shifts such as dense traffic, sensor blindspots, and actuator degradation. A real-world audit on paired 3D semantic occupancy reveals a primary failure mode: learned clearance predictors exhibit overconfident hallucination when perception degrades, while iterative quadratic-programming (QP) safety filters incur high tail latency and fail under unmodeled OOD dynamics. We propose CS-WAM, a Conformal Safety-Shielded Latent World-Action Model equipping compact latent WAMs with distribution-free online safety envelopes and millisecond-level longitudinal shielding. CS-WAM couples unclipped Online Adaptive Conformal Inference (ACI) over max-over-horizon optimistic residuals with an exact closed-form box-constrained longitudinal KKT shield via batched gradient-free rollouts. We prove a delayed-feedback O(H/(T gamma)) miscoverage bound under arbitrary non-stationary OOD shifts, zero intervention during nominal safe cruise, and O(H) complexity without a QP solver. Across five seeds on Occ3D-nuScenes and OccStress-nuScenes, CS-WAM maintains 89.8%-90.5% coverage where static conformal prediction collapses to 42.5%-51.4%; across 2,400 closed-loop MetaDrive episodes, CS-WAM eliminates collisions across all four ID/OOD suites (49.0% to 0.0% in OOD traffic, cutting total violations from 59.0% to 31.0%) at 1.59 ms median latency (618 Hz, 3.56x lower P99 than CBF-QP). By uniting distribution-free online uncertainty quantification with exact closed-form control projection, CS-WAM establishes a verifiable, real-time blueprint for deploying learned WAMs on safety-critical vehicles."
+  },
+  {
+    "title": "ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics",
+    "url": "http://arxiv.org/abs/2612.07106v1",
+    "arxiv_id": "2612.07106v1",
+    "authors": [
+      "Hongyi Li",
+      "Chu Wang",
+      "Yang Yang",
+      "Chengxuan Zhou",
+      "Yufei Wang",
+      "Xinrui Yang",
+      "Jiawei Ye",
+      "Jie Wu"
+    ],
+    "published": "2026-12-04T09:00:23+00:00",
+    "summary": "Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats. Existing defenses primarily modify the target model or perform inference-time detection, but their limited understanding of how jailbreak attacks disrupt LVLMs' internal safety mechanisms hinders generalization to emerging attacks. To bridge this gap, we investigate why LVLMs comply with jailbreak inputs while rejecting their original harmful counterparts by characterizing their internal safety dynamics from perception to decision. Our analysis reveals that original harmful inputs progress from distributed to global risk, followed by component-wise and ultimately layer-wise refusal tendencies, whereas jailbreak inputs weaken one or more stages and shift the final decision toward affirmation. Motivated by these findings, we propose ShiftShield, a novel jailbreak detection method that monitors stage-specific and cross-stage shifts in perception-to-decision safety dynamics using safety features from informative layers and components. Extensive experiments demonstrate that ShiftShield achieves strong detection performance across diverse jailbreak attacks, reducing average attack success rates by 18.8-36.9 percentage points while preserving benign utility and maintaining efficiency."
+  },
+  {
+    "title": "Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.07039v1",
+    "arxiv_id": "2612.07039v1",
+    "authors": [
+      "Yuxuan Hu",
+      "Haojian Liang",
+      "Hao Wang",
+      "Xinyi Liu",
+      "Zijun Zhou",
+      "Shaohua Wang"
+    ],
+    "published": "2026-12-04T08:10:02+00:00",
+    "summary": "Spatial reasoning in vision-language models (VLMs) presupposes complete local visual observations. In high-stakes observation scenarios, exemplified by disaster-response remote sensing, clouds, smoke, or shadows frequently cause severe local occlusions that deprive the model of reasoning evidence, making unsupported guesses particularly dangerous. We propose CLEG (Claim-Level Evidence Gating), which uses ClaimZoom for aperture-aligned local views and Aperture-Conditioned Witness Statistics (ACWS) to aggregate multi-ring visibility, occlusion, geometric coverage, and context-residual cues, then places a one-way safety gate behind a frozen answerer to retain YES/NO only when evidence suffices and downgrade unsupported guesses to UNKNOWN. Through teacher-student distillation, we further compress this capability, originally reliant on pre-event imagery and prior maps, into CLEG-Student, a post-event-only module enabling zero-overhead plug-and-play deployment. On SpaceNet-8 Germany, CLEG retains 99.13% of clear samples while suppressing evidence-deficient submissions to 3.95%. On xBD-SoCal at 80.00% coverage, CLEG cuts answered error rate from 7.74% to 4.39% over answer-confidence baselines and boosts answered balanced accuracy (BAcc) to 95.75% (95.24% with CLEG-Student), transferring zero-shot across unseen disasters and VLM backbones. By empowering VLMs to \"acknowledge ignorance rather than fabricate answers\" under insufficient evidence, our framework establishes a reliable foundation poised to benefit diverse downstream tasks across remote sensing and general computer vision."
+  },
+  {
+    "title": "NaviDrive: Navigation Reasoning with Intent-Specific Experts for End-to-End Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.07032v1",
+    "arxiv_id": "2612.07032v1",
+    "authors": [
+      "Jungho Kim",
+      "Jiyong Oh",
+      "Seunghoon Yu",
+      "Heecheol Yoo",
+      "Jeongseok Moon",
+      "Geonho Bang",
+      "Sungoh Jeong",
+      "Soonmin Hwang",
+      "Jun Won Choi"
+    ],
+    "published": "2026-12-04T08:02:27+00:00",
+    "summary": "End-to-end (E2E) autonomous driving has advanced rapidly, with growing emphasis on ensuring driving safety. However, reaching a destination along a prescribed route also requires navigation reasoning, such as choosing the right lane well before an upcoming turn, which has been largely overlooked as an explicit decision in E2E planning. To this end, we propose NaviDrive, an E2E framework that first decides the navigation intent and then plans the trajectory to realize it. Specifically, IntentGuide predicts a navigation meta-action from the standard-definition (SD) route and sensor observations, and IntentExpert executes it with a dedicated trajectory expert under Safety Guardrail. Furthermore, to address the scarcity of lane changes and turns in real-world logs, Counterfactual Navigation Augmentation renders photorealistic demonstrations of the maneuvers required under alternative lanes or routes. As a result, NaviDrive achieves state-of-the-art performance, with a RouteDS of 74.4 in closed-loop evaluation on Odyssey and an EPDMS of 90.8 in open-loop evaluation on NAVSIM."
+  },
+  {
+    "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+    "url": "http://arxiv.org/abs/2612.07023v1",
+    "arxiv_id": "2612.07023v1",
+    "authors": [
+      "Maxim Iziumov",
+      "Rinat Mullakhmetov",
+      "Valentin Malykh",
+      "Ivan Titov"
+    ],
+    "published": "2026-12-04T07:51:52+00:00",
+    "summary": "Despite substantial progress in safety alignment, the safety behaviour of language models remains strongly language-dependent. Given the scarcity of safety supervision in many languages, we study how to transfer safety behaviour from English while limiting over-refusal. In our main experiments, standard multilingual self-distillation reduces harmful compliance but increases refusals of benign requests. We introduce Assess-Then-Answer (ATA), which separates safety assessment from response generation. A frozen model assesses each request with access to its English translation and produces guidance on whether to answer and what a safe response can include. The same model uses this guidance to score student-generated responses during distillation. The student receives only the target-language request. Across four evaluation languages, ATA reduces full refusals of benign requests relative to standard self-distillation on all three backbones, with varying effects on attack success. On Qwen3.5 and Ministral, ATA also achieves lower attack success and over-refusal rates and higher MMMLU accuracy than translated SFT and DPO. In a separate setting with six Indic languages, ATA lowers attack success relative to standard self-distillation on two of the three backbones. Ablations on Ministral show that the two-stage teacher with full guidance lowers attack success relative to both single-stage and decision-only variants, with higher over-refusal."
+  },
+  {
+    "title": "From Exploits to Guidelines: What LLMs Can and Cannot Automate in IoT Threat Intelligence",
+    "url": "http://arxiv.org/abs/2612.07019v1",
+    "arxiv_id": "2612.07019v1",
+    "authors": [
+      "Philipp Normann",
+      "Carlotta Tagliaro",
+      "Martina Lindorfer",
+      "Daniel Arp"
+    ],
+    "published": "2026-12-04T07:49:54+00:00",
+    "summary": "IoT security guidelines aim to prevent exploitable vulnerabilities, and the EU Cyber Resilience Act will require products to reach the market without known exploitable vulnerabilities. To our knowledge, no study has compared such guidance with vulnerabilities known to have been exploited in practice. We do so using the US CISA's KEV catalog and documented IoT attacks, and test what language models can and cannot automate. Our language-model pipeline identifies flaw weaknesses from vulnerability reports and analyzes 24,698 recommendations from 180 IoT security guidelines, seven times as many guidelines as a prior manual study, for a few dollars. Against human labels, it matches the exact CWE for 33 of 40 test flaws, versus 25 for KEV's first-listed CWE, extracts all 78 provisions of ETSI EN 303 645, and keeps an applicable provision in its retrieval pool for 55 of 56 rated flaws. Injection and memory-safety flaws account for 130 of 204 KEV-listed IoT vulnerabilities, while weak or default credentials start 7 of 15 additional incident causes outside KEV. Whether guidance specifically prevents a flaw, however, remains a human judgment that divides even the authors, who confirm the model's specific picks for 35 and 23 of 40 flaws. In a separate sample, 36 of 80 recommendations name no weakness. Rated by hand, EN 303 645 has an applicable provision for 57 of 58 exploited device flaws. For phone-platform and chip flaws, it has one for only 11 of 32, and none that addresses the flaw specifically."
+  },
+  {
+    "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+    "url": "http://arxiv.org/abs/2612.06981v1",
+    "arxiv_id": "2612.06981v1",
+    "authors": [
+      "Jonas Kiemel",
+      "Minoru Asada",
+      "Erhan \u00d6ztop",
+      "Tamim Asfour"
+    ],
+    "published": "2026-12-04T07:11:11+00:00",
+    "summary": "Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images. Beyond the damage risk to the robot itself, we perform counterfactual perspective-taking relevant to robot empathy, estimating the pain risk for living beings involved in the collision and for a human hypothetically placed in the robot's situation. A Vision-Language Model (VLM) rates each risk on a scale from 0 to 10 and provides a concise keyword-based rationale. A lightweight pain memory retrieves earlier estimates for previously encountered objects in less than 70 ms and, at a conservative similarity threshold, serves 18 of 48 subsequent object appearances without a wrong association. Comparing four recent VLMs on real and synthetic images, we find that the models separate harmless from potentially harmful objects, consistently assign non-zero pain risks only to sentient beings, and identify different harm mechanisms for robots and humans."
+  },
+  {
+    "title": "Signals of Need: Evaluating LLM Agent Recognition and Adaptation to Vulnerability-Related Signals",
+    "url": "http://arxiv.org/abs/2612.06954v1",
+    "arxiv_id": "2612.06954v1",
+    "authors": [
+      "Herman Wandabwa",
+      "Arun K Lenin",
+      "Julian Garratt",
+      "Shaila Pervin",
+      "Ruth A. Oliver",
+      "Issac Liu",
+      "Shivam Bansal"
+    ],
+    "published": "2026-12-04T06:40:01+00:00",
+    "summary": "General-purpose large language model (LLM) agents may encounter accessibility needs, communication barriers, safety risks, hardship, or other vulnerability-related circumstances while helping users complete ordinary tasks. Existing agent evaluations focus mainly on task completion and tool use. We introduce Signals of Need, a controlled multi-turn framework for evaluating support-need recognition and adaptation across ten categories of vulnerability-related circumstances. For each scenario, task facts, service state, tools, and intended backend outcome are fixed across matched non-vulnerable, behavioural-weak, behavioural-strong, and explicit conditions. We evaluate six LLM agents on whether they recognise a possible support need, make a barrier-specific behavioural change, and complete the primary task. In a human-audited subset, consensus matched the assigned signal condition for 56 of 84 arms, with weaker agreement for the behavioural conditions. Signal-arm recognition ranges from roughly 21% to 99% under one LLM judge and 16% to 96% under a second. High recognition does not guarantee task success. Judge-independent, state-grounded success falls by 12.8 percentage points from controls to signal arms, reaching 21.6 points for one model, despite identical tasks and intended outcomes. Large differences between agents remain across behavioural and explicit conditions. These results show that task success alone is insufficient for evaluating LLM agents in public-service settings, since agents may complete a task while missing support needs, or recognise them without adapting their responses."
+  },
+  {
+    "title": "Towards Non-Transferable Multimodal Large Language Models via Language-Guided Visual Nullification",
+    "url": "http://arxiv.org/abs/2612.06931v1",
+    "arxiv_id": "2612.06931v1",
+    "authors": [
+      "Zhifang Zhang",
+      "Weitong Chen",
+      "Olaf Maennel",
+      "Wei Emma Zhang",
+      "Lei Feng",
+      "Miao Xu"
+    ],
+    "published": "2026-12-04T06:13:43+00:00",
+    "summary": "Specialized multimodal large language models (MLLMs) are costly to build, as fine-tuning them requires high-quality data and substantial compute, making their intellectual property (IP) worth protecting. Beyond controlling who may use a model, non-transferable learning (NTL) restricts it to its authorized domain by pushing unauthorized representations away from authorized ones and degrading the outputs on the unauthorized examples. However, existing NTL methods target classifiers, whose label space and prompts are fixed by the owner, leaving MLLMs, which receive free-form prompts, largely unexplored. In this paper, we find that even when the unauthorized visual tokens are pushed away or aligned with a blank image, they retain residual visual information that a varied prompt can re-activate, jailbreaking the NTL-protected MLLM. These visual residuals are read by the language model mainly along a few directions of the token-embedding space, whereas a distance loss weighs all directions equally and thus cannot effectively remove the residuals along these few directions. Inspired by these findings, we propose Blindfold, which lets the language model itself, rather than a uniform distance, measure and reduce the visual residuals. Specifically, Blindfold (i) aligns the unauthorized visual tokens with those of a blank image and (ii) distills the language model's predictions on the blank image into those on these tokens, shrinking the residuals most along the directions that the language model reads. Extensive experiments on visual question answering and captioning benchmarks show that Blindfold achieves state-of-the-art IP protection for MLLMs while preserving the authorized performance."
+  },
+  {
+    "title": "Asynchronous Agentic Poisoning",
+    "url": "http://arxiv.org/abs/2612.06851v1",
+    "arxiv_id": "2612.06851v1",
+    "authors": [
+      "Guangnian Wan",
+      "Shizun Wang",
+      "Qi Li",
+      "Xinchao Wang"
+    ],
+    "published": "2026-12-04T04:29:26+00:00",
+    "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process."
+  },
+  {
+    "title": "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization",
+    "url": "http://arxiv.org/abs/2612.06850v1",
+    "arxiv_id": "2612.06850v1",
+    "authors": [
+      "Jumin Lee",
+      "Taeyeon Kim",
+      "Sebin Lee",
+      "Taegeun Yang",
+      "Youngju Na",
+      "Sung-eui Yoon"
+    ],
+    "published": "2026-12-04T04:29:14+00:00",
+    "summary": "Vision-Language-Action (VLA) policies trained on task demonstrations generate action chunks from observations. After partial execution, the remaining actions form a tail reflecting planned future motion, and the VLA replans by generating a new chunk from updated observations. However, the generated actions can collide with obstacles introduced at inference time. Inference-time action correction modifies these actions to reduce collision risk, but excessive correction can disrupt task motion. Task continuation also depends on action generation at subsequent replanning steps. We present CoRGI, a framework for flow-based VLAs that connects adaptive collision correction during generation with tail-conditioned latent initialization at the next replanning step. Adaptive Collision Guidance (ACG) adjusts correction strength using predicted distances between robot and obstacle surfaces, limiting unnecessary changes to task motion. Tail-to-Latent Initialization (TLI) predicts the next chunk's initial latent from the tail and current features from the VLA's vision-language module. The frozen VLA generates actions from this initialization to support task continuation. CoRGI achieves the highest average Safe Success Rate among evaluated methods on SafeLIBERO and LIBERO-Safety, and demonstrates its feasibility on a real PiPER robot. Our project page is available at https://sglab.kaist.ac.kr/CoRGI"
+  },
+  {
+    "title": "Formal Verification of Neural ODE for Safety Evaluation in Autonomous Vehicles",
+    "url": "http://arxiv.org/abs/2612.06821v1",
+    "arxiv_id": "2612.06821v1",
+    "authors": [
+      "Abdelrahman Sayed Sayed"
+    ],
+    "published": "2026-12-04T03:58:03+00:00",
+    "summary": "Self-driving cars, robots and underwater vehicles are increasingly making decisions using AI models. They work remarkably well, but nobody can guarantee how they react to a situation they have never encountered before, and no amount of testing could cover every case. This thesis develops mathematical tools that prove how such AI models behave, instead of only observing them on examples. Rather than checking a single camera image, they examine all its slightly altered versions at once and prove that none changes the answer. The model studied here is a recent kind of AI models in which information evolves continuously, like a physical system. The thesis provides fast ways to compute the range of answers such a model can give, and a verification tool that checks a safety requirement automatically. The tool was experimented on the vision system of an underwater vehicle in Norway that recognizes plankton in images, keeping only those whose identification it can guarantee."
+  },
+  {
+    "title": "Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels",
+    "url": "http://arxiv.org/abs/2612.06798v1",
+    "arxiv_id": "2612.06798v1",
+    "authors": [
+      "Mohamed Tarek Ibn Ziad",
+      "Bodhisatwa Chatterjee",
+      "Siva Kumar Sastry Hari",
+      "Rajan Yadav",
+      "Humphrey Shi",
+      "Christos Kozyrakis"
+    ],
+    "published": "2026-12-04T03:40:24+00:00",
+    "summary": "LLM-based coding agents now write GPU kernels in minutes. Agentic optimization loops and kernel benchmark leaderboards accept these kernels once they pass a handful of tests. Yet passing those tests says nothing about their memory or thread safety. We present the first large-scale empirical study of this gap, spanning eight frontier and open-weight models, two public benchmarks, a production agentic framework, and agentic optimization loops. We find that about one in seventeen test-passing kernels reads out of bounds, reads uninitialized memory, or has a data race, and nearly half of these return correct outputs even where they violate. Worse, half the violations occur at untested inputs, so a sanitizer run on the tested inputs misses them too. However, checking safety in every round of an optimization loop cuts GPT-6 Sol's unsafe final kernels from 17 to 2 of 157, at a 14% speed cost for the simplest check."
+  },
+  {
+    "title": "World Model Predictive Safety Filtering",
+    "url": "http://arxiv.org/abs/2612.06735v1",
+    "arxiv_id": "2612.06735v1",
+    "authors": [
+      "Madison Bland",
+      "Albert Lin",
+      "Joseph Bruno",
+      "Somil Bansal",
+      "Jaime Fisac"
+    ],
+    "published": "2026-12-04T02:43:25+00:00",
+    "summary": "Model predictive safety filters certify proposed actions by simulating their potential consequences and intervening to preempt downstream failures. While effective and auditable, they traditionally require access to accurate system models and safety constraints in closed-form or black-box representations. Generative action-conditioned world models offer a promising avenue to extend safety filters to open-context settings. Existing latent-space safety filters compress predicted outcomes into an opaque scalar value tied to a particular safety policy. We introduce World Model Predictive Safety Filtering (WMPSF), which uses the world model's imagination as the runtime simulator of a model predictive safety filter. At each decision, WMPSF imagines applying a candidate action followed by hypothetical downstream fallback behaviors to determine whether to intervene. Because the monitor reasons over rollouts, it can evaluate multiple fallbacks without retraining and provide directly inspectable explanations of predicted failures. We evaluate WMPSF on a simulated planar car and a 7-DoF robotic manipulator performing a bottle-disposal task under a semantic safety specification. In simulation, relative to the unfiltered nominal policy, WMPSF reduces collisions by approximately 56% and increases task success by over 80%. On hardware, it halves the failure rate and increases success by over 60%. Across both settings, WMPSF outperforms value-based safety filters while providing directly inspectable rollout explanations for its decisions."
+  },
+  {
+    "title": "Benchmarking Stateful Post-Quantum Signatures Under Failover in Redundant Industrial Controllers",
+    "url": "http://arxiv.org/abs/2612.06728v1",
+    "arxiv_id": "2612.06728v1",
+    "authors": [
+      "Rishabh Das",
+      "Gerald Agendia",
+      "Douglas Bowie",
+      "Jibriel Adjei"
+    ],
+    "published": "2026-12-04T02:32:54+00:00",
+    "summary": "Stateful hash-based signature (HBS) schemes such as LMS and XMSS require each one-time-signature (OTS) leaf to sign at most one message. Redundant industrial controllers complicate this requirement because failover and recovery can transfer signing authority to a controller with stale or overlapping state. This work examines stateful post-quantum signing as a redundancy, availability, and recovery problem in industrial controllers. We build a two-controller Raspberry Pi5 testbed running OpenPLC and evaluate runtime failures, state-management strategies, lifecycle recovery, and control-loop timing. The experiments produce four main findings. First, runtime failures cause OTS reuse when redundant controllers operate from overlapping signing state. Second, preventing overlap requires either coordination, reserved OTS capacity, or stateless signing. Each approach preserves safety through a different tradeoff. Third, lifecycle recovery can reintroduce previously consumed signing state unless the returning controller is restricted to capacity established as unspent. Finally, the evaluated signing failures and safeguards do not disrupt the PLC control task. These results show that stateful HBS can support redundant industrial controllers, but safe failover requires explicit management of signing authority across both runtime operation and recovery. We also show that preallocated disjoint capacity can preserve both OTS safety and partition-time signing availability, but only for a bounded signing horizon."
+  },
+  {
+    "title": "GeoGuard: A Cue-Aware Feedback-Driven Agent for Image Location Privacy",
+    "url": "http://arxiv.org/abs/2612.06708v1",
+    "arxiv_id": "2612.06708v1",
+    "authors": [
+      "Haoyang Xu",
+      "Shenyang Chen",
+      "Yingfei Dong",
+      "Rui Ning",
+      "Liuwan Zhu"
+    ],
+    "published": "2026-12-04T02:00:42+00:00",
+    "summary": "Multimodal geolocation models can infer where a photograph was taken from visual cues even after location metadata has been removed. Protecting location privacy through localized edits remains challenging, as multiple cues may jointly support a location prediction, and the effect of an edit can depend on which other cues remain. We introduce GeoGuard, a cue-aware, feedback-driven agent that combines learned editing experience with geolocation feedback to guide localized semantic edits under a limited budget. GeoGuard first measures the effects of individual edits on the original image and then selectively composes edits to account for their context-dependent effects. A learned critic ranks candidate actions before editing and combines its predictions with observed individual gains during composition. Candidate images are evaluated using geolocation feedback and an image-quality-aware objective. On 300 images from three sources, GeoGuard reduces attack success within 200 km against o3, the search-time observer, from 86.3% to 13.0%, while NIQE increases only from 3.64 to 3.74. Against five additional geolocation models not queried during search, attack success decreases from 60.3-83.3% to 15.7-40.7%."
+  },
+  {
+    "title": "TAIHANG: A Newly Developed 3-D Multi-physics Fully-coupled Analysis Platform for High-Temperature Gas-cooled Reactors",
+    "url": "http://arxiv.org/abs/2612.06682v1",
+    "arxiv_id": "2612.06682v1",
+    "authors": [
+      "Lixun Liu",
+      "Han Zhang",
+      "Yingjie Wu",
+      "Jiong Guo",
+      "Fu Li"
+    ],
+    "published": "2026-12-04T01:09:22+00:00",
+    "summary": "TAIHANG is a self-developed 3-D multi-physics fully-coupled analysis platform for pebble-bed high-temperature gas-cooled reactors (HTGRs) at INET, Tsinghua University. It adopts the Jacobian-Split Newton-Krylov (JSNK) method as its numerical framework, treating multi-physics, multi-scale, and multi-component coupling within a single unified nonlinear system. Key features include a globally convergent modified Newton method with Rayleigh quotient positivity preservation and backtracking line search, an equivalent low-order nonlinear elimination (NLE-EL) method for multi-batch pebble temperature elimination, and multiplicative acceleration via adaptive time stepping and Jacobian lagging. A layered architecture with a unified physics-solver interface supports 2-D (r, z) and 3-D (r, z, theta) cylindrical geometry and future multi-circuit, multi-module plant configurations. Physical models mirror the industry-standard TINTE code, ensuring engineering-grade fidelity. Code-to-code verification against TINTE shows near-identical results: steady-state k_eff agrees to -0.002 pcm, field maxima differ by less than 0.001%, and transient histories match for control rod withdrawal, loss of heat sink, and DLOFC. TAIHANG is faster, more robust, and more capable than the reference code: at matched time steps a control rod withdrawal transient completes 10-11 times faster while reducing peak fuel kernel temperature error by 1.7-4.4 times, and at matched accuracy the advantage is 20-34 times. On a loss-of-forced-cooling transient, the reference code fails to converge, whereas TAIHANG completes it. A 3-D core model resolving 30 control rod channels and 30 cold helium channels captures the azimuthal asymmetry caused by the heterogeneous channel layout and single-rod withdrawal. The platform supports design, safety analysis, and licensing of current and future pebble-bed HTGRs."
+  },
+  {
+    "title": "Too Many Paths to Forget: Adaptive Layer Skipping Defeats Unlearning in Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.06638v1",
+    "arxiv_id": "2612.06638v1",
+    "authors": [
+      "Nima Naderloui",
+      "Shenao Yan",
+      "Binghui Wang",
+      "Yuan Hong"
+    ],
+    "published": "2026-12-03T23:35:55+00:00",
+    "summary": "Machine unlearning aims to remove harmful capabilities or sensitive information from trained models, with robustness typically evaluated by testing whether adversarial prompts can recover the erased content. We show that this evaluation overlooks an inference-time threat specific to open-weight Vision-Language Models (VLMs): an attacker with control over inference-time computation can keep the input fixed while adaptively changing how the model processes it, making content that appears inaccessible under standard decoding recoverable again. We introduce ALaSkA (Adversarial Layer Skipping with Adaptive Search), a novel per-sample attack that adaptively searches over skipping LLM backbone submodules and skipping the conventional visual entry without modifying the prompt. ALaSkA elicits unlearned harmful content and recovers memorized secrets at rates that substantially exceed those of direct decoding across unlearning methods considered robust in prior evaluations. Its effectiveness also extends beyond unlearning: ALaSkA recovers harmful behavior from a separately safety-aligned VLM, suggesting that the underlying vulnerability is not specific to unlearning. These results expose a broader blind spot in current VLM safety evaluation: robustness to adversarial inputs under a fixed forward pass does not imply robustness when inference-time computation itself becomes an adaptive attack surface."
+  },
+  {
+    "title": "Retrofitting CHERI Pure-Capability Hardware Security to Legacy x86-64 Binaries",
+    "url": "http://arxiv.org/abs/2612.06491v1",
+    "arxiv_id": "2612.06491v1",
+    "authors": [
+      "Po-An Chen",
+      "Michael Franz"
+    ],
+    "published": "2026-12-03T20:07:54+00:00",
+    "summary": "Much of the world's critical infrastructure runs on legacy software binaries that can no longer be properly maintained, and until a replacement is built, these systems remain exposed to exploitation even when known bugs are present.   We present Xstacy, the first system that retrofits security to legacy binaries by cross-compiling them to an instruction set architecture with native hardware support for spatial and temporal memory safety. Xstacy takes legacy x86-64 ELF binaries and cross-compiles them to CHERI-RISC-V and Arm Morello. Memory bugs in the original program are preserved, but the protections of the target hardware trap or contain their exploitation.   Porting software onto CHERI has typically required source-level programmer decisions to explicitly deploy memory capability constructs. Our approach instead uses a target-agnostic capability-recovery method that operates at the LLVM IR level and is compatible with stock CHERI LLVM backends. Xstacy uses this technique on LLVM IR that was recovered by binary lifting, but the general approach may also be beneficial when source code is available.   Our prototype retrofits hardware-protected memory capabilities to stripped x86-64 binaries at a 2.39x geomean runtime overhead over the underlying recompilation framework on physical CHERI Arm Morello hardware, offering a viable \"drop-in\" path for vulnerable legacy binaries until a full replacement exists.   We address three questions: (1) Is it feasible to translate unsafe memory operations into hardware-protected pure-capability CHERI semantics? (2) What information must be recovered, and how? (3) What gap remains between automatically created capabilities and programmer-specified source-level constructs?"
+  },
+  {
     "title": "Agentic Policies: A Tutorial",
     "url": "http://arxiv.org/abs/2612.06301v1",
     "arxiv_id": "2612.06301v1",
