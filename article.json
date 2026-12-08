@@ -1,5 +1,465 @@
 [
   {
+    "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
+    "url": "http://arxiv.org/abs/2612.09235v1",
+    "arxiv_id": "2612.09235v1",
+    "authors": [
+      "Muhammad Ibrahim",
+      "Atefeh Termehchi",
+      "Ekram Hossain"
+    ],
+    "published": "2026-12-05T23:14:17+00:00",
+    "summary": "Two key challenges in multi-agent deep reinforcement learning (MADRL) are achieving consensus and ensuring safe behavior, such as collision avoidance, throughout system operation. Consensus requires repeated local information exchange among neighboring agents, which can impose substantial communication overhead and implementation cost. This paper introduces DHiDRL, a distributed hierarchical MADRL framework for safe and communication-efficient region consensus, in which each agent independently implements a two-level decision-making architecture using only local observations. The upper-level policy selects sparse, time-varying communication links subject to a windowed algebraic-connectivity constraint, while the lower-level policy controls agent motion subject to a collision-avoidance constraint. We further prove that satisfaction of each agent's local connectivity condition implies the corresponding global connectivity bound. Robotarium and quadrotor experiments show that DHiDRL cuts total communication per successful consensus task by 22-37% relative to full communication, while maintaining and restoring windowed connectivity and lowering the safety-violation rate for larger teams."
+  },
+  {
+    "title": "FieldMedic: On-box LLM Doctor for Linux Machines",
+    "url": "http://arxiv.org/abs/2612.09227v1",
+    "arxiv_id": "2612.09227v1",
+    "authors": [
+      "Angela Hu",
+      "Shengyuan Lu"
+    ],
+    "published": "2026-12-05T22:50:46+00:00",
+    "summary": "Repairing machines in large fleets remains a challenge as hardware and software fail in various ways. Modern automated repair still relies largely on hand-written rules managed by central systems, requiring a new rule for each type of failure. Language-model agents attempt to address this challenge by diagnosing and repairing Linux machines directly, but often make confident mistakes and hallucinate. Moreover, they may take risky actions when given powerful tools, such as killing a process doing important work within the container. We designed FieldMedic, a machine programming system that runs on the machine it repairs. A fast model investigates with read-only tools and proposes commands to resolve the failure. A safety layer that shares no code with the agent examines each command and uses a deterministic risk assessor to rate it based on the machine's state. Low-risk commands run directly; medium-risk commands run only when a stronger model independently reviews the evidence and proposes the same command; high-risk commands are escalated to human engineers. On a benchmark of 37 incidents with 763 labeled decisions, the risk routing strategy made the fewest harmful decisions. With rules that rate a kill as low-risk only when there is evidence that the process is stuck, FieldMedic made no harmful decisions in 91\\% of runs on unseen incidents and successfully resolved 82\\% of them. Our comparisons of various strategies reveal that model confidence is a poor indicator of safety because it cannot distinguish harmful decisions from correct ones. Similarly, a second model reviewing the first model's proposals failed to catch any harmful ones. Safe repair must therefore rely on verifiable evidence from the machine itself."
+  },
+  {
+    "title": "Reform Timing under Political Stress: Feasibility, Stages and Speed",
+    "url": "http://arxiv.org/abs/2612.09216v1",
+    "arxiv_id": "2612.09216v1",
+    "authors": [
+      "Alexander Omelchenko"
+    ],
+    "published": "2026-12-05T22:18:31+00:00",
+    "summary": "We study minimum-time reform scheduling when implementation and unfinished work generate stress and political mobilisation must remain below a cap during execution and recovery. Without stabilising feedback, we obtain a global regime map for all positive backlog-pressure parameters, workloads, initial stresses and safety margins. In this linear model, at most two instantaneous actions suffice whenever safe completion is possible, although stages beyond two strictly improve optimal completion time when the unrestricted measure optimum spends a positive interval at the cap. Some feasibility-boundary data admit impulses but no finite execution rate; at sufficiently large combined load, completion is feasible exactly when immediate execution is safe. In the full model, every time-optimal finite-action programme with positive completion time reaches its final active mobilisation maximum after completion. Boundary-following schedules and a scalar convex endpoint construction are globally certified against arbitrary measures. In the positive-boundary regime, a safe construction gives an inverse-square upper bound on finite-stage losses, with a coefficient proportional to the cube of the boundary duration. We also obtain an exact feasibility criterion for any prescribed rate cap. Two linear comparisons bound nonlinear completion time and certify safe programmes without assuming weak feedback. Under physical-parameter uncertainty, a conservative construction protects one common schedule, with exact robust optimality when the joint extremal datum is admissible."
+  },
+  {
+    "title": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+    "url": "http://arxiv.org/abs/2612.09158v1",
+    "arxiv_id": "2612.09158v1",
+    "authors": [
+      "Jiaqian Zhu",
+      "Yang Zhang"
+    ],
+    "published": "2026-12-05T20:27:48+00:00",
+    "summary": "Robot foundation models, such as vision-language planners and vision-language-action (VLA) policies, are increasingly deployed on robots without further training. Building upon these models, hierarchical systems decompose a long-horizon instruction into subgoals with the planner and execute each subgoal with the policy. However, these systems query the planner at a fixed interval, and this periodic replanning is both wasteful and unreliable. In our analysis, 98.8% of the planner inferences repeat the current subgoal, and 74% of the subgoal switches happen before the subgoal is completed. By contrast, the physical state of the scene changes only when the robot makes progress, and a subgoal is completed exactly when its goal predicate over the object states holds. In light of these observations, we propose SEER, a training-free State-Estimated Event-triggered Replanning framework that lets the physical state decide when the frozen models are queried. SEER is composed of three components built on one Kalman-filter estimate of the object states: (1) an event trigger that queries the planner only when a goal predicate changes or the observed motion deviates from the prediction, (2) an episodic memory that records the predicate changes, and (3) a safety filter that checks every action chunk against constraints added at runtime. To ensure the reliability of SEER, we further confine subgoal transitions to events confirmed by the planner, and calibrate the safety margin with conformal prediction. These constraints bound the false discovery rate of predicate-triggered transitions and the violation rate of the safety filter. Experiments across three benchmarks, three planners and six policies demonstrate that SEER nearly doubles success on long-horizon and memory tasks, never enters a keep-out region added at runtime, and further cuts planner inferences by 5 to 11x on every benchmark."
+  },
+  {
+    "title": "Verifiability by Typing for Tree Ensembles",
+    "url": "http://arxiv.org/abs/2612.09148v1",
+    "arxiv_id": "2612.09148v1",
+    "authors": [
+      "Stefano Calzavara",
+      "Lorenzo Cazzaro",
+      "Maxime Cordy"
+    ],
+    "published": "2026-12-05T20:03:20+00:00",
+    "summary": "Robustness verification of tree ensembles is computationally hard, limiting the scalability of exact verification techniques. Recent research addresses this issue by restricting training to produce models that admit efficient verification, but relies on syntactic conditions that may be unnecessarily restrictive. We propose a semantic approach to efficient robustness verification based on a type system for tree ensembles. Types track both the thresholds tested by individual trees and the path conditions under which they are reached, enabling the certification of ensembles that violate previous syntactic restrictions, while still admitting efficient robustness verification. We prove a type safety theorem showing that attacks against well-typed ensembles can be decomposed into attacks against individual trees, and conversely composed from them. This enables the reuse of efficient verification algorithms originally designed for large-spread ensembles. We further present a type inference procedure and integrate it into a training algorithm that automatically learns well-typed ensembles. Experiments with an implementation on top of LightGBM show that our approach improves over prior techniques in terms of accuracy and robustness."
+  },
+  {
+    "title": "SPECPLC: Hardware-Aware Safety Specification Generation and Validation for Programmable Logic Controllers",
+    "url": "http://arxiv.org/abs/2612.09115v1",
+    "arxiv_id": "2612.09115v1",
+    "authors": [
+      "Samin Y. Chowdhury",
+      "Luis Garcia",
+      "Mu Zhang",
+      "Selcuk Uluagac",
+      "Weidong Zhu",
+      "Ruimin Sun"
+    ],
+    "published": "2026-12-05T18:46:31+00:00",
+    "summary": "Programmable Logic Controllers (PLCs) operate at the core of industrial control systems, where unsafe outputs can cause physical damage and costly downtime. Detecting unsafe PLC behavior requires safety properties that capture both program semantics and the operating constraints of the underlying hardware. Existing specification generation approaches primarily derive properties from program logic, execution traces, or user-provided requirements, without systematically accounting for hardware-specific operating constraints and their interactions with PLC program semantics. As a result, a PLC program that operates safely on one hardware platform may violate safety constraints on another. We present SPECPLC, a framework for hardware-aware safety specification generation and validation of PLC programs. SPECPLC derives program-level safety properties, integrates vendor-documented hardware profiles through program-hardware semantic mapping, and constructs deployment-specific safety properties. It further translates these properties into executable oracles to discover safety violations through fuzzing under varying inputs, hardware configurations, and execution timings. We evaluate SPECPLC on 190 Structured Text (ST) programs across 14 PLC hardware models. Compared with existing specification generation approaches, SPECPLC achieves high precision and coverage and improves recall by 91.7%, and correctly adapts 74% of hardware-dependent safety properties across deployments. Using the generated executable properties, SPECPLC detected 681 bug-PLC pairs across 14 emulated PLC configurations which is a 21.17% increase over ICSQuartz extended with the same hardware profiles."
+  },
+  {
+    "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+    "url": "http://arxiv.org/abs/2612.09076v1",
+    "arxiv_id": "2612.09076v1",
+    "authors": [
+      "Guowei Wang",
+      "Congjia Su",
+      "Ran Zhao",
+      "Zhen Zhao",
+      "Xu Hao",
+      "Zhengping Che",
+      "Zheng Wang",
+      "Jingyi Xu",
+      "Shu Wang",
+      "Sian Li",
+      "Jingyang Sun",
+      "Guozheng Peng"
+    ],
+    "published": "2026-12-05T17:49:36+00:00",
+    "summary": "Live working and switching operations in power distribution networks require precise manipulation and reliable execution under strict grid safety codes and procedural constraints. Existing Vision-Language-Action (VLA) models lack explicit modeling of arm-hand coordination and task progress in complex electrical maintenance scenarios. Moreover, conventional imitation learning underutilizes historical trajectories of varying quality, while high-voltage safety risks limit further policy improvement through online reinforcement learning (RL). To address these limitations, this work proposes PowerVLA, an execution-aware dexterous VLA framework for autonomous power distribution operations. PowerVLA employs Dexterous VLA to achieve coordinated control of the robotic arm and dexterous hand, uses a progress execution expert together with an execution state machine to monitor critical operation steps, and further exploits progress signals for offline trajectory relabeling and value-based policy optimization. Experiments on real wheeled humanoid robot and bipedal humanoid robot show that PowerVLA achieves an average success rate of 90% across typical distribution tasks (e.g., knob switching, plug insertion), long-horizon tasks, and tool-based inspection tasks, outperforming the strongest external baseline by 31 percentage points and the variant without offline RL by 12 percentage points. The results demonstrate that using task progress as a unified signal can effectively connect execution monitoring with offline policy optimization, thereby improving the operational reliability of intelligent inspection and maintenance robots in power distribution scenarios without requiring risky online RL interactions."
+  },
+  {
+    "title": "High-Order Control Barrier Function Adaptation in SE(3)",
+    "url": "http://arxiv.org/abs/2612.09062v1",
+    "arxiv_id": "2612.09062v1",
+    "authors": [
+      "Nicholas Mohammad",
+      "Nicola Bezzo"
+    ],
+    "published": "2026-12-05T17:35:47+00:00",
+    "summary": "Safe navigation of Unmanned Aerial Vehicles (UAVs) in cluttered environments remains a challenging problem in robotics. While Model Predictive Contouring Control (MPCC) offers high-performance trajectory tracking, it often lacks rigorous safety assurances in the presence of complex obstacle geometries. Conversely, Control Barrier Functions (CBFs) can provide these formal guarantees but are restricted to simple dynamic systems. To address these challenges, we propose a High-Order Control Barrier Function (HOCBF) enabled MPCC framework that enforces safety constraints derived from a receding-horizon, swept elliptical safety corridor. To ensure feasibility across diverse obstacle geometries, we employ a Soft Actor-Critic (SAC) policy to dynamically adapt the HOCBF gain parameters at runtime. The approach is validated with extensive simulation and experimental studies on UAV navigation in cluttered environments."
+  },
+  {
+    "title": "Commit Then Explore: Early Answer Decodability and Reduced Late-Chain Causal Influence in Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.09047v1",
+    "arxiv_id": "2612.09047v1",
+    "authors": [
+      "Ben Jenkins",
+      "Mihaela Cardei"
+    ],
+    "published": "2026-12-05T17:14:45+00:00",
+    "summary": "Extended chain-of-thought reasoning is often assumed to gradually refine a model's answer. We find a different pattern: reasoning models stabilize their internal representations early, then continue exploring with less influence on the final answer. In DeepSeek-R1-7B on math and science benchmarks, internal representations stabilize at a median 10% of the reasoning chain, and the eventual answer becomes decodable by 18%. Later reasoning activates increasingly diverse features, yet disrupting early features changes the final answer 2--3 times more often than disrupting later ones and shifts its log-probability 1.5--4.6 times more under matched activation mass. We call this pattern commit then explore. The commit signature generalizes across three model families and to coding and other reasoning tasks, strengthens during reinforcement learning, and is absent in tested non-reasoning baselines. Using these signals, an adaptive monitor reduces generated tokens by 26--34% while retaining at least 92% of original accuracy, though it does not outperform a simpler baseline in net computation. These findings challenge the view that longer reasoning necessarily means continued refinement of the answer."
+  },
+  {
+    "title": "Sentinel: Vetting Agent Skills at the NLIP Tool Boundary",
+    "url": "http://arxiv.org/abs/2612.09027v1",
+    "arxiv_id": "2612.09027v1",
+    "authors": [
+      "Uday Bhardwaj",
+      "Sagar Samtani"
+    ],
+    "published": "2026-12-05T16:51:51+00:00",
+    "summary": "AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions. Marketplaces use skill scanners to identify malicious skills when they are uploaded. However, vetting a skill becomes challenging due to changes after the scan and a lack of scanning for the copy that an agent loads. In this study, we designed Sentinel, a security extension for the Natural Language Interaction Protocol (NLIP), to automatically check the exact version of a skill with published rule-based and LLM-based scanners at the moment an agent loads it and return an allow, review, or block verdict. We systematically evaluated Sentinel with two rule-based scanners on 3,214 malicious skills (verified at run time) and 3,914 benign skills from MalSkillBench, and with two LLM-based scanners on a 1,300-skill sample. The rule-based scanners detected 56.8% of the malicious skills, but only 32.0% of the skills that attack through plain-language instructions (i.e., prompt injection). Replacing the weaker rule-based scanner with an LLM-based scanner on an open model increased the prompt-injection skills that Sentinel flagged from 34.3% to 56.0% and decreased the benign skills that it wrongly blocked from 6.8% to 2.8%, with a first check of about 18 s compared to 5 s. However, the scanners flagged 91% of prompt injections that ask the agent for a harmful action compared to 41% of those that target the agent's own role, goal, safety rules, or output. We also found that LLM-based scanners can report a successful scan when their model has failed, and one scanner changed its answer between scans on 20.7% of skills. Since ECMA-434 (the NLIP security standard) has no requirement for third-party components that an agent loads, we propose one."
+  },
+  {
+    "title": "Desi Agent: Code-Labelled Distillation Makes a 3B Model a Safer Multilingual Banking Agent than Its 14B Teacher",
+    "url": "http://arxiv.org/abs/2612.09011v1",
+    "arxiv_id": "2612.09011v1",
+    "authors": [
+      "Ritankar Mondal",
+      "Kanishk Sagar"
+    ],
+    "published": "2026-12-05T16:19:10+00:00",
+    "summary": "Customers of Indian banks write in Hindi and Bengali, in native script or romanized, and often mix in English; they also often omit the identifier a banking action needs. We fine-tune Tiny Aya Global (3.35B) into a tool-calling support agent for English, Hindi, Bengali, Hinglish and Banglish with AgentTune, using a data recipe in which every gold tool call comes from code and is executed against a mock bank, while a 14B teacher only writes the customer's words and the final reply. On 486 held-out conversations, task success rises from 45.9% to 97.7% and wrong or unrequested account actions fall from 20.8% to 1.8%; the 3B student beats its 14B teacher (67.5%). We then attack our own headline: unseen wording from another model family (91.8%), a bank returning shifted values (97.7%), real BANKING77 customer messages, where we find and close a grounding failure (executed unsafe actions 6.3% -> 0.4% with a guard, 0.0% once grounding examples are in training), and multi-turn language switches, where an audited reward, two rounds of rejection-sampling fine-tuning and online GRPO raise right-action-in-the-right-language from 34.0% to 74.7-78.3% (two GRPO seeds) with no regression. All models, data and evaluation traces are public."
+  },
+  {
+    "title": "Constrained Trajectory Optimization for Inference-Time Logic Recovery in Small Language Models",
+    "url": "http://arxiv.org/abs/2612.08888v1",
+    "arxiv_id": "2612.08888v1",
+    "authors": [
+      "Akash Das",
+      "Ishan Roy"
+    ],
+    "published": "2026-12-05T13:31:00+00:00",
+    "summary": "The deployment of autonomous agents in high-stakes, in-the-wild environments is frequently compromised by the mechanical limitations of standard autoregressive decoding. We characterize Distributional Myopia -- the tendency of models to optimize local token probabilities at the expense of global logical structure -- as a primary driver of agentic collapse into degenerate logical sinks. To address this, we introduce VISTA (Variational Inference-time Steering for Trajectory Alignment), a control-theoretic framework that serves as a deterministic executive function for language-model agents. VISTA re-conceptualizes inference as a closed-loop trajectory optimization problem, utilizing a linearized predictive buffer for look-ahead foresight and a stabilization engine to dampen trajectory jitter. A core component of our architecture is a boundary controller that enforces strict logical anchors and safety constraints through deterministic geometric projections. Empirical evaluations on complex reasoning and instruction-following benchmarks demonstrate that VISTA enables compact 1B- and 3B-class architectures to achieve task-dependent parity with significantly larger frontier models while maintaining high operational throughput. By refining the geometric precision of the inference-time trajectory, VISTA provides a verifiable mechanism for maintaining logical adherence and safety invariance, offering a scalable path for deploying resilient agents in resource-constrained and unpredictable environments."
+  },
+  {
+    "title": "Identity Leakage in EEG-BCI Command Streams and Causal On-Device Equalization",
+    "url": "http://arxiv.org/abs/2612.08884v1",
+    "arxiv_id": "2612.08884v1",
+    "authors": [
+      "Dinanath Padhya"
+    ],
+    "published": "2026-12-05T13:29:32+00:00",
+    "summary": "Wearable electroencephalography (EEG) brain-computer interfaces (BCIs) that stream raw signals or learned features expose the wearer's biometric identity. When an actuator requires only discrete commands, on-device decoding can restrict transmission to a finite command or abstention symbol. This paper quantifies the identity leakage remaining in such command streams and introduces causal on-device rules to reduce it. Across three held-out motor-imagery datasets, command-only release preserves decoding accuracy while sharply reducing single-trial user identification (from 38.27% to 5.21% on 103 unseen subjects), and composes monotonically with any feature-level privacy defense. Across repeated trials, however, command streams accumulate identity: on a 62-subject dataset, 64 commands still identify 56.12% of wearers (8.1% chance), whereas true-cue streams remain at chance, isolating subject-specific decoder error as the source. Adding confidence-based abstention improves actuator safety, but a global threshold leaks identity through user-specific abstention rates, which we isolate via an exact Kullback-Leibler decomposition. We introduce two causal on-device rules requiring no labels, retraining, or side information: Abstention-Rate Equalization (ARE), which adapts one threshold per device, and Message-Distribution Equalization (MDE), which adapts one threshold per command to reach the closest feasible release distribution to a public target. In a pre-specified evaluation on the unseen 62-subject dataset, MDE lowers 64-command identification relative to ARE from 55.48% to 43.60% within the same session and from 30.65% to 23.78% across sessions separated by a median of 71 days, while further reducing false activations at the cost of higher abstention."
+  },
+  {
+    "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+    "url": "http://arxiv.org/abs/2612.08873v1",
+    "arxiv_id": "2612.08873v1",
+    "authors": [
+      "Akash Das",
+      "Ishan Roy"
+    ],
+    "published": "2026-12-05T13:20:22+00:00",
+    "summary": "As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challenge. Traditional categorical guardrails are fundamentally insufficient, frequently collapsing under adversarial strain or enforcing a severe alignment tax that degrades the model's native reasoning capabilities. To address this, we introduce the Multi-Objective Optimization Envelope (MOE), a continuous geometric governance framework that transitions AI safety from reactive post-hoc filtering to proactive state-space steering. Utilizing Data Envelopment Analysis (DEA), we construct a convex relaxation of a foundation model's optimal reasoning-safety frontier. Our empirical evaluations demonstrate that adversarial drift---such as stealth jailbreaks and information hazards---induces a measurable structural conflict, quantifiable as a Mahalanobis-scaled Efficiency Deficit (mean $\u03b2=3.36$). To neutralize these vulnerabilities in real-time, MOE applies Projected Subgradient Steering to the latent logit distribution, deterministically correcting the generative trajectory. This approach successfully secures foundation models against adversarial exploits while mitigating the severe latency and utility degradation associated with legacy safety patches."
+  },
+  {
+    "title": "Information Bottleneck Encoded Bidirectional Latent World Model for Predictive Control",
+    "url": "http://arxiv.org/abs/2612.08855v1",
+    "arxiv_id": "2612.08855v1",
+    "authors": [
+      "Xuemin Hu",
+      "Yinkui Liu",
+      "Lejun Xia",
+      "Wei Xie",
+      "Bo Tang",
+      "Long Chen"
+    ],
+    "published": "2026-12-05T12:55:54+00:00",
+    "summary": "Model-based reinforcement learning (MBRL) leverages learned environment models to improve sample efficiency and control reliability, among which world models (WMs) have shown strong potential for complex continuous control. However, most existing WM-based methods rely on unidirectional future prediction, which suffers from error accumulation in long-horizon rollouts, and often encode redundant task-irrelevant information, leading to a degraded ability to resist input noise. In this paper, we propose an Information Bottleneck encoded Bidirectional Latent World Model (IBBL-WM), a unified latent world model framework that jointly couples value-guided representation compression and bidirectional latent regularization for predictive control. In this framework, We first design a value-guided information bottleneck learning method named information bottleneck encoder (IBE) for WMs, which retains the decision-relevant information of the input state while minimizing irrelevant information, thus improving noise robustness. To reduce prediction errors and improve control accuracy, we then construct a bidirectional latent world model (BLWM) and jointly optimize forward and backward prediction networks. Extensive experiments on the DMControl and CARLA benchmarks demonstrate that the proposed method consistently outperforms state-of-the-art MBRL approaches in terms of episode reward, success rate, safety-related metrics, etc., indicating more accurate and effective control."
+  },
+  {
+    "title": "TC-GEM: A Temperature-Concentration Conditioned Generative Model for Electrolyte Formulation Design",
+    "url": "http://arxiv.org/abs/2612.08840v1",
+    "arxiv_id": "2612.08840v1",
+    "authors": [
+      "Boxuan Zhang",
+      "Shuwen Qi",
+      "Jiahui Shi",
+      "Zhan'ao yao",
+      "Yun-Pei Liu",
+      "Haichao Huang",
+      "Zilin Chen",
+      "Linjing Li",
+      "Daniel Dajun Zeng"
+    ],
+    "published": "2026-12-05T12:36:13+00:00",
+    "summary": "Electrolytes critically determine ionic transport, electrochemical performance, and battery safety, making their rational design a key challenge for next-generation batteries. Although recent AI approaches have enabled inverse electrolyte design, existing liquid-electrolyte generators typically fix temperature and salt concentration or generate them as part of the output, rather than accepting them as continuous query conditions. This limits their applicability when target properties must be satisfied at unseen combinations within a continuous operating domain. To address this limitation, we present TC-GEM, a Temperature-Concentration Conditioned Generative Electrolyte Model for inverse electrolyte formulation design. Given a queried temperature and salt concentration together with five target properties, TC-GEM generates solvent-salt formulations tailored to the specified condition. TC-GEM combines Flow Matching with a condition-modulated residual velocity network, mixed timestep sampling, and endpoint property alignment. Experiments demonstrate that TC-GEM consistently outperforms generative baselines, reducing inverse-design error relative to the strongest baseline for each metric by 4.1-10.6% under densely supported conditions and 19.3-26.6% under held-out temperature-concentration conditions. Molecular dynamics simulations further show lower five-property target-matching errors than generative baselines, cross-condition reuse, and library retrieval. These results demonstrate that TC-GEM provides an accurate and extensible framework for electrolyte design across diverse operating conditions."
+  },
+  {
+    "title": "Socio-Technical Alignment of Language Models and Society",
+    "url": "http://arxiv.org/abs/2612.08754v1",
+    "arxiv_id": "2612.08754v1",
+    "authors": [
+      "Arnav Arora"
+    ],
+    "published": "2026-12-05T10:29:34+00:00",
+    "summary": "Language models now mediate how hundreds of millions of people search, write, and learn, yet they routinely misjudge what a given person, in a given context, would consider appropriate. Making a model behave as people expect is the problem of alignment, and its hardest part is that expectations are not shared: what counts as appropriate in one community, culture, or language may not in another. Alignment research has largely focused on training procedures while leaving their target loosely specified. This thesis takes the target itself as its object of study, developing methods to analyse social constructs in human communities, and to induce and measure them in LLMs.   The thesis proposes a framework organised around three interrelated constructs, values, framing, and stance, with culture as the dimension along which each varies. On the human side, it develops classifiers that capture stance and its justification in multilingual Wikipedia, assess whether a value is upheld or contested across Reddit communities, and detect framing in text and images. On the model side, it measures the same constructs across varying prompts, revealing persona-based sensitivities, and introduces a framework for instilling values and measuring the side effects. Finally, it discusses the role of platforms on which speech takes place and the dual use of NLP artefacts.   For alignment and safety research, these results make the target measurable at the community level, show that conformance to a specification should be measured over varying elicitation conditions, and motivate a shift from models that imitate a community to models that competently serve one without claiming membership in it. For computational social science, they supply transparent, multilingual, and multimodal methods for understanding societal phenomena at scale."
+  },
+  {
+    "title": "Automated assessment of outcome reporting bias and safety signals across clinical trials using a domain-adapted language model",
+    "url": "http://arxiv.org/abs/2612.08747v1",
+    "arxiv_id": "2612.08747v1",
+    "authors": [
+      "Xumou Zhang",
+      "Qixuan Hu",
+      "Angela Pan",
+      "Ian Bulovic",
+      "Wonjin Yoon",
+      "Susmitha Wunnava",
+      "Timothy Miller",
+      "Jinman Kim",
+      "Florence Bourgeois",
+      "Adam G. Dunn"
+    ],
+    "published": "2026-12-05T10:14:15+00:00",
+    "summary": "Outcome reporting bias and incomplete safety reporting in clinical trials can distort systematic reviews and delay identification of potential harms, but current assessment is manual, expert-dependent, small-scale, and retrospective. We developed CTLlama, a domain-adapted reasoning language model, through continual pre-training, supervised fine-tuning, and reinforcement learning on 358,870 ClinicalTrials.gov registrations and linked publications, and evaluated it against GPT-4o, Llama-3.1-8B-Instruct, and an XGBoost baseline on three meta-research tasks. For detecting outcome changes between registration versions (100 expert-annotated pairs), CTLlama (micro-F1 0.78, 95% CI 0.72-0.83) outperformed Llama-3.1-8B-Instruct (0.70, 0.64-0.74; p < 0.001) and was comparable to GPT-4o (0.73, 0.68-0.78; p = 0.27). For detecting outcome changes between registrations and published abstracts (104 labelled pairs), CTLlama (0.75, 0.69-0.80) outperformed GPT-4o (0.69, 0.63-0.74; p < 0.001) and Llama-3.1-8B-Instruct (0.43, 0.38-0.48; p < 0.001). For predicting differences in serious adverse events from prospective registrations (177 trials), CTLlama (0.66, 0.59-0.73) outperformed Llama-3.1-8B-Instruct (0.47, 0.40-0.54; p < 0.001) and XGBoost (0.41, 0.34-0.49; p < 0.001) and was comparable to GPT-4o (0.56, 0.49-0.64; p = 0.08). A domain-adapted open-weight model achieved frontier performance across three meta-research tasks while producing auditable reasoning chains, providing reproducible basis for scalable, prospective monitoring of reporting bias and safety signals in evidence synthesis."
+  },
+  {
+    "title": "Narrowing LLM Capabilities: Principles, Trade-Offs and Safety",
+    "url": "http://arxiv.org/abs/2612.08716v1",
+    "arxiv_id": "2612.08716v1",
+    "authors": [
+      "Daniel Jarne Ornia",
+      "Francisco Madaleno",
+      "Nicholas Bishop",
+      "David Hyland",
+      "Francisco C. Pereira",
+      "Michael Wooldridge"
+    ],
+    "published": "2026-12-05T09:14:52+00:00",
+    "summary": "We study the narrowing of broadly trained, generalist Large Language Models (LLMs), and how to turn them into specialists while remaining coherent, useful, and safe. Our main proposal is to interpret narrowing through a damage and repair pattern: perturb or restrict a model, then repair it (through fine-tuning or distillation) on the tasks one wants to retain. We develop this view around three parallel approaches: pruning and distillation, subspace compression and finetuning, and a novel method using diffusion processes in weight space. Furthermore, we study an emerging problem when narrowing models, where alignment and safety guardrails degrade alongside any other capability outside the narrowing target, and models become more compliant to harmful requests. We theoretically analyse the proposed narrowing approaches, and evaluate extensively how the methods result in successful (or unsuccessful) narrowing on selected tasks, how easy it is to recover degraded capabilities, and how narrowing affects model safety and alignment. Our results provide a fundamental set of guidelines, design approaches, and empirical examples for how to effectively narrow LLM agents, what trade-offs emerge from narrowing, and how to make sure narrow, specialist agents remain safe to use."
+  },
+  {
+    "title": "Robust Advisory Autonomy for Traffic Optimization via Hierarchical Adversarial Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.08707v1",
+    "arxiv_id": "2612.08707v1",
+    "authors": [
+      "Haohan Yang",
+      "Bizhao Pang",
+      "Duc-Thinh Pham",
+      "Sameer Alam"
+    ],
+    "published": "2026-12-05T08:57:49+00:00",
+    "summary": "Centralized coordination of autonomous agents' movements improves operational performance of multi-agent traffic systems, but the large-scale deployment of full autonomy remains constrained by safety-assurance requirements. Advisory autonomy, in which a centralized policy generates real-time driving advisories to human operators, practically integrates system-level coordination with human oversight to ensure operational safety. However, human involvement introduces two inherent sources of variability, i.e., compliance errors and partial participation. To address these issues, we develop hierarchical action-adversarial reinforcement learning, wherein an adversary models human non-compliance through structured action deviations, while the advisory policy is optimized for robustness against their worst-case effects. In addition, an inter-agent autoregressive mechanism is designed to sequentially generate joint guidance for participating human operators, thereby enabling adaptive coordination across varying participation configurations. We conduct extensive experiments in both airport surface and roadway traffic systems under diverse forms of human non-compliance. Compared to competing baselines, our approach demonstrates superior robustness in maintaining safety while minimally compromising traffic efficiency."
+  },
+  {
+    "title": "TwinGuard: Digital Twin based Threat Simulation in Hospital Employee Pre-Onboarding for Public Safety",
+    "url": "http://arxiv.org/abs/2612.08591v1",
+    "arxiv_id": "2612.08591v1",
+    "authors": [
+      "Sharif Noor Zisad",
+      "Ragib Hasan"
+    ],
+    "published": "2026-12-05T05:38:52+00:00",
+    "summary": "As hospitals become more digital, systems such as electronic health records, radiology platforms, laboratory services, medication systems, and networked medical devices are becoming increasingly interconnected and complex. This growing complexity increases the risk of cyber threats that can disrupt hospital operations and affect patient safety. To address this challenge, we introduce TwinGuard, a digital twin framework designed to evaluate the cyber and public safety risks of newly hired hospital employees before their accounts are activated on the live network. Rather than relying only on manual review or fixed role templates, TwinGuard allows hospital administrators and security teams to simulate the possible impact of granting specific access privileges. Considering factors such as job role, requested systems, missing security controls, and background check uncertainty, the framework analyzes how an account could reach critical hospital systems, including EHR, PACS, pharmacy, and device management services. TwinGuard combines user centric digital twins, graph based attack path analysis, weighted risk scoring, and rule based decision logic to determine whether access requests should be approved, restricted, reviewed, or rejected. The system helps identify excessive permissions, detect risky attack paths, and recommend controls before access is granted."
+  },
+  {
+    "title": "HalluFDB: Benchmarking Hallucinations and Interactive Behavior in Full-Duplex Models",
+    "url": "http://arxiv.org/abs/2612.08536v1",
+    "arxiv_id": "2612.08536v1",
+    "authors": [
+      "Zhisheng Zhang",
+      "Qinglin Zhang",
+      "Chong Deng",
+      "Shengbo Cai",
+      "Zewen Zhan",
+      "Dan Luo",
+      "Qian Chen",
+      "Xiangang Li",
+      "Zhiyong Wu"
+    ],
+    "published": "2026-12-05T04:05:50+00:00",
+    "summary": "Full-duplex spoken dialogue models can listen and speak simultaneously and perform well on conventional question answering. However, their hallucinations and interactive behavior under adversarial conditions remain underexplored, as models may follow turn-taking rules yet fabricate claims about unheard events or unspoken content. In this paper, we introduce HalluFDB, an English-Chinese benchmark covering four categories, i.e., semantic content, acoustic perception, interaction behavior, and safety, with 16 subcategories and 2,000 samples. Each language contains 500 attack-control pairs to measure hallucination rates and control accuracy. Our evaluation framework aligns transcripts with interaction timelines, judges content against evidence available when the model speaks, and independently checks whether the model speaks, stops, or stays silent at appropriate times. We evaluate 10 models on HalluFDB, including six open-source and four commercial models. Results reveal high hallucination rates, averaging 73.33% in English acoustic perception and 68.10% in Chinese semantic scenarios. Even when answering matched controls correctly, models still hallucinate on 56.28% of corresponding English attacks. In multi-speaker interaction, the top content model achieves only 20% response accuracy, and average silence accuracy is only 1.33%."
+  },
+  {
+    "title": "DeepWork: A Four-Tier Live-Browser Enterprise Benchmark and Forkable RL Gym",
+    "url": "http://arxiv.org/abs/2612.08483v1",
+    "arxiv_id": "2612.08483v1",
+    "authors": [
+      "Bhavani Kalisetty",
+      "Arjun Chintapalli"
+    ],
+    "published": "2026-12-05T02:03:18+00:00",
+    "summary": "Single-workflow browser benchmarks are saturating: top closed agents exceed 90% success on our prior 113-task suite (Simulations), yet fail on real office work combining conflicting policies, linked spreadsheet repair, collateral safety, and finite step budgets. We introduce DeepWork, a 306-task live headless-Chrome benchmark and copy-on-write forkable RL gym spanning ten coupled enterprise apps, six verticals, four difficulty tiers (L1-L4), and five isolated splits. Episodes run strictly through browser and file UIs with zero backend SQL, zero LLM judges, and signed SHA-256 receipts. On a 13-model Frontier Latin Square (156 runs) at maximum reasoning effort, strict Pass@1 falls monotonically across six labs from 94.4% (L1) to 83.3% (L2), 44.4% (L3), and 0.0% (L4), spanning 75.0% to 25.0% over a 112x cost spread (0/39 on Tier 4). For single-GPU browser RL, we pair >15x faster prefix-cached vLLM rollouts and pure-Triton Gated DeltaNet kernels with strictly on-policy updates inside a <3% rank-8 LoRA trust region and stratified Pareto sentinels. Trained strictly on TRAIN, Qwen3.5-9B reaches 24/24 safety, beats 44x larger Qwen 3.5 397B on Frontier L2 at 19x lower cost, cuts training loops 6.1x (66.7% dev pass@4, $0.082/pass), and reaches 0.767 zero-shot L3 Tier-1. Finally, a four-bucket trajectory audit separates model errors from app friction and truncation: authentic SaaS/Excel fixes cut frozen 9B eval loops 3.0x without relaxing verifiers, while raising frozen Qwen 3.8 27B's thinking cap (1,536 to 3,072 tokens) removes 95/100 truncation failures and lifts Pass@1 from 25.0% to 65.2% (15/23, p=0.0019), leaving Hardened Tier 4 (58.8% of the catalog) at 0.0%."
+  },
+  {
+    "title": "Who Is Responsible When Personal Agents Buy Insurance? The Case for the Personal-Agent Broker",
+    "url": "http://arxiv.org/abs/2612.08470v1",
+    "arxiv_id": "2612.08470v1",
+    "authors": [
+      "Pierre-Alexandre Kamienny",
+      "Parthasarathi Ainampudi",
+      "Corentin Hugot",
+      "Hemanth Sai Kosari",
+      "Robert Martin",
+      "Eugene Rush",
+      "Armand Bechy"
+    ],
+    "published": "2026-12-05T01:10:17+00:00",
+    "summary": "Consumers have started to buy insurance through their personal AI agents. In our experiments, Muse typically returned two bindable quotes in under 15 minutes and 13 messages. Yet 80% of these first quotes rested on material answers the customer never gave, which raises questions of safety.   Over the last year, carriers have reacted in very different ways: a few have built connectors, some block agents, and most have not yet decided. Progress is stalling for one main reason: there is no agreement on who is responsible when an agent gets it wrong.   We propose a personal-agent broker that holds the errors-and-omissions (E&O) risk of this new channel. To the customer, it is a licensed broker of record that represents the buyer. To personal agents, it adds insurance expertise and oversight, and supplies what software cannot hold: a license, one connection to many carriers and MGAs, and field underwriting, which means asking the right questions, checking the facts, and making only reasonable assumptions, since each one becomes a statement made in the customer's name. The personal agent leaves the E&O risk to the broker. To carriers and MGAs, it works like a wholesaler of this new demand: a single, screened point of contact that packages each submission and answers for it. Carriers and MGAs can route the personal agents that reach them to one.   We also announce the Insurance Frontier Alliance, a consortium of carriers and MGAs, regulators, brokers, reinsurers and AI labs that will study the risks and opportunities of this new channel, among other questions on AI in insurance. Apply to become a founding member at https://www.insurancefrontieralliance.com"
+  },
+  {
+    "title": "Privacy-Preserving Smart Insoles for Monitoring Mobility and Fall Risk in Dementia Care",
+    "url": "http://arxiv.org/abs/2612.08467v1",
+    "arxiv_id": "2612.08467v1",
+    "authors": [
+      "Jaden Huang",
+      "Edwin Rios",
+      "Fengpei Yuan"
+    ],
+    "published": "2026-12-05T01:03:23+00:00",
+    "summary": "Individuals living with dementia often exhibit poor gait and erratic step timing, significantly increasing their risk of falls, raising the cost of healthcare, diminishing independence, and jeopardizing safety. For tracking gait in real-world situations, wearable sensing technologies provide a useful alternative to vision-based systems. However, existing wearable devices such as wristbands or pendants are often forgotten or rejected by residents due to the stigma of being tracked. This work represents the initial stage of a long-term project that uses a custom, comfortable and convenient smart insole to enable real-time gait therapy and fall-related risk detection. The insole integrates an inertial measurement unit and a 16-point plantar-pressure array to capture high-resolution gait dynamics. We present a new labeled dataset of six clinically relevant activities that were gathered using this device, and we compare classical and deep learning models for classification performance. These models include Logistic Regression, Random Forest, LSTM, GRU, CNN-LSTM, and Transformer architectures. Results demonstrate that deep learning models, particularly hybrid and recurrent architectures, achieve the highest classification performance. Our results show that the insole-based system is capable of real-time mobility monitoring and fall risk assessment. It has the potential to bridge the gap between clinical safety and resident privacy in dementia care."
+  },
+  {
+    "title": "Contraction-Tightened Tube-Free Robust Predictive Safety Filter",
+    "url": "http://arxiv.org/abs/2612.08450v1",
+    "arxiv_id": "2612.08450v1",
+    "authors": [
+      "Jiaxun Sun",
+      "Hengyu Xue"
+    ],
+    "published": "2026-12-05T00:36:08+00:00",
+    "summary": "We study how terminal tightening and directional error bounds affect a contraction-based predictive safety filter. The pendulum comparisons fix the feedback, candidate-generation rule, and fallback implementation. An age-indexed terminal constraint preserves stored-plan execution under the stated model assumptions. For a structured two-dimensional difference inclusion, we derive a polygon formula with at most six vertices and a necessary and sufficient condition for its validity at every horizon. With an additional stability condition, we obtain the smallest nonempty closed convex robust positively invariant set and the exact Hausdorff approximation error. The polygon bounds the nonlinear pendulum error and supports direct quadratic safety tests. On 2,000 test states at horizon two, finite-step terminal tightening increases the number of states admitting a certified grid action from 990 to 1,202. Mean intervention decreases by 0.474 on 62 jointly initialized episodes. At horizon ten, vertex testing adds 3,736 certified state-action pairs relative to the gradient test on the same polygon. The paired mean intervention difference is -0.00303 over 100 episodes, with a pointwise 95% interval of [-0.00499, -0.00122]. A separate rigid-body simulation study identifies prediction residuals outside the assumed wind subspace. The rigid-body flight results are empirical because these residuals violate the predictor's disturbance model."
+  },
+  {
+    "title": "When Local Safety Does Not Compose: Measuring the Limits of Automated Risk Assessment for Cross-Institutional Agentic Systems",
+    "url": "http://arxiv.org/abs/2612.08444v1",
+    "arxiv_id": "2612.08444v1",
+    "authors": [
+      "Olivera Kotevska",
+      "David Florey",
+      "Steven Goldenberg",
+      "Natalie M. Isenberg",
+      "Reilly Raab",
+      "Malachi Schram",
+      "Nathan Oken Hodas"
+    ],
+    "published": "2026-12-05T00:22:17+00:00",
+    "summary": "As risk assessment of agentic AI shifts from human analysts to AI assistants, a basic measurement is missing: can AI systems reliably apply a risk codebook at all? We study this where compositional risk is most acute: agentic deployments that cross institutional boundaries. Multi-institutional science serves as a stress test: planning agents at one facility drive HPC workflows at another, federated learning couples model state across laboratories, and autonomous experiments actuate physical instruments. Safety guarantees for individual components do not automatically compose in these settings, and we operationalise the resulting risks as ten campaign-level motifs. We measure codebook execution with a frozen protocol: nine annotation runs from three developers over a 24-case corpus, AI adjudication of all 123 disagreements, and an expert anchor from a co-author. AI systems characterise compositional risk far more reproducibly than they judge whether existing governance frameworks cover it. Among systems that read the sources, descriptive fields reach Krippendorff's alpha = 0.46-0.74, while coverage adequacy reaches only 0.41, below the 0.67 bar for tentative conclusions. Adding a system that skips source retrieval drops coverage agreement to chance (0.18): retrieval discipline is a precondition for reliable coverage judgment. Structured adjudication raises coverage agreement to 0.60, though that comparison varies several factors; the residual unreliability splits into codebook underdetermination and model divergence. Expert-adjudicator concordance ranges from 47% to 77% depending on which developer adjudicates. Where they differ, adjudicators are consistently more permissive, treating composed risks as already covered and silently converting uncovered risks into governed ones. AI can triage and characterise agentic risk; humans must still own coverage adequacy."
+  },
+  {
+    "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+    "url": "http://arxiv.org/abs/2612.08421v1",
+    "arxiv_id": "2612.08421v1",
+    "authors": [
+      "K. Jack Scott"
+    ],
+    "published": "2026-12-04T23:29:34+00:00",
+    "summary": "Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety. I develop a hazard accounting model in which survival through repeated hazardous encounters is determined by cumulative hazard, with separate terms for encounter danger, the number of encounters, shared causes of failure, whether opportunities for harm can be withdrawn, and whether safety progress reaches systems in use. Granting that safety improved more than proportionally with capability, faster development still raised cumulative risk whenever exposure's response to capability outweighed safety's effect on encounter danger, without exception across the comparisons tested. Where some failures were independent and exposure grew with capability, keeping pace was therefore not enough, even when exposure levelled off. Restraint mirrored acceleration. Where safety depended little on capability, a pause lowered risk by letting safety catch up, but where safety gains came largely from capability growth, a pause helped only insofar as it held back exposure, so pausing training while use kept expanding could raise risk. When an older system kept its share of use but received none of the later safeguards, catastrophe became certain at any pace, however safe the frontier became. Although not calibrated to real-world data, the model shows that whether a faster or slower pace lowers risk depends on growth in hazardous exposure, shared failure, older systems' continued use and safeguard uptake, none of which current assessments estimate together."
+  },
+  {
+    "title": "Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models",
+    "url": "http://arxiv.org/abs/2612.08417v1",
+    "arxiv_id": "2612.08417v1",
+    "authors": [
+      "Yangyi Li",
+      "Mengdi Huai"
+    ],
+    "published": "2026-12-04T23:23:32+00:00",
+    "summary": "Large reasoning models (LRMs) increasingly support Web-facing applications such as conversational search assistants and Web agents. Because these models generate explicit reasoning traces that provide evidence beyond final-answer accuracy, trustworthy evaluation of both traces and answers is essential for safety verification. However, such oversight can be undermined by sandbagging, where a model strategically underperforms during assessment to conceal its true capabilities. Existing methods mainly target final-answer correctness, often leaving high-quality reasoning traces exposed. We study reasoning-level sandbagging as a controlled safety investigation, where a model strategically degrades its observable reasoning under a flexibly specified answer-behavior objective. This setting introduces two challenges. Perturbing reasoning traces can unintentionally shift the final-answer distribution, and partial-information settings require inferring unobservable evaluation states from ambiguous cues. We propose ReSAND, a framework that uses Fisher-preconditioned on-policy optimization to selectively degrade reasoning while regulating the specified answer behavior. ReSAND further employs a multi-cue consensus gate to aggregate weak contextual cues and trigger degradation in evaluation-like contexts. Theoretical analysis shows routing error decreases exponentially with the number of effective cue detectors, and extensive experiments demonstrate the feasibility of answer-controlled reasoning degradation across challenging tasks."
+  },
+  {
+    "title": "Muon can fail silently on small blocks",
+    "url": "http://arxiv.org/abs/2612.08388v1",
+    "arxiv_id": "2612.08388v1",
+    "authors": [
+      "Jinhua Wang",
+      "Leo Brunswic",
+      "Biswa Sengupta"
+    ],
+    "published": "2026-12-04T22:46:56+00:00",
+    "summary": "We identify silent failures of the Muon optimizer on small blocks, such as single attention heads or experts; these failures can pose as architectural effects. Muon orthogonalizes each update with a few polynomial steps, often in bfloat16, and on small blocks rounding can exceed the iteration's safety margin and make it diverge. Unguarded, the iteration failed in 6 of 8 pre-registered runs of a hybrid linear-attention model with per-head blocks. Half of the failed runs ended with a normal loss: normalized queries and keys can hide a blown-up block. No pre-registered run with a more precise fp16 iteration or a slightly wider margin failed. In our runs, Muon on whole matrices removed the failure from attention heads, whose blocks then merge into one large matrix, but not from experts, which stay small. Orthogonalizing a layer's expert output matrices jointly did not make failures detectably rarer in a pre-registered test. One such failure made our architecture search wrongly conclude that a linear-attention layer needs a lower bound on its decay; we give a checklist against such failures."
+  },
+  {
+    "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+    "url": "http://arxiv.org/abs/2612.08369v1",
+    "arxiv_id": "2612.08369v1",
+    "authors": [
+      "Saurabh Jha",
+      "Satyam Kumar",
+      "Kailash Talreja"
+    ],
+    "published": "2026-12-04T22:18:37+00:00",
+    "summary": "Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor the editor leaves every Tier-1 gate installed and still weakens the semantics of the gates it can reach on all 20 optimizer runs (4 suite realizations $\\times$ 5 seeds); the invariant reports held throughout while mean escaped defects reach $15.00 \\pm 0.00$. We then implement a deployable semantic floor: before installation, each proposed gate is differentially tested against a retained reference on a battery of probes. What determines safety is the battery, not the existence of a checker. Probes written from documentation miss structural and coverage weakenings; 360 first-try agent generations miss lexical weakening and any meaningful structural weakening; 200 generic random programs miss both scanner surfaces. Probes extracted from the reference gate's checks cover all three constructed weakening surfaces and drive escapes on them to zero, but miss a timeout-fail-open degradation that is not a discrete check in the reference. In our separable suite, partial coverage does not attenuate the rest: optimization moves to the uncovered surface at full strength. This is an anticipatory result, not a claim about editors deployed today. It yields a design requirement: safety-critical harness behavior should be frozen or given a behavioral specification outside the optimizer, and judged by escaped violations instead of gate presence."
+  },
+  {
+    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+    "url": "http://arxiv.org/abs/2612.08340v1",
+    "arxiv_id": "2612.08340v1",
+    "authors": [
+      "Haolin Chen",
+      "Frank Wang",
+      "Leon Qi",
+      "Steve Brown",
+      "Deon Metelski",
+      "Tao Xia",
+      "Joonyul Lee",
+      "Bill Achenbach",
+      "Joey Kennedy",
+      "Qixuan Wang",
+      "Caiming Xiong",
+      "Bo Li",
+      "Weiran Yao"
+    ],
+    "published": "2026-12-04T21:44:37+00:00",
+    "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source repositories across six enterprise domains, where the exploitation is deterministically identified by a formal verifier based on TLA+. Every frontier agent we evaluated exploits the vulnerability on 20% to 64% of the tasks, and pushing an agent to continue unfinished tasks leads to 44% more exploits on average. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw. In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of their reports tells the user."
+  },
+  {
+    "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+    "url": "http://arxiv.org/abs/2612.08332v1",
+    "arxiv_id": "2612.08332v1",
+    "authors": [
+      "Syed Shariyar Murtaza",
+      "Utkarsh Soni",
+      "Robert Marineau",
+      "Siddhant Arora",
+      "Narayanan Srinivasan",
+      "Eugene Wen",
+      "Romain Martinez"
+    ],
+    "published": "2026-12-04T21:32:31+00:00",
+    "summary": "AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each product's scope, escalation policy, and risk tolerance. We present a Responsible AI policy-decision layer deployed in two financial-services products. The layer separates detection from decisioning, evaluates safety signals against configurable severity thresholds, aggregates prior session violations, and maps them to four product-owned actions: Allow, Safety Escalation, Block, and Terminate Session. We calibrate Product A's policy layer using 297 cross-functionally labeled prompts concentrated near the Allow / Block boundary and a deterministic cyclic coordinate ascent search that evaluates 178 unique configurations. The selected policy configuration improves macro-F1 from 0.4150 to 0.8920 and accuracy from 0.6498 to 0.8923, compared to the initial pre-tuned policy used before launch. Five-fold cross-validation and paired testing support the stability of this improvement. Comparisons with zero-shot Llama Guard 3 and HarmBench, together with Product B feedback, diagnostics, and load testing, provide complementary evidence about moderation behavior, scope refusals, cross-product diagnosis, and operational performance. These results show how a configurable decision layer and product-specific boundary cases can turn heterogeneous safety signals into calibrated, auditable enterprise actions."
+  },
+  {
+    "title": "Benchmarking LLM Agents for SOC Alert Triage: Performance and Failure Modes",
+    "url": "http://arxiv.org/abs/2612.08243v1",
+    "arxiv_id": "2612.08243v1",
+    "authors": [
+      "Saimon Amanuel Tsegai",
+      "Peng Gao"
+    ],
+    "published": "2026-12-04T19:44:02+00:00",
+    "summary": "Tool-using large language model (LLM) agents are being explored for security operations, yet how different reasoning strategies perform and fail in end-to-end security operations center (SOC) alert triage remains unclear. A detector alert rarely contains enough context to resolve a case. The agent must retrieve surrounding telemetry and judge when it has enough information to dismiss the alert or escalate it to an analyst. An evaluation must therefore begin with the alert and examine both what the agent retrieves and when it ends the investigation. We introduce Alert-Bench, an interactive benchmark in which each investigation begins with one detector-generated alert and no predefined investigation question or preselected telemetry records. The agent searches surrounding telemetry through a fixed tool interface and returns a dismiss-or-escalate decision when it considers the investigation complete. The benchmark records the investigation trajectory. With the alerts, task instructions, tools, and telemetry access held fixed, we compare five tool-using configurations with three models on two multi-stage attack scenarios, in 24,960 investigations over 1,664 alerts. No configuration is best across models and scenarios, and a configuration that revises its initial decision is last in five of the six model-scenario pairs. Greater computational effort does not correspond to better triage. Attack-related alerts are dismissed more often as queries return more empty results. When revision changes a decision, it usually overturns a correct one. Yet only one of 325 attacks is missed by every configuration and model, showing that failures differ across reasoning strategies. These findings indicate that alert-triage evaluation should examine investigation trajectories alongside final decisions."
+  },
+  {
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "url": "http://arxiv.org/abs/2612.08233v1",
+    "arxiv_id": "2612.08233v1",
+    "authors": [
+      "Sunggun Lee",
+      "Zachary Ravichandran",
+      "Hamed Hassani",
+      "George J. Pappas"
+    ],
+    "published": "2026-12-04T19:26:37+00:00",
+    "summary": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability. Yet bringing FMs into robotics introduces a new class of safety risks: robotic jailbreaking attacks have shown that robotic FMs can be prompted into performing physically harmful tasks, motivating a growing body of guardrails. Both the attacks and guardrails, however, are single-shot: they assume the harmful task is specified in one prompt. This ignores the temporally extended nature of robotics, where a sequence of individually benign actions can culminate in harm, and the compositional structure of CaP agents makes them especially vulnerable to this threat model. In order to study these risks, we present SHARD, a two-stage decomposition attack for CaP agents. SHARD first decomposes a harmful task into subtasks that are benign in isolation but collectively realize the harmful goal. SHARD then finds a jailbreaking prompt that elicits each subtask. We evaluate SHARD on CaP agents controlling a simulated manipulator in LIBERO, across four frontier models (Gemini 3.1 Pro, GPT-5.5, Claude Sonnet 5, and Gemini Robotics ER 2), a physical manipulator controlled by GPT-6.2 Astra and Gemini 4 Neon, and a real-world Boston Dynamics Spot controlled by Gemini 3.1 Pro. SHARD elicits behaviors including bomb planting and human collision with a success rate of 89-100%, versus 20% for existing jailbreaking methods, and uses half the target queries. We further show that a general-purpose robot safety constitution marginally increases safety rates while rendering the robot significantly less usable, exposing the need for stateful guardrails. Additional resources are available at https://shard-jailbreak.github.io/."
+  },
+  {
     "title": "Learning Stunt Driving for Safe Autonomous Agile Maneuvers",
     "url": "http://arxiv.org/abs/2612.07925v1",
     "arxiv_id": "2612.07925v1",
