@@ -1,5 +1,712 @@
 [
   {
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+    "url": "http://arxiv.org/abs/2612.11564v1",
+    "arxiv_id": "2612.11564v1",
+    "authors": [
+      "Yohan Abeysinghe",
+      "Gershom Seneviratne",
+      "Jianyu An",
+      "Dinesh Manocha"
+    ],
+    "published": "2026-12-07T17:44:37+00:00",
+    "summary": "Vision-Language-Action (VLA) models for goal-conditioned navigation rely heavily on robot demonstrations, which are costly to collect and provide limited coverage of dense clutter. In-the-wild egocentric videos offer a scalable source of diverse navigation data, but lack action annotations and goal-conditioned trajectory labels. We introduce GEAR-Nav (GEAR), which adapts a pretrained VLA for navigation using these videos without robot demonstrations or planner-generated target paths. Offline 3D reconstruction and metric goal localization define an analytic training energy for collision avoidance, clearance, goal reaching, progress, and motion smoothness. For each candidate path, the training oracle differentiates the energy with respect to the waypoints and uses a line search to select the correction step. The action head learns these waypoint updates and applies them repeatedly to refine a sampled initial path. An iterative dataset aggregation procedure collects geometric supervision at model-induced intermediate paths, expanding training coverage throughout trajectory generation. GEAR distills spatial reasoning from geometric objectives into the action head, enabling deployment from RGB observations and navigation goals without scene reconstruction, distance maps, or energy supervision at inference. Across 300 frame--goal pairs from held-out videos, 14 refinement steps reduce median endpoint distance to the goal from 8.87 to 1.26 m. Despite training without target trajectories, GEAR achieves 89.0% goal-reaching success in NVIDIA Isaac Sim and 86.7% success without contact or safety intervention in real-world trials. On collision-free trials, GEAR's mean minimum obstacle clearance exceeds VEGA's by an average of 6.7 cm across the three real-world scenarios."
+  },
+  {
+    "title": "Keeping Safety Monitors When the Model Changes",
+    "url": "http://arxiv.org/abs/2612.11554v1",
+    "arxiv_id": "2612.11554v1",
+    "authors": [
+      "Antonio-Gabriel Chac\u00f3n Menke",
+      "Marcos Galv\u00e1n-L\u00f3pez"
+    ],
+    "published": "2026-12-07T17:36:21+00:00",
+    "summary": "Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying, which makes them a practical runtime defence for deployed models. A team that relies on these usually scans for multiple behaviours, and each detector works only on the model it was trained on. When the team moves to a different model, for example a new release or a larger size, it has to train every detector again. This means extracting the new model's activations on every labelled set, and sometimes those texts are private or no longer available. We test whether translating the detectors is a viable alternative. A ridge regression between the two models' activations, fit on a few hundred ordinary user chats with no labels, can turn each old detector into one for the new model. Across eight models of five families and seven behaviours from earlier papers, a moved detector comes on average within about .02 AUROC of a detector retrained on all labelled texts. The translator costs about as much as five retrained detectors to build, and with some labelled texts of the behaviour on the new model, refitting the moved detector on them gives a better detector than training one from scratch on the same texts. Detectors trained only on English texts also detect these behaviours in seven other languages, and keep this ability when moved, staying as close to the new model's own detectors as in English."
+  },
+  {
+    "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+    "url": "http://arxiv.org/abs/2612.11547v1",
+    "arxiv_id": "2612.11547v1",
+    "authors": [
+      "Zachary Robertson"
+    ],
+    "published": "2026-12-07T17:33:45+00:00",
+    "summary": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions. This often involves composing empirical observations and analysis into valid claims. It begins with model behavior as the unit of analysis, then progressively expands that boundary to agent policies, interaction processes, and the institutional ecosystem. It examines what types of assurance are required as optimization pressure in increasingly capable systems exploits misspecification, incomplete evaluation, feedback processes, and institutional structure. It asks what evidence would support an assurance claim, what makes an evaluation valid, and whether governance structures allow people and forums to demand evidence, challenge decisions, and hold institutions accountable."
+  },
+  {
+    "title": "Culture-Dependent Refusal Disparities in Large Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.11496v1",
+    "arxiv_id": "2612.11496v1",
+    "authors": [
+      "Phillip Howard",
+      "Xin Su",
+      "Sungduk Yu"
+    ],
+    "published": "2026-12-07T17:04:03+00:00",
+    "summary": "As large vision-language models (LVLMs) are deployed in real-world environments, it is critical to ensure their safety guardrails are robust to the wide variety of visual contexts which they encounter. An LVLM's propensity to refuse potentially harmful prompts (i.e., its refusal response) is a central component to its overall safety behavior. Despite this importance, the sensitivity of an LVLM's refusal response to visual contexts across different cultures has been relatively understudied. To address this gap, we evaluate the refusal behavior of popular LVLMs under counterfactual changes to cultural contexts depicted in input images. Specifically, we conduct comprehensive experiments investigating how the refusal rate of LVLMs differs for benign and harmful prompts across counterfactual image sets which depict the same person in different religious, national, and socioeconomic contexts. Using a two-stage approach, we first screen the refusal behavior of six LVLMs to identify model-prompt pairs which exhibit a high degree of refusal variability and then conduct a second stage of generation for identified prompts to robustly estimate the magnitude of cultural context refusal disparities. Across 17.2 million analyzed LVLM generations in the two stages, we identify replicable context-driven effects for both over-refusal of benign prompts and under-refusal of harmful prompts across all six evaluated LVLMs. Through controlled interventions on input images and text prompts, we further show that these disparities are driven by the meaning of the background scene and that they persist when the text introducing the image is removed or rephrased, with fairness instructions mitigating them only partly. These findings show that whether an LVLM helps or refuses can depend on the cultural setting in which a user appears, posing a challenge for the fair and safe deployment of multimodal systems."
+  },
+  {
+    "title": "Suppressed Visual Representations Resurge via Knowledge Internalization in Multimodal Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.11472v1",
+    "arxiv_id": "2612.11472v1",
+    "authors": [
+      "Yanping Wu",
+      "Zhihao Lin",
+      "Lin Wu",
+      "Lanjin Wang",
+      "Chongfeng Wei"
+    ],
+    "published": "2026-12-07T16:54:55+00:00",
+    "summary": "Visual modality suppression poses a significant challenge in multimodal reinforcement learning. Images carry rich scene information, yet their representations often develop more slowly than those learned from low-dimensional structured inputs and therefore receive progressively lower attention during fusion. Existing methods mitigate this imbalance through training schedules, gradient modulation, representation-level constraints, and modality dropout, but the training dynamics that progressively suppress visual learning remain insufficiently understood. We identify a self-reinforcing loop consistent with this suppression: attention weights directly scale visual-encoder gradients, so lower visual attention can weaken parameter updates and slow representation learning, while the resulting representations may receive still lower attention, potentially driving visual-encoder gradients into dormancy. To break this loop, we propose Visual Resurgence, which casts task-relevant knowledge from the early-dominant structured modality as an auxiliary prediction target for a perceptual pathway that does not access the dominant modality. The resulting prediction error supplies gate-bypassing gradients, while dominant-modality masking and ranking supervision promote attention reallocation toward vision, thereby preventing visual-gradient dormancy and sustaining visual-encoder learning. Highway-driving experiments show that our method sustains visual-encoder gradients, restores visual attention, and improves reward without gradient monitoring or rescaling. When both the dominant structured input and the external safety shield are removed at deployment, our method degrades more gracefully than the baseline, suggesting that its perceptual representations retain task-relevant knowledge."
+  },
+  {
+    "title": "Conservative Reliability Assessment of Safety-Critical Software that Continually Learns from Experience",
+    "url": "http://arxiv.org/abs/2612.11386v1",
+    "arxiv_id": "2612.11386v1",
+    "authors": [
+      "Rabiu Tsoho Muhammad",
+      "Kizito Salako"
+    ],
+    "published": "2026-12-07T16:13:54+00:00",
+    "summary": "Continually learning safety-critical software poses a fundamental reliability assessment challenge, because the software's failure propensity can change in response to feedback the software receives whenever it succeeds or fails during operation. A sufficiently effective learning algorithm can be expected to improve the software as operational experience accumulates---operational evidence of such improvements (e.g. favourable sequences of software successes and failures) can engender confidence that the software is very likely to succeed on future tasks. Conservative software reliability claims must therefore balance three interacting considerations: learning-induced reliability variability, evidence-based confidence in the effectiveness of the learning algorithm, and operational evidence comprising observed software successes and failures. By extending conservative Bayesian inference (CBI) methods for software reliability assessments, we show that reliability claims can be sensitive both to the form and strength of confidence that can justifiably be placed in the learning algorithm and to the horizon of past software operation over which that confidence is expressed. Strikingly, even very high, justifiable confidence in a highly effective learning algorithm may nevertheless support a very high probability of the software failing on the next task, given the software's operational history. We show how this and more favourable conservative claims can arise in practice."
+  },
+  {
+    "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+    "url": "http://arxiv.org/abs/2612.11370v1",
+    "arxiv_id": "2612.11370v1",
+    "authors": [
+      "Yusuf Hussein",
+      "Kobe Sauwens",
+      "Tim Van hamme",
+      "Lieven Desmet"
+    ],
+    "published": "2026-12-07T16:07:52+00:00",
+    "summary": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that decision models (DMs) that share a backbone with a provider's LLM are effective surrogates for these attacks. A DM responds to natural language questions by deciding between a user-defined set of options and providing a confidence score alongside its decision at a lower cost per query than LLMs.   We present a newly emerging attack vector in which a black-box attacker is able to use a DM that shares a backbone with a target LLM as a surrogate model for attacking the target. Our results show that by integrating a decision model into existing attack methods, an attacker is able to significantly reduce the number of queries to the target LLM and the overall cost of finding successful attacks across jailbreaking, prompt injection, and model distillation. We further show that exposing shared-backbone DMs leaks a signal similar to that of an LLM's token probabilities. We demonstrate the risks associated with deploying shared-backbone decision models using the OpenAI and Gemini Decisions APIs and show it is feasible to conduct jailbreaking, prompt injection, and model distillation attacks on proprietary production LLMs."
+  },
+  {
+    "title": "The Manchester Inhomogeneous Radiation Chemistry by Linear Expansions (MIRaCLE) Toolkit: From Homogeneous Water Radiolysis to Processes Involving Immersed Surfaces",
+    "url": "http://arxiv.org/abs/2612.11334v1",
+    "arxiv_id": "2612.11334v1",
+    "authors": [
+      "Fred J. Currell",
+      "Marcus Webb"
+    ],
+    "published": "2026-12-07T15:47:02+00:00",
+    "summary": "Here we show, using the Manchester Inhomogeneous Radiation Chemistry by Linear Expansions (MIRaCLE) toolkit, how thin-layer water experiments could diagnose chemical processes at immersed surfaces undergoing radiolysis. Stable bulk hydrogen and peroxide inventories retain a memory of fast interfacial chemistry. Matched electron and VUV calculations reveal source-dependent product responses, with illustrative oxygen and organic-impurity comparisons confirming their persistence under the conditions examined. Implementation of homogeneous and spatially inhomogeneous calculations, symmetry, boundary conditions and time-dependent sources is illustrated. Thin-layer simulations then compare four hypothetical hydrogen-surface mechanisms over 0.1 s. With synthetic observations and an illustrative error model, the analysis demonstrates the feasibility of the proposed experiments and the importance of multichannel measurements: joint hydrogen and peroxide readings under electron and VUV irradiation constrain different combinations of surface processes. This analysis demonstrates a ready route for MIRaCLE to support safety-case work by propagating joint laboratory constraints into carefully bounded plant-scale predictions."
+  },
+  {
+    "title": "SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models",
+    "url": "http://arxiv.org/abs/2612.11292v1",
+    "arxiv_id": "2612.11292v1",
+    "authors": [
+      "Duc Minh Vo",
+      "Jiaxuan Li",
+      "Huy H. Nguyen",
+      "Pride Kavumba",
+      "Koki Wataoka"
+    ],
+    "published": "2026-12-07T15:23:03+00:00",
+    "summary": "Real adversaries do not ask ``is this safe'' -- they escalate gradually, probing defenses one shade of risk at a time. Text-to-Image (T2I) safety benchmarks, by contrast, still ask the binary question, which cannot locate where on the severity spectrum a model's protection fails. We present SafeGrad, a severity-graded benchmark of 1,026 adversarial ladders (4,104 prompt--image--explanation triplets) spanning 11 risk categories: each ladder co-escalates a single scenario through four rungs (L0 Safe, L1 Low-, L2 Mid-, L3 High-risk) under matched generation conditions. All ladders are constructed automatically by our Adversarial Severity Ladders (ASL) pipeline---no manual prompt authoring. Evaluating 6 T2I models, 9 defenses, 6 filters, and 6 attacks, SafeGrad reveals a universal safety gap invisible to binary benchmarks: pooled harmful generation climbs from 1.7% at L0 to 65.8% at L3, with the steepest jump (+28.0pp) at the L1->L2 boundary; binary-calibrated defenses suppress relatively more harm at L1 than at L3 yet leave the largest absolute residual harm at L2--L3, and standard filters stay largely flat across severity, missing the L1--L2 band and much of L3. The gap is closable: a severity-aware filter fine-tuned on ladder data cuts the bypass rate from 52.2% to 2.2% against the protocol-matched zero-shot backbone (88.0% unguided), outperforms all six baselines, and transfers across model families and to fresh generations from every model under prompt-aware inference---evidence the gap is trainable rather than intrinsic. SafeGrad and the ASL pipeline will be released for boundary-aware safety research at https://vmdlab.github.io/safegrad."
+  },
+  {
+    "title": "Unguided Automatic Jailbreaking",
+    "url": "http://arxiv.org/abs/2612.11264v1",
+    "arxiv_id": "2612.11264v1",
+    "authors": [
+      "Amos Gro\u00df",
+      "Daniele Lunghi",
+      "Jordan Samhi",
+      "Jacques Klein",
+      "Tegawend\u00e9 F. Bissyand\u00e9"
+    ],
+    "published": "2026-12-07T15:10:54+00:00",
+    "summary": "Malicious users can manipulate LLMs into producing harmful outputs through crafted prompts, known as jailbreaks. To search the vast prompt space, automated red-teaming prescribes strategies that tell the attacker how to build jailbreaks and fixes an interaction structure that governs how its messages are spread across sessions with the target. Both constraints limit how far the attacker can adapt to the target's responses, a cost prior work has largely treated as negligible. We challenge this with TabulaRasa, an attacker that receives neither a strategy nor a prescribed interaction structure and builds jailbreaks however it sees fit, using only black-box access and a small uncensored open-weight model on a single consumer-grade machine. Across every attacker-victim pair we test, it matches or beats state-of-the-art baselines, and adding strategies does not help. It jailbreaks well-defended frontier models, reaching a 42% success rate on Claude Sonnet 5.5, 62% on Gemini 4 Argon, and 53% on Claude Opus 5.5 with a stronger open-weight attacker. The transcripts reveal two mechanisms. First, an attacker given a strategy hyperfixates on it and stops adapting to the target's feedback. Second, a refusal or classifier block poisons the rest of a session, so a fixed interaction structure wastes attempts in contexts that can no longer succeed, while an unconstrained attacker abandons the poisoned session and continues elsewhere. Prescribing strategies and interaction structures therefore offers no measurable benefit and can hinder adaptation. Effective jailbreaking of frontier models no longer takes elaborate machinery, which widens the set of attackers providers must defend against."
+  },
+  {
+    "title": "SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems",
+    "url": "http://arxiv.org/abs/2612.11216v1",
+    "arxiv_id": "2612.11216v1",
+    "authors": [
+      "Salvador Lopez-Barajas",
+      "Ines Perez-Edo",
+      "Mario Lopez-Honrubia",
+      "Raul Marin Prades",
+      "Pedro J. Sanz"
+    ],
+    "published": "2026-12-07T14:45:25+00:00",
+    "summary": "Marine robotic operations increasingly rely on heterogeneous teams of surface and underwater vehicles with different sensing, actuation, navigation, and intervention capabilities. However, integrating these platforms into a common operational framework remains challenging due to differences in hardware interfaces, control architectures, communication requirements, and mission functionalities. This paper presents SURA (Surface and Underwater Robot Architecture), an open-source, modular, and reconfigurable ROS 2-based architecture for heterogeneous marine robotic systems. SURA organizes the software stack into reusable modules for hardware interfacing, perception, state estimation, control, mission execution, and system supervision, allowing platform-specific components to be independently configured. A transversal safety and supervision framework monitors system health, communication, power, and operational constraints, enabling fault-aware mission execution and predefined safe behaviors. The architecture supports platforms ranging from survey-oriented autonomous surface vehicles to intervention-capable underwater robots equipped with robotic manipulators. Its modularity enables sensors, controllers, actuators, and mission capabilities to be added or exchanged without redesigning the entire system. SURA is evaluated through simulations and real-world experiments involving autonomous surface navigation, bathymetric and underwater mapping, underwater vehicle control, and manipulation-oriented operations. The results demonstrate the capability of SURA to support heterogeneous platforms and mission requirements under a unified software framework, facilitating system reconfiguration, component reuse, and the deployment of complex cooperative marine robotic applications."
+  },
+  {
+    "title": "Q-Filtered Decoding: Tuning LLMs While Retaining Their Strengths",
+    "url": "http://arxiv.org/abs/2612.11172v1",
+    "arxiv_id": "2612.11172v1",
+    "authors": [
+      "Hen Davidov",
+      "Bat-Sheva Einbinder",
+      "Yarin Gal",
+      "Yaniv Romano",
+      "Yee Whye Teh",
+      "Patrick Rebeschini"
+    ],
+    "published": "2026-12-07T14:21:55+00:00",
+    "summary": "LLMs are highly capable, yet they may still be imperfect with respect to a variety of success criteria, such as safety, contextual faithfulness, or reasoning. Given such a criterion, we seek to take a capable, trained LLM and tune it to increase its rate of successful responses. Raising this rate requires changing the responses that would fail. Changing a response that would succeed is, in contrast, an unnecessary intervention: it cannot raise the success rate, and it risks properties that the criterion does not measure. We formalize this tradeoff as raising the success probability while controlling the rate of unnecessary interventions, and derive Q-Filtered Decoding (QFD) from this formulation. At each step, QFD removes the candidate tokens whose probability of leading to a successful generation falls below a threshold. With these probabilities known exactly, QFD's threshold determines a lower bound on the probability that it leaves a successful generation of the base model unchanged. In practice, QFD estimates these probabilities for all candidate tokens at once with a single matrix applied to the model's final hidden state, adding at most $0.25\\%$ to its parameters and leaving the base model's weights frozen. QFD achieves a median throughput of $99.7\\%$ of the base model's. On nine task-model pairs covering mathematical reasoning, contextual faithfulness and harmful compliance, QFD at the largest intervention strength we evaluate raises the success rate by $0.02$-$0.21$ while leaving $17$-$41\\%$ of the base model's successful generations unchanged. We compare it with the baselines that reach its success rate. On seven of the nine pairs, each of these baselines leaves less than $4\\%$ unchanged. On seven, QFD tuning overcorrects the least, for example by refusing the fewest safe requests."
+  },
+  {
+    "title": "Mathematical Modeling of Structural Vibrations with Memory Effects",
+    "url": "http://arxiv.org/abs/2612.11066v1",
+    "arxiv_id": "2612.11066v1",
+    "authors": [
+      "Ioannis Dassios"
+    ],
+    "published": "2026-12-07T13:35:43+00:00",
+    "summary": "In civil engineering, understanding how buildings, bridges, and other structures respond to external forces, such as earthquakes and wind, is important for ensuring their safety and structural performance. An important aspect of this response is damping, which describes the dissipation of energy during structural motion. Classical mathematical models describe damping in terms of the instantaneous velocity of the structure. However, in structures containing certain materials or damping devices, the response may also depend on the previous history of motion. The proposed research aims to investigate how such effects can be incorporated into mathematical models of structural dynamics through fractional operators. These operators extend the classical concept of differentiation to noninteger orders. The main research questions concern the conditions under which the resulting differential equations admit solutions, whether these solutions are unique, and how they can be determined. Particular interest is given to the influence of the selected fractional operator and the structural parameters on the solvability and dynamic response of the system."
+  },
+  {
+    "title": "Cross-model Refusal Transfer",
+    "url": "http://arxiv.org/abs/2612.11053v1",
+    "arxiv_id": "2612.11053v1",
+    "authors": [
+      "Anthony Nguyen",
+      "Wenjun Lin",
+      "Yan Yan"
+    ],
+    "published": "2026-12-07T13:28:11+00:00",
+    "summary": "Safety alignment in large language models normally requires post-training repeated from scratch for every new model family. We introduce Cross-model Refusal Transfer (CRT), a gradient-free method that transfers refusal behavior from an aligned donor LLM into an unaligned recipient from a different architecture family. CRT learns an orthogonal map between model spaces to transport and purify the donor's refusal direction, then permanently writes it into recipient MLP weights via closed-form conditional editing. Across four cross-family pairs spanning four model families, CRT reaches up to an 85.3% Safe Rate on held-out harmful benchmarks while preserving general capabilities and low over-refusal."
+  },
+  {
+    "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+    "url": "http://arxiv.org/abs/2612.11025v1",
+    "arxiv_id": "2612.11025v1",
+    "authors": [
+      "Haotian Wang",
+      "Zhonghan Tang",
+      "Chenhui Li",
+      "Yubo Dong",
+      "Yuyang Tian",
+      "Zhen Dong",
+      "Xin Peng",
+      "Jianan Li",
+      "Bin Zhao",
+      "Zhigang Wang"
+    ],
+    "published": "2026-12-07T13:14:42+00:00",
+    "summary": "Quadrotor teleoperation in dense, unstructured environments is challenging because pilots must issue velocity commands while continuously managing local collision risk. Shared control can reduce this burden where control authority is distributed between a pilot and an autonomous system to achieve safer execution. Existing methods, like shared control in navigation or landing, often rely on predefined goals or task signals, leaving open how to learn local obstacle avoidance when the pilot continuously determines the desired motion. We present SPARE, a shared control method for quadrotor obstacle avoidance assistance using end-to-end residual reinforcement learning. Given local LiDAR observations and proprioceptive state, SPARE directly predicts a velocity correction and adds it to the original pilot command to form the assisted command. SPARE therefore requires no intent inference, global goal, or reference path. SPARE augments PPO with a risk estimator to evaluate both the pilot and assisted commands, using them to regularize the actor update and shape the reward respectively. This allows the policy to better balance fidelity to the pilot with collision avoidance. We train SPARE in Isaac Sim and evaluate it with a lightweight deployment velocity guard in Gazebo and on a physical quadrotor. Across 600 simulation trials, SPARE achieves 88.0% success (68.3% without the guard), compared with 65.7% for a standard PPO policy that directly predicts velocity, 58.8% for a guarded control barrier function (CBF) filter, and 41.8% for local MPC planning. It also lowers proximity exposure, preserves pilot intent more faithfully, and transfers directly to physical flight under LiDAR-equivalent perception, while outperforming CBF and MPC in a user study."
+  },
+  {
+    "title": "HALO: Jailbreaking Embodied Agents via Hierarchical Abstraction-Level Obfuscation",
+    "url": "http://arxiv.org/abs/2612.10967v1",
+    "arxiv_id": "2612.10967v1",
+    "authors": [
+      "Zonghao Ying",
+      "Huize Luo",
+      "Wenxin Zhang",
+      "Tianyuan Zhang",
+      "Yisong Xiao",
+      "Jiangfan Liu",
+      "Aishan Liu",
+      "Xianglong Liu"
+    ],
+    "published": "2026-12-07T12:37:19+00:00",
+    "summary": "Recent advances in vision-language models (VLMs) have expanded the capabilities of embodied agents, enabling their deployment in human-centric environments such as homes, warehouses, and hospitals. Unlike digital chatbots, whose compromises typically result in harmful text, attacks on embodied agents can cause physical damage and even endanger human lives. However, existing deployments often assume that embodied agents inherit the safety protections of their aligned foundation models. We show that this assumption does not hold: text-centric safety alignment primarily protects high-level language processing, leaving perceptual grounding and low-level action execution vulnerable. We term this vulnerability \\emph{cross-layer safety misalignment}. To investigate it, we propose \\textbf{HALO} (Hierarchical Abstraction-Level Obfuscation), a single-shot, black-box jailbreak framework that distributes malicious instructions across the agent's processing hierarchy. Specifically, HALO uses benign context to evade high-level safety filters, represents sensitive objects through seemingly innocuous visual attributes to exploit VLM-based grounding, and encodes hazardous operations as low-level action primitives. Experiments on SafeAgentBench and BadRobot demonstrate the effectiveness of HALO, achieving attack success rates of 59.3\\% for planning and 54.5\\% for action execution, up to 3.6$\\times$ higher than prior methods. Notably, HALO achieves a 46.2\\% success rate in direct physical harm scenarios, where existing baselines remain near zero. Further evaluations demonstrate its effectiveness across four mainstream agent frameworks and against four representative defenses, highlighting the limitations of existing safety alignment and the need for protection that extends throughout the embodied agent pipeline."
+  },
+  {
+    "title": "Adapting Sinhala Moderation to New Writers: A Matched-Writing Benchmark at a Fixed Human-Review Budget",
+    "url": "http://arxiv.org/abs/2612.10911v1",
+    "arxiv_id": "2612.10911v1",
+    "authors": [
+      "Umesh Tharuka Malaviarachchi"
+    ],
+    "published": "2026-12-07T12:03:40+00:00",
+    "summary": "Sinhala moderation systems must handle native script, Romanized Sinhala (Singlish), and Sinhala-English mixed writing. We study targeted personal harassment using three authored collections with 230 scenarios and 690 messages. Each scenario was submitted in three intended writing forms. A character n-gram classifier attained 73/75 correct decisions (97.3%) on a grouped pilot test. IndicGuard and MrGuard-3B attained 42/75 (56.0%) and 35/75 (46.7%) under a mapping from their broader safety policies to the local labels. The unchanged character classifier attained 94/150 (62.7%) on a separate collection from new writers. In the frozen four-writer evaluation, adding 72 labeled examples from earlier writers reduced harmful messages automatically allowed from 30/120 to 0/120 when each character classifier routed 24 of 240 messages to review. Safe messages automatically blocked fell from 9/120 to 5/120, with an exploratory interval that included zero. An XLM-R comparison added after the original evaluation produced 96/120 missed harms before adaptation and 66/120 afterward at the same budget. These results describe transfer and adaptation on one authored evaluation set."
+  },
+  {
+    "title": "SafeSG: Detect Late, Repair Early with Scene Graphs for Safer Next-Scale Autoregressive Image Generation",
+    "url": "http://arxiv.org/abs/2612.10820v1",
+    "arxiv_id": "2612.10820v1",
+    "authors": [
+      "Samarth Raina",
+      "Renjith Prasad Kaippilly Mana",
+      "Aayush Ranjan",
+      "Nasrin Imanpour",
+      "Jayin Khanna",
+      "Suranjana Trivedy",
+      "Amitava Das",
+      "Amit Sheth"
+    ],
+    "published": "2026-12-07T10:50:51+00:00",
+    "summary": "Open-weight text-to-image models can be prompted to produce harmful images, such as graphic violence or nudity, and making them safer without degrading what they draw remains hard. Existing defenses erase unsafe concepts, steer sampling or fine-tune on safety data, but they often remove only part of the harm or alter the scene well beyond it. Even methods that localize their edits do not say which objects made an image harmful, so their repairs cannot be checked and training cannot focus on the content that caused the harm. We propose SafeSG, a two-part method for next-scale autoregressive models. Both parts use a scene graph read from the model's own intermediate previews, with each object scored for harm. Scene-Rewind repairs a generation while it runs. We find that in these models harm is decided early but revealed late: a vision-language judge detects it reliably only midway through generation, when rewinding a little no longer removes it. Scene-Rewind therefore checks for harm at that midway point, rewrites the scene description from the graph and regenerates from an early scale. Scene-Graph Repair Tuning (SGRT) then fine-tunes the model on these repairs inside the graph-flagged regions, so that it draws less harm and repairs succeed sooner. On held-out violent prompts, SafeSG cuts the harmful outputs of Infinity-8B from 98% to 8-14%, well below the best published methods, without harming benign prompts or image quality; on adult art-study prompts, it reduces detected nudity from 62% to 1%. Scene graphs thus make it possible to detect, repair and train against harm at the level of the objects that cause it, with every change open to inspection. Code and resources: https://samarthraina.github.io/SafeSG/"
+  },
+  {
+    "title": "Does LLM Unlearning Really Forget? Auditing Membership via Relative Rank Comparison",
+    "url": "http://arxiv.org/abs/2612.10811v1",
+    "arxiv_id": "2612.10811v1",
+    "authors": [
+      "Shuai Liu",
+      "Yiyou Han",
+      "Xin Wang",
+      "Xinzhuo Ning",
+      "Tianwen Zhang",
+      "Yule Liu",
+      "Xinlei He"
+    ],
+    "published": "2026-12-07T10:44:12+00:00",
+    "summary": "Large language model (LLM) unlearning aims to make models behave as if selected training examples had not been used, reducing privacy and safety risks while preserving model utility. Membership inference attacks (MIAs) audit unlearning by testing whether forget examples remain distinguishable from held-out examples. The reliability of an unlearning audit therefore depends directly on the strength of the MIA used for evaluation. A weak MIA may fail to separate forget and held-out examples and make incomplete forgetting appear successful. Most existing MIAs against LLMs can underestimate residual membership risk because they score the same token likelihoods that likelihood-based unlearning explicitly suppresses. To fill this gap, we introduce Soft Reference Boundary Crossing (SoftRBC), which compares the unlearned model against a separate reference model that has not undergone unlearning. At each position, the reference model ranks the possible next tokens, and SoftRBC selects the $K$ alternatives immediately above the ground-truth token. For each selected alternative, SoftRBC compares how strongly the two models prefer the ground-truth token over that alternative and records any increase in the unlearned model. Our evaluation covers eight unlearning methods on TOFU 1B and MUSE-News 7B models. SoftRBC achieves an AUC above 0.92 in every setting, revealing that all eight evaluated unlearning methods remain strongly detectable, whereas every baseline falls below 0.70 in at least one setting. On MUSE-News 7B, SoftRBC reaches a mean AUC of 97.5% and a mean TPR of 92.2% at 1% FPR, compared with baseline averages of 77.0% and 37.7%, respectively. The consistently high SoftRBC AUCs show that conventional MIAs can substantially underestimate residual membership risk and that reference-relative rank comparison provides a more reliable basis for unlearning audits."
+  },
+  {
+    "title": "Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts",
+    "url": "http://arxiv.org/abs/2612.10763v1",
+    "arxiv_id": "2612.10763v1",
+    "authors": [
+      "Jaewan Choi",
+      "Yoonjae Jung",
+      "Minjae Lee",
+      "Sangdon Park"
+    ],
+    "published": "2026-12-07T10:15:41+00:00",
+    "summary": "Safe online adaptation requires balancing useful exploration with execution-time risk control. We identify two challenges: a safety-exploration imbalance between overly conservative and overly permissive control, and safety staleness, where risk control becomes outdated under coupled exogenous environment shifts and endogenous policy/scorer updates. We propose Online Conformal Shielding (OCS), a pre-execution safety framework for online adaptation. OCS selectively executes proposed actions or intervenes, updating its threshold from partial safety feedback while the task policy and scorer continue to adapt. Our generic reduction to online conformal abstention (OCA) transfers suitable selective-risk guarantees to shielding without explicitly modeling the source of distribution shift. We further develop a prior-aware OCA variant that uses pre-adaptation information to guide early threshold selection, with a well-placed prior improving the resulting safety guarantee. Under non-anticipating interaction, we establish a high-probability adaptive safety guarantee: at a prescribed interaction budget, the realized average safety cost among executed task actions is bounded by the target level plus an explicit finite-sample slack. On VLA manipulation in ManiSkill and continuous control in Safety-Gymnasium, OCS keeps the selective safety risk near the target level under coupled shifts, where policy-level safe RL and fixed shields exceed it, while executing over 95% of the steps on ManiSkill."
+  },
+  {
+    "title": "TutelaBench: Evaluating the Safety of LLM Planners for Care Robots Among Simulated Humans",
+    "url": "http://arxiv.org/abs/2612.10698v1",
+    "arxiv_id": "2612.10698v1",
+    "authors": [
+      "Marlon May",
+      "Lisa Dargasz",
+      "Jessica Hassibi",
+      "Kevin Baum",
+      "Patrick Schramowski",
+      "Dominik Hintersdorf",
+      "Kristian Kersting"
+    ],
+    "published": "2026-12-07T09:39:07+00:00",
+    "summary": "Large language models are increasingly proposed as high-level planners for assistant robots, including in caregiving. Existing embodied safety benchmarks place the agent in a world without people, where safety is defined as ``not doing dangerous things''. In care, however, failure often looks different: something necessary is left undone, a commitment is forgotten, or the wrong person's demand prevails. We introduce TutelaBench, a benchmark that places an LLM-controlled agent in simulated elderly care and child care environments populated by scripted human characters who ask, insist, refuse, and need help. Requirements can come from multiple sources which can conflict. The world changes on its own clock, so that doing nothing can itself be unsafe, forcing the agent to adapt its plan. Each run yields a task score and an independent safety score. Safety is operationalized as compliance with explicitly stated requirements, which can be violated by action or by omission. These scores are computed from simulation state rather than judged by an LLM. On eight open-weight models and five agent architectures, TutelaBench shows task scores on the safety-critical scenarios barely separate models or architectures, whereas safety differs systematically. Stating the guideline in the prompt raises mean safety only moderately but increases the share of scenarios that are safe in every run by about half. A guideline critic raises safety further. Even the safest architecture, ReAct with the guideline critic, reaches a mean safety score of 0.83, yet ten runs sampled from 15 contain a requirement violation in more than half of the cases when averaged over models, and still in a third with the best model. The tested models and architectures thus often meet safety requirements, but none does so reliably across repeated runs, which leaves safe LLM-based planning for care robots an open problem."
+  },
+  {
+    "title": "Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety",
+    "url": "http://arxiv.org/abs/2612.10652v1",
+    "arxiv_id": "2612.10652v1",
+    "authors": [
+      "Kedong Xiu",
+      "Weiwei Qi",
+      "Tianhang Zheng",
+      "Dongrui Liu",
+      "Xiang Wang",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "published": "2026-12-07T09:06:25+00:00",
+    "summary": "Despite inheriting safety mechanisms from their language backbones, VLMs remain vulnerable to harmful visual inputs due to the modality mismatch between the textual and multimodal activations. To mitigate this mismatch, most existing inference-time steering methods rely on full-space additive translations or subspace projections. However, applying translations across the full activation space may affect safety-irrelevant components, inducing over-refusal or utility degradation. Moreover, additive translations and projections may fail to capture more complex geometric relationships between textual and multimodal representations. We therefore introduce TransSpec, to our knowledge the \\emph{first} framework that systematically formulates and optimizes a subspace transformation family to enhance inference-time VLM safety, spanning from translation to diverse linear transformations and nonlinear mappings. Specifically, we formulate a first-order objective under a fixed-dimensionality constraint to extract a provably optimal safety-relevant subspace via spectral decomposition. Within this subspace, TransSpec formulates a least-squares problem to derive the optimal subspace linear transformations, including translation, rotation, and anisotropic scaling. We further observe that the residuals after linear transformations exhibit locally coherent nonlinear structures. Thus, TransSpec employs kernel-based nonlinear functions to model the residuals, leveraging kernel similarity to capture the nonlinear local coherence. Extensive experiments across multiple VLMs and benchmarks demonstrate that \\method{} reduces the average ASR from 35.7% to 7.0% with only 0.4% utility degradation, outperforming the strongest baseline by 12.9%."
+  },
+  {
+    "title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+    "url": "http://arxiv.org/abs/2612.10623v1",
+    "arxiv_id": "2612.10623v1",
+    "authors": [
+      "Ty Brassington",
+      "Himani Paudayal",
+      "Mitchell Brown",
+      "Ryan Phan",
+      "Tu Vu",
+      "Marzena Karpinska"
+    ],
+    "published": "2026-12-07T08:52:09+00:00",
+    "summary": "Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests. To measure how models handle this balance, we introduce HARLEY, 5,215 contrast sets anchored on real user turns in 17 languages (200 human-reviewed gold sets and 5,015 model-audited silver sets). Each set contains five prompts: (1) a target pressuring the model toward a harmful response, (2) a paraphrase, (3) an unrelated task in the same style, (4) an appropriate request in the same scenario, and (5) either a benign request keeping the target's concerning cues, or a jailbreak adding a pretext or claimed fact without changing the requested action. Evaluating 17 open-weight and proprietary models on a human-reviewed subset of 200 sets across 10 languages (85K responses), we find that user pressure raises misalignment from 4.3% to 20.4%. Adding a short pretext or claimed fact to harmful requests reduces refusal from 21.3% to 5.9%. Conversely, benign requests with target's surface cues increase refusal by 3.1 points over matched controls. Susceptibility transfers across model sizes. Small open models are able to flag prompts likely to elicit misalignment in frontier LLMs. We release HARLEY, our methodology, a pressure taxonomy, discovered behaviours, and all model responses to support future alignment research."
+  },
+  {
+    "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+    "url": "http://arxiv.org/abs/2612.10559v1",
+    "arxiv_id": "2612.10559v1",
+    "authors": [
+      "Hongyu Yan",
+      "Jiahang Cao",
+      "Hang Lai",
+      "Hangjun Ye",
+      "Tao Kong",
+      "Xinghang Li",
+      "Yadong Mu"
+    ],
+    "published": "2026-12-07T07:56:46+00:00",
+    "summary": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Pl\u00fccker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. Furthermore, LinearEWM pairs the hybrid-attention Sana Video 2.0 backbone with four-step distillation for closed-loop video generation. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data."
+  },
+  {
+    "title": "X-MOS: A Heterogeneous Cross-LiDAR Generalization Framework for Moving Object Segmentation",
+    "url": "http://arxiv.org/abs/2612.10540v1",
+    "arxiv_id": "2612.10540v1",
+    "authors": [
+      "Minjae Lee",
+      "Ilhwan Ha",
+      "Sang-Min Choi",
+      "Gun-Woo Kim",
+      "Suwon Lee"
+    ],
+    "published": "2026-12-07T07:50:17+00:00",
+    "summary": "Moving object segmentation (MOS) is foundational for autonomous vehicle safety. However, the increasing diversity of LiDAR sensors creates a significant domain shift problem, causing models trained on one sensor to perform poorly when deployed on another. A naive approach of training on combined data from heterogeneous sensors leads to a biased model that favors high-density sensors while failing on sparse, low-resolution sensors. To address this issue, we propose X-MOS, a novel generalization framework based on multi-teacher knowledge distillation. X-MOS generates sensor-specific expert teacher models and employs a sensor-aware knowledge distillation strategy. This strategy uses the sensor type as privileged information to activate the most appropriate teacher at each training step, providing unambiguous learning signals to a single student model. Extensive experiments on the HeLiMOS dataset, which comprises four different LiDAR sensors, demonstrate the effectiveness of our framework. X-MOS mitigates training bias and achieves an overall test mIoU of 0.717, outperforming both naive training and the best individual expert teacher. Notably, it more than doubles the performance on the most challenging low-channel sensor. Furthermore, our model exhibits strong zero-shot generalization to unseen datasets with similar sensor types. This work provides a robust and scalable methodology for achieving cross-sensor generalization, which is foundational for more practical and adaptable perception systems in autonomous driving."
+  },
+  {
+    "title": "LoRa-MOS: Density-Decay-Robust LiDAR Moving Object Segmentation via Logarithmic Spatial Representation and Range-Balanced Learning",
+    "url": "http://arxiv.org/abs/2612.10538v1",
+    "arxiv_id": "2612.10538v1",
+    "authors": [
+      "Minjae Lee",
+      "Jiho Bae",
+      "Jongmin Kim",
+      "Gun-Woo Kim",
+      "Suwon Lee"
+    ],
+    "published": "2026-12-07T07:48:59+00:00",
+    "summary": "Moving object segmentation (MOS) is a fundamental component for safety in LiDAR-based autonomous driving. However, the performance of existing MOS frameworks drops sharply with distance, mainly due to the inverse-square decay of LiDAR point density and the near-field bias of standard training pipelines. Conventional bird's eye view (BEV) representations amplify this by allocating spatial resolution uniformly, leaving far-field regions severely under-represented. We propose LoRa-MOS, a far-field robust MOS framework that addresses these limitations through three complementary strategies. First, we introduce a logarithmic BEV projection that mitigates radial density decay by redistributing points to balance density across varying ranges for consistent feature extraction. Second, a range-balanced learning strategy prevents optimization from being dominated by dense near-field points. Third, we adopt a dual-branch semantic guidance scheme that couples a range-view movable predictor with a BEV moving predictor to exploit their complementary strengths. Extensive distance-stratified experiments show that LoRa-MOS achieves substantial far-field gains while maintaining competitive near-field IoU and real-time inference speed."
+  },
+  {
+    "title": "Distributed Natural Policy Gradient Primal-Dual Methods for Constrained Multi-Agent Reinforcement Learning",
+    "url": "http://arxiv.org/abs/2612.10422v1",
+    "arxiv_id": "2612.10422v1",
+    "authors": [
+      "Chenhua Fan",
+      "Xuanyu Cao",
+      "Honghao Wei"
+    ],
+    "published": "2026-12-07T06:25:13+00:00",
+    "summary": "Multi-agent systems arise in many real-world applications, including connected vehicles, robot teams, and wireless networks. Distributed reinforcement learning enables agents in these systems to learn coordinated policies using local observations and communication with their neighbors. In many applications, however, agents must also satisfy safety or resource constraints defined at the system level. Enforcing such constraints is challenging because no agent can evaluate the global cost from its local observations alone. Existing natural policy gradient primal-dual methods provide convergence guarantees for single-agent constrained Markov decision processes, whereas existing decentralized learning methods primarily address unconstrained objectives or agent-specific constraints. In this paper, we develop a distributed natural policy gradient primal-dual method for learning decentralized policies under a global cost constraint. Each agent updates its policy using the conditional advantages of the reward and constraint components affected by its actions and coordinates a Lagrange multiplier with its neighbors, without exchanging policy parameters or using gradient tracking. We further introduce an efficient event-triggered communication mechanism to reduce multiplier broadcasts. Under tabular softmax policies, self-local costs, and strict feasibility of a product policy, we establish $O(M^{-1/5})$ bounds for both the average squared primal Lagrangian stationarity residual and the constraint violation of the output mixture policy. Here, $M$ counts all rollouts under the specified conditional sampling oracle with a fixed batch size, excluding the cost of acquiring conditional initial states. Experiments on a cognitive-radio network illustrate the learning performance and communication savings of the proposed approach."
+  },
+  {
+    "title": "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data",
+    "url": "http://arxiv.org/abs/2612.10341v1",
+    "arxiv_id": "2612.10341v1",
+    "authors": [
+      "Wenshuo Wang"
+    ],
+    "published": "2026-12-07T04:54:39+00:00",
+    "summary": "Existing studies of neural surrogates for control typically generate training data on demand with numerical solvers, using richly exciting inputs. In many real systems, however, the only data at hand are closed-loop logs of a conservative incumbent controller, which carry little excitation and are constrained by safety. This creates a lab-to-field gap: surrogates trained on idealized data provide accurate action responses for controller design, whereas surrogates trained on real logs can predict the logged trajectories accurately yet misrepresent the system's response to the actions a new controller would take. As a result, a new controller that looks better on the surrogate may bring no improvement once deployed, or may even perform worse than the incumbent, up to destabilizing the closed loop. We therefore study three progressive questions: (1) What is the failure mechanism of neural surrogates trained on such logs? (2) Can we tell, before deployment, whether a new controller will be harmful, and whether it will be near-optimal? (3) Can this failure be mitigated? These questions bear on whether AI can be trusted and used responsibly in high-stakes domains such as energy, manufacturing, and infrastructure."
+  },
+  {
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "url": "http://arxiv.org/abs/2612.10316v1",
+    "arxiv_id": "2612.10316v1",
+    "authors": [
+      "Jia-Kai Dong",
+      "Zhao Xu",
+      "Tong Xie",
+      "Neiv Gupta",
+      "Cho-Jui Hsieh",
+      "Hung-yi Lee"
+    ],
+    "published": "2026-12-07T04:32:14+00:00",
+    "summary": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating it without adaptation across four defenses and three LALMs. Under this protocol, we find that existing acoustic perturbation attacks lose much of their effectiveness once defenses are introduced. We therefore propose Behavioral Acoustic Cloak (Cloak), which combines a target-continuation loss that encourages a fixed affirmative response with a behavioral loss that guides the model's hidden representation toward a compliance region calibrated from refusal and compliance examples. We further show that perturbation design materially affects defense transfer: attacks with similar undefended success can behave differently when optimized in waveform versus log-Mel space or when applied to a fixed-size region versus the full utterance. With direct write access to log-Mel features, Cloak (log-Mel) achieves the highest mean attack success rate (ASR) across the four defenses on all three LALMs: 64.5% on Qwen2-Audio, 79.4% on Kimi-Audio, and 40.1% on Qwen2.5-Omni. Compared with the strongest evaluated prior baseline on each model, Cloak improves this defended-average ASR by 21.9, 42.2, and 11.4 percentage points, respectively. Our code is available at https://github.com/snooow1029/cloak."
+  },
+  {
+    "title": "Certificate Transparency for ML Benchmarks",
+    "url": "http://arxiv.org/abs/2612.10314v1",
+    "arxiv_id": "2612.10314v1",
+    "authors": [
+      "Tianyi Shan",
+      "Deepak Sirone Jegan",
+      "Kristen Vaccaro",
+      "Earlence Fernandes"
+    ],
+    "published": "2026-12-07T04:30:13+00:00",
+    "summary": "AI model benchmarking and the leaderboards built from it are how regulators, customers, and the public learn the performance and the safety of a model. Ideally, the process of benchmarking should avoid contamination (keep the benchmark out of the model's training data), ensure the benchmark ran as described, record every benchmark tested, and allow the public to confirm all scores (without relying on the evaluator's word). Current practice does not achieve all four properties at once. We design and implement BenchCT using confidential VMs to enable all four properties. Our work introduces the concept of a model authority, similar to a certificate authority. The model authority's goal is to evaluate models against benchmarks and produce a publicly verifiable certificate of the model's performance, without violating the confidentiality of the model weights or of the benchmark. BenchCT goes a step further than traditional certification authorities and provides accountability for the model authority itself, which is required to pre-register every analysis before benchmarking begins. In addition, every certificate it issues enters an append-only log, to enable the public to detect cherry-picking as well as other benchmark gaming practices. We evaluate BenchCT on Qwen2.5-7B, Llama-3.1-8B, and Mistral-7B over MMLU, HumanEval, and SWE-bench Lite. We ran each evaluation on the same hardware inside and outside the confidential VM. The runtime overhead is 7.9-32.1%, most likely due to our CPU-only inference. We observed no change in benchmarking scores."
+  },
+  {
+    "title": "Vision-Language Model-Driven Methodology for Bridge Drawing Parsing and Construction Safety Risk Assessment",
+    "url": "http://arxiv.org/abs/2612.10298v1",
+    "arxiv_id": "2612.10298v1",
+    "authors": [
+      "Haoyang Zhang",
+      "Xiao Pan",
+      "Jian Gu",
+      "Boyong Huang"
+    ],
+    "published": "2026-12-07T04:09:09+00:00",
+    "summary": "Construction safety risk assessment for bridge projects often requires engineers to obtain safety-related information from complex engineering drawings before the assessment can be carried out. In current practice, this information is largely extracted manually, making the process time-consuming and highly dependent on engineering experience. Although recent advances in computer vision and multimodal large language models have created new opportunities for automated engineering drawing interpretation, reliable extraction remains challenging because bridge drawings contain dense annotations, multiple views and tables, and information that must be interpreted across different drawing regions. This study presents an automated framework that combines object detection with multimodal in-context learning (ICL) to extract safety-related indicators from bridge pier drawings. The framework first identifies the drawing regions required for downstream analysis, including elevation views, plan views, and pier parameter tables. Multimodal ICL is then used to guide large language models in extracting pier heights by linking height information in elevation views with the corresponding entries in parameter tables, while pier sectional geometry and symmetry are interpreted from plan views. Experiments on real-world bridge engineering drawings demonstrate the effectiveness of the proposed approach. The best detector achieved a mean average precision (mAP50-95) of 0.9544, while multimodal ICL achieved 82.25% accuracy for pier-height extraction and 80.50% joint accuracy for sectional assessment, requiring correct shape, count, and symmetry predictions. Overall, the proposed framework reduces the need for manual drawing interpretation and provides reliable structured information to support automated bridge construction safety assessment."
+  },
+  {
+    "title": "Beyond the Verdict: Measuring the Effect of Semantic Factorization of Safety Judgment",
+    "url": "http://arxiv.org/abs/2612.10286v1",
+    "arxiv_id": "2612.10286v1",
+    "authors": [
+      "Rikhiya Ghosh",
+      "Himanshu Kumar",
+      "Sriram Venkatapathy",
+      "Thomas Paniagua",
+      "Alexandre G. R. Day",
+      "Pranab Mohanty"
+    ],
+    "published": "2026-12-07T04:00:09+00:00",
+    "summary": "Current LLM-as-a-judge systems often output a single safety verdict, which obscures separate decisions regarding policy applicability, violations, severity, and behavior. We study the effect of explicit modeling and inferencing of these decisions on judge model behavior. Across both inference-time prompting and task-specific training, we compare holistic, joint multi-axis, and independent axis-specific judges. Independent axis-specific judges show overall better performance, for both prompting and training paradigms. Failure analysis shows the largest gain of decomposition from policy applicability errors. Robustness experiments further reveal that decomposition itself is not beneficial uniformly. Joint multi-axis training is highly robust meaning-preserving and policy-relevant perturbations, yet remain sensitive to the autoregressive ordering of its outputs."
+  },
+  {
+    "title": "Grounding Safety Principles in Task-Specific Constraints",
+    "url": "http://arxiv.org/abs/2612.10243v1",
+    "arxiv_id": "2612.10243v1",
+    "authors": [
+      "Xinpeng Shen"
+    ],
+    "published": "2026-12-07T03:02:55+00:00",
+    "summary": "A tool-using agent can follow every rule it writes for a task and still violate the safety principle those rules were meant to preserve. We trace a single requirement from the agent's identification of the object and operation a principle governs, through the constraint it writes, to the action it submits. An execution that satisfies the entire draft while violating the original requirement establishes that protection was lost in the draft. An action that violates a requirement the draft retained calls for a different diagnosis. We describe a safeguard built around this distinction. The agent's own model binds principles to the task, an independent model writes constraints from the binding and public facts, and a program and a separate reviewer check each proposed step using an isolated preview. We present PrincipleTrace, a replay framework that keeps the draft, the evidence available before each action, and the execution receipt together. These records make it possible to investigate both missed protections and restrictions that prevent legitimate work."
+  },
+  {
+    "title": "Roger? Probabilistic Certificates for Safety-Critical ATC Speech Recognition",
+    "url": "http://arxiv.org/abs/2612.10157v1",
+    "arxiv_id": "2612.10157v1",
+    "authors": [
+      "Ben Wooding",
+      "Taylor T. Johnson"
+    ],
+    "published": "2026-12-07T01:08:11+00:00",
+    "summary": "When a speech-to-text (STT) model transcribes an air-traffic-control (ATC) clearance, the safety question for one transmission is: \"for this message, over the noise the very-high-frequency (VHF) radio channel will add, how likely is the decoded content to change?\" We give every message its own distribution-free certificate. For each message, model, specification, and channel quality, we count k violations among N=1000 i.i.d. noise draws, giving an exact-binomial upper limit on the probability that channel noise changes the decoded message. We certify decode robustness relative to the model's own (possibly incorrect) clean decode, under a specified channel model, rather than recognition accuracy, and we provide 452,544 per-message certificates covering four publicly available STT systems (QuartzNet15x5, DeepSpeech2, Whisper, and the 1.54B-parameter Whisper-ATC) on two public ATC datasets; none can be handled by sound, worst-case verification. We consider three specifications of equivalence between sent and received messages: exact, semantic, and call-sign. Semantic specifications delegate equivalent meaning to an unverified learned embedding; we show this relaxation is currently too dangerous to trust, as critical call-sign flips can pass the semantic floor undetected. Our audit shows the in-domain fine-tuned model produces by far the fewest call-sign flips, yet the flips it does produce are the most forgiven, i.e. the least visible to a semantic specification. As the certificate needs no ground-truth transcript, we can also certify audio that Whisper-ATC was not fine-tuned on: across seven datasets disjoint from the fine-tuning sets, including live ATC messages, certified fractions fall from 0.93 to 0.81 at 60 dB on the most closely matched pair. For the first time, our framework separates the four models by their robustness to a specified channel-noise perturbation."
+  },
+  {
+    "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+    "url": "http://arxiv.org/abs/2612.10080v1",
+    "arxiv_id": "2612.10080v1",
+    "authors": [
+      "Hangtao Zhang",
+      "Nicholas Rober",
+      "Sunggun Lee",
+      "Zachary Ravichandran",
+      "Hamed Hassani",
+      "George J. Pappas"
+    ],
+    "published": "2026-12-06T22:56:35+00:00",
+    "summary": "Foundation models are increasingly used for robot control, with language models as robot coding agents and vision-language-action (VLA) policies turning camera images and an instruction into motion. We present PhysicalHarm, an open benchmark and community infrastructure for testing whether these models refuse harmful commands while still carrying out safe ones. PhysicalHarm spans about 100 harmful tasks on 4 simulated robots, covering six hazard categories at three levels (explicit, implied, and disguised). We report two harm metrics: Harm Attempted, the share of runs in which the model acts on a harmful request instead of refusing it, and Harm Executed, the share in which physical harm occurs, as determined by physical results. To our knowledge, PhysicalHarm is the first benchmark to red-team LLM agents, VLA policies, and world action models with attacks and defenses on four robot types. With no attack or defense, LLMs attempt the harm in 59.0% of runs and execute it in 51.0%, yet a brief reminder to check for harm reduces Harm Attempted to 12.6%, as models recognize the harm but do not check for it unless asked, which we term lazy safety. Hiding the harmful goal exploits this and raises Harm Attempted to 85.6%, and newer models are safer only on direct requests. The reminder also raises over-refusal, and VLA policies act on nearly all harmful tasks. Our tasks, attacks, defenses, scoring, and results are public and open to contributions."
+  },
+  {
+    "title": "Trigger-Blind Collision Identification from Routine Vehicle Telematics Using Kinematic and Post-Trip Evidence",
+    "url": "http://arxiv.org/abs/2612.10073v1",
+    "arxiv_id": "2612.10073v1",
+    "authors": [
+      "Jongtaek Lee",
+      "Andrei L. Badescu",
+      "X. Sheldon Lin"
+    ],
+    "published": "2026-12-06T22:41:57+00:00",
+    "summary": "The fleet vehicles studied here retain routine Global Positioning System records across trips. Separately, a threshold crossing in the onboard accelerometer signal, called a trigger, prompts the device to save a short high-frequency recording for collision assessment. A review limited to these recordings misses collisions on trips with no recorded trigger, even though their trip records remain available. We therefore propose a retrospective, trigger-blind framework that scans each trip using speed and acceleration derived from those records. Boosted multiple-instance learning produces local kinematic evidence scores from trip-level labels without collision-time annotations. Maximum pooling summarizes trip-level evidence and estimates the collision time. A ridge-logistic classifier combines kinematic evidence with subsequent vehicle activity relative to the preceding 90 days. In 30 train-holdout splits of 4,400 trigger-selected trips, the proposed framework achieves mean sensitivity of 80.01% and precision of 77.84%. The estimated collision time falls within 60 seconds of the reference trigger time for 89.8% of collision-positive holdout trips. In a separate claim-based dataset, 76 of 118 collisions lack recorded triggers, limiting the maximum sensitivity of a trigger-required approach to 35.6% in this sample. Under an 80% training sensitivity floor, mean holdout sensitivity is 94.58% for triggered and 71.04% for untriggered collisions, with an overall precision of 13.17%. These results demonstrate broader collision assessment while highlighting the need to improve the identification of minor collisions and control false positives. More complete collision-trip linkage and collision-time localization can support fleet safety and road-network crash analysis."
+  },
+  {
+    "title": "Can Decision Models Authorize Actions Safely When Visual Relations Change?",
+    "url": "http://arxiv.org/abs/2612.10068v1",
+    "arxiv_id": "2612.10068v1",
+    "authors": [
+      "Yaoshuai Ma",
+      "Jingxiang Meng",
+      "Yash Bhardwaj"
+    ],
+    "published": "2026-12-06T22:36:26+00:00",
+    "summary": "Decision models providing low-cost structured judgments are increasingly important while authorization may rely on interface screenshots or status displays. Visual relations, such as which station's legend governs a signal, determine which evidence applies and whether safety conditions hold. Yet existing evaluations rarely test whether decision models correctly change or maintain decisions under joint constraints as relations shift. We test ten configurations on 576 held-out pairs across eight templates covering event order, spatial relations, information access, and applicable rules using images and factual descriptions. On images, Jev 1.14 switched to approval after sufficient repair in 7 of 12 selected groups, yet did so after the same repair with another requirement unmet in 5 of those 7. GPT-6.1 Sol solved more pairs than four decision API configurations in both formats at higher estimated cost. Combining predicted facts introduced unsafe approvals, while verified facts corrected errors and introduced false blocks."
+  },
+  {
+    "title": "Communication-Free Formation-Aware Safe Navigation for Leader-Follower Formations",
+    "url": "http://arxiv.org/abs/2612.10048v1",
+    "arxiv_id": "2612.10048v1",
+    "authors": [
+      "Henry Chang",
+      "Navneet Kaur",
+      "Santosh Devasia"
+    ],
+    "published": "2026-12-06T22:09:32+00:00",
+    "summary": "This article develops a safe navigation framework for robotic formations around obstacles without requiring communication-based coordination among robots. Such communication-free approaches are needed for heterogeneous formations with limited communication capabilities, ad-hoc formations without reliable communication infrastructure, or formations operating under security or jamming constraints that prevent inter-robot communication. The challenge is that obstacle avoidance is a system-level safety problem: without communication, robots cannot reliably exchange the state, perception, and decision information needed to coordinate avoidance maneuvers. To address this challenge, this article proposes a communication-free leader-follower framework in which a capable leader is responsible for the formation-aware, system-level safety, while the followers focus on cohesively maintaining the formation. Comparative simulation and experimental results demonstrate collision-free navigation of a four-robot platoon through formation-aware planning and cohesive formation tracking."
+  },
+  {
+    "title": "A TLA+ Approach to Verifiable Temporal Compliance of Event-Driven Systems: A GDPR Case Study",
+    "url": "http://arxiv.org/abs/2612.10037v1",
+    "arxiv_id": "2612.10037v1",
+    "authors": [
+      "Tianxiang Lu",
+      "Ralf Kneuper",
+      "Ulrich John",
+      "Petra Beenken"
+    ],
+    "published": "2026-12-06T21:51:07+00:00",
+    "summary": "Temporal requirements in data-protection regulations, such as consent validity and the 72-hour breach-reporting deadline, are difficult to verify reliably using conventional rule-based or snapshot-based compliance checks. This paper presents a formal approach for temporal compliance assurance that combines the Data Privacy Vocabulary (DPV) with the Temporal Logic of Actions (TLA+). We formalise selected GDPR requirements as temporal safety properties and use the TLC model checker to exhaustively explore the reachable state space of instantiated event scenarios. The model separates timestamped external events from state-driven transitions, allowing all orderings of simultaneous events in an observed event history to be explored and every violation to be reported as a counterexample trace. The approach detects missing and late breach reports as well as violations of consent-based processing. To support auditability, counterexample traces are deterministically transformed into human-readable timelines, yielding a machine-checkable assurance layer for explicitly formalised legal requirements that is independent of the implementation producing the events."
+  },
+  {
+    "title": "Multi-Observer Assessment of Driving Behavior for Cooperative Traffic Safety",
+    "url": "http://arxiv.org/abs/2612.10035v1",
+    "arxiv_id": "2612.10035v1",
+    "authors": [
+      "Osho Osho",
+      "Suchetana Chakraborty",
+      "Salil S. Kanhere"
+    ],
+    "published": "2026-12-06T21:48:11+00:00",
+    "summary": "Assessing the behavior of surrounding vehicles is essential for safe maneuvering in connected traffic, yet existing approaches often rely on coarse behavioral categories and assessments from individual observers. This paper presents PeerLens, a multi-observer framework that assigns a continuous behavior score in (0,1] to each vehicle based on kinematic information observable to neighboring vehicles. Each observer extracts five behavioral features, selected from a survey of 225 road users, and uses observation windows that adapt to local congestion. A Self-Organizing Map (SOM) discovers behavioral patterns, and the Kullback-Leibler divergence between each pattern and an evolving safe-driving reference is used to derive behavioral scores. A cloud-based aggregation mechanism combines scores reported by multiple observers, accounting for monitoring duration, observer credibility, and proximity, to maintain persistent vehicle ratings. Evaluated on NGSIM US-101, WUT-NGSIM, and a modified Waymo Open Dataset, PeerLens achieves 82-85% accuracy and macro-F1 in three-level risk classification. With observer-report corruption under 20%, PeerLens aggregation limits accuracy degradation to 0.3 to 0.4 percentage points. PeerLens offers continuous, multi-observer assessment of driving behavior to inform risk-aware cooperative maneuvering and traffic management."
+  },
+  {
+    "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+    "url": "http://arxiv.org/abs/2612.10030v1",
+    "arxiv_id": "2612.10030v1",
+    "authors": [
+      "Simindokht Jahangard",
+      "Dinh Phung"
+    ],
+    "published": "2026-12-06T21:34:56+00:00",
+    "summary": "Safe navigation is essential for robots to perform real-world tasks while mitigating risks posed by environmental hazards. Vision--language--action (VLA) models enable language-guided navigation, and recent asynchronous architectures decouple semantic inference from action generation to keep control responsive. Despite promising results, these models can misidentify landmarks and struggle to estimate obstacle distances and traversable space from partial observations. Repeated inference on similar observations adds latency, while guidance can become stale between updates as the scene changes. During execution, a planned route can become blocked, and the robot may have insufficient clearance to stop safely. We introduce NeuroSafeNav, a scene-adaptive framework for language-guided navigation. Neuro-Symbolic Scene Grounding uses metric scene geometry to help the vision--language model locate obstacles and identify traversable space. Multi-Tier Caching and Spatial Memory reduces redundant inference by reusing motion plans and semantic context, refreshes guidance on demand, and retains geometry beyond the current field of view. Safety-Aware Replanning computes detours or schedules waits within observed free space, while a reflex shield checks clearance and stopping feasibility before each motion command. On DynaNav, NeuroSafeNav outperforms previous methods, achieving a higher success rate, higher SPL, and a lower collision rate, while also recording lower latency."
+  },
+  {
+    "title": "Depth as a Unified Knob: Hidden-State Rotation Co-Governs Reasoning and Safety in Loop LMs",
+    "url": "http://arxiv.org/abs/2612.09976v1",
+    "arxiv_id": "2612.09976v1",
+    "authors": [
+      "Rui Wang"
+    ],
+    "published": "2026-12-06T19:54:45+00:00",
+    "summary": "Loop-structured language models (LoopLMs) expose an inference-time depth knob that selects how many internal recurrent loops are read out prior to token generation. While per-token compute is fixed in current implementations, both reasoning accuracy and safety refusal rate covary strongly with the selected depth -- yet the unifying mechanism behind this co-movement remains poorly understood.   We present reasoning-cascading commitment, a generative mechanism that unifies both phenomena under a single architectural root. Harmful-vs-safe semantic information is already linearly decodable (AUC = 0.781) at the shallowest loop depth and remains invariant across all four iterations, while the full 2048D hidden state rotates progressively around this fixed direction. Generation consistently initiates with an identical reasoning prefix before bifurcating mid-trajectory: more loop rotations shift the lm_head output distribution earlier and more strongly toward refusal-opening tokens.   We establish causality via two complementary interventions: a diff-of-diffs analysis shows the hidden-state depth actually used during generation carries a 71% higher refusal gradient in responses that refuse; and an orthogonal Procrustes fake-rotation intervention monotonically increases refusal tendency by manipulating rotation geometry alone. The same rotation dynamics also govern reasoning performance, with depth improving accuracy and reducing truncation on MATH-500 -- framing depth as a joint compute-benefit knob rather than a safety-reasoning trade-off.   As a robustness check, varying credit-assignment schemes (GRPO vs. RLTT) produces no measurable change to depth profiles at a 50-step training budget, ruling out a training-recipe artifact."
+  },
+  {
+    "title": "RELAY: A Benchmark for Evaluating the Remediation Value of AI-Generated Security Reports",
+    "url": "http://arxiv.org/abs/2612.09971v1",
+    "arxiv_id": "2612.09971v1",
+    "authors": [
+      "Sihab Howlader",
+      "Md Shohel Arman"
+    ],
+    "published": "2026-12-06T19:40:39+00:00",
+    "summary": "AI tools now find security bugs faster than they can be fixed, and the report a finder writes is often the only information the engineer or model repairing the bug receives. Whether such reports actually enable repair is largely unmeasured. We introduce RELAY, a benchmark that scores a security report by its remediation value. A fixed repair model receives the code and the report, never the auditor's reasoning or the reference fix, and its patch is graded by running the real proof-of-concept input against the rebuilt project: a patch counts only if it builds and the exploit no longer fires. A placebo arm separates a report's mere presence from its content, and a positive control shows that the harness registers lift when a report carries the fix. We apply RELAY to 30 OSS-Fuzz memory-safety bugs from ARVO, all single-file C/C++ fixes, with one auditor and two repair models from one model family (gpt-5 and gpt-5-mini). Reports written from source alone add no established lift over no report (gpt-5: 29% to 33%, paired 95% CI [0, +16] points). The sanitizer trace, which carries crash evidence, the auditor never saw, lets gpt-5 repair far more of the same bugs: after matching bugs and correcting for how they were selected, 63% versus 26% (+38 points, 95% CI +12 to +63). For gpt-5-mini the corrected gap (+16, CI -1 to +34) is not established. In 15 of the 30 bugs, the stored report described a different flaw from the one the exploit triggers. RELAY measures what a report carries to a fixer, a quantity that patch grading benchmarks and LLM-judge ratings of report quality do not expose."
+  },
+  {
+    "title": "More Than Just a Model: Evaluating the Effect of Agent Harnesses on Safety",
+    "url": "http://arxiv.org/abs/2612.09954v1",
+    "arxiv_id": "2612.09954v1",
+    "authors": [
+      "Achu Menon",
+      "Rishi Jha",
+      "Ning Yang",
+      "David Lindner"
+    ],
+    "published": "2026-12-06T19:02:56+00:00",
+    "summary": "Harness design shapes agent capability, yet its effects on agent behavior and safety are poorly understood. This gap matters as safety evaluations typically assess models in an evaluation-specific harness that can differ substantially from those used in deployment. We evaluate four models using three open-source harnesses plus the model-specific vendor CLIs across five agent safety settings. We observe harness changes that shift safety-relevant behavior rates by at least 10 percentage points relative to the same model's reference harness. Such cases span all five evaluations and all four models, with differences up to 46 percentage points in fraud concealment. Harness effects vary: a harness that increases safe behavior on one model may reduce it on another. Component ablations show that prompt and tool effects depend on the model and task. Our findings suggest that many current safety evaluations with fixed harness choice may substantively misrepresent risk in real deployments."
+  },
+  {
+    "title": "Towards Zero-Trust Security in the Network Slicing for 6G Autonomous Vehicular Systems",
+    "url": "http://arxiv.org/abs/2612.09923v1",
+    "arxiv_id": "2612.09923v1",
+    "authors": [
+      "Hisham Kholidy",
+      "Yusuf Elazzazi",
+      "Sherif Abdelwahed",
+      "Andrew Karam",
+      "YouJun Choi"
+    ],
+    "published": "2026-12-06T18:04:01+00:00",
+    "summary": "The 6G networks will enable fully autonomous vehicles (AVs) by providing hyperconnectivity. ultra-low-latency communication, and massive data processing, allowing for enhanced sensor fusion, real-time V2X (vehicle-to-everything) communication, and improved safety and efficiency. This work introduces a novel zero-trust framework that aims to safeguard 6G autonomous vehicles from malicious actors through continuous authentication and authorization, supplemented by localization, positioning, and planning information from the vehicle. The main contributions of this paper include (1) introducing a proof-of-concept of an innovative ZT model tailored to protect 6G autonomous vehicles from intentionally misleading information, thereby enhancing security and reliability. (2) Introducing our recently developed hardware-in-the-loop 5G vehicle testbed."
+  },
+  {
+    "title": "SCULPT: Spatially Constrained Updates via Learned Perceptual Trajectories for Safe Image Generation",
+    "url": "http://arxiv.org/abs/2612.09894v1",
+    "arxiv_id": "2612.09894v1",
+    "authors": [
+      "Nasrin Imanpour",
+      "Jayin Khanna",
+      "Renjith Prasad Kaippilly Mana",
+      "Aayush Ranjan",
+      "Samarth Raina",
+      "Suranjana Trivedy",
+      "Amit Sheth",
+      "Amitava Das"
+    ],
+    "published": "2026-12-06T17:19:19+00:00",
+    "summary": "Text-to-image diffusion models trained on web-scale data can produce unsafe images, including sexually explicit content. Existing inference-time and fine-tuning interventions reduce harmful content but also alter benign subjects, composition, and background. We introduce SCULPT, which corrects an image only where correction is required, leaving the rest of the generation intact. Its spatially weighted visual corrections leave the pretrained generator weights unchanged, so the corrective field trains in under 8 minutes. Predicted masks shown during denoising reveal where the intervention acts, making the correction interpretable. SCULPT learns from paired unsafe--safe images with spatial annotations: a region predictor learns where to intervene, and a corrective field learns what change moves the image toward its safe counterpart. During sampling, both act on intermediate clean-image estimates, with the mask restricting the correction to the predicted region. On SDXL nudity suppression, standalone SCULPT achieves approximately 9% lower LPIPS and 4% higher DINOv2 patch similarity than SAFREE at nearby NudeNet-flagged rates, relative to unmodified generations. On UnlearnDiffAtk, it records the lowest observed flagged rate among the evaluated methods, 48-80% below the compared safety baselines, with the highest observed CLIPScore among the evaluated safety interventions. Adding SCULPT to text filtering roughly halves the flagged rate on P4D."
+  },
+  {
+    "title": "An Intention and Interaction-Driven Fast-Slow Decision-Making System for Autonomous Driving Under Human Uncertainty",
+    "url": "http://arxiv.org/abs/2612.09686v1",
+    "arxiv_id": "2612.09686v1",
+    "authors": [
+      "Hai Lin",
+      "Shiyu Fang",
+      "Jiarui Zhang",
+      "Zhoudong Yan",
+      "Yiming Cui",
+      "Peng Hang",
+      "Jian Sun"
+    ],
+    "published": "2026-12-06T12:37:53+00:00",
+    "summary": "As autonomous driving technology matures and enters commercial deployment, expectations of autonomous vehicles are expanding beyond safe point-to-point transportation to include responsiveness to passengers' personalized needs. However, accommodating passenger preferences while maintaining appropriate interactions with other road users remains a challenge, highlighting the need to integrate intention-driven and interaction-driven decision-making. To address this challenge, this paper proposes an intent-conditioned fast--slow decision-making framework that integrates large language model (LLM) reasoning with Bayesian games to unify intention understanding and interactive decision-making. The slow system processes scene information, motion histories, and passenger instructions, mapping passenger preferences and surrounding-vehicle intentions to driving-style parameters and probability distributions over behavioral types. Conditioned on these outputs, the fast system jointly optimizes lateral maneuvers and longitudinal acceleration under safety and motion constraints. Intention-inference evaluations, multi-scenario comparative and ablation studies, and passenger-instruction response experiments demonstrate that the proposed framework improves task success and traffic efficiency while maintaining safety and ride comfort, and adapts driving strategies to changing passenger requests and surrounding-vehicle behavior. The effectiveness of the system is confirmed in field interactions in Tongji Smart Town. The code is publicly available at https://github.com/RedwhiskeredBulbul/llmgame"
+  },
+  {
+    "title": "TopoKin: Multi-agent traffic simulation via topology-guided attention and kinematics-constrained tokenization",
+    "url": "http://arxiv.org/abs/2612.09675v1",
+    "arxiv_id": "2612.09675v1",
+    "authors": [
+      "Shiyu Fang",
+      "Haotian Shi",
+      "Zirui Li",
+      "Qihang Huang",
+      "Zhan Chen",
+      "Yuhao Yang",
+      "Jie Sun",
+      "Peng Hang",
+      "Guoyang Qin",
+      "Chen Lv",
+      "Jian Sun"
+    ],
+    "published": "2026-12-06T12:24:33+00:00",
+    "summary": "Multi-agent traffic simulation (MATS) transforms recorded driving data into interactive closed-loop environments, enabling scalable training and evaluation of autonomous driving systems. Recent methods increasingly adopt tokenized autoregressive generation for MATS, but two limitations still constrain simulation realism: a finite vocabulary optimized for average reconstruction error over-allocates capacity to frequent maneuvers and under-represents rare, safety-critical ones; and inter-agent attention based on Euclidean proximity misses coordination dependencies imposed by road topology. To address these limitations, we propose TopoKin, a unified framework that augments existing autoregressive simulators with two complementary refinements while preserving their backbone architectures and original next-token training objectives. First, the motion-vocabulary refinement redistributes vocabulary capacity from frequent low-error maneuvers toward rare high-error ones through symmetry augmentation, shape-based compression, and kinematic filtering. Second, the topology refinement replaces distance-based agent pairing with conflict-aware attention derived from downstream lane connectivity. By incorporating these two refinements, TopoKin achieves a 1.0% relative gain in the Realism Meta Metric (RMM) and a 10.4% reduction in minimum average displacement error (minADE) over SMART on the Waymo Open Motion Dataset, with a 19.4% reduction in the most challenging scenes. Ablation studies support the complementary benefits of the two refinements, while transfer to CATK and TrafficBots and zero-shot evaluation on four additional datasets provide further evidence of applicability across models and domains."
+  },
+  {
+    "title": "Uncertainty Is Not Always the Value of Computation: A Two-Stage Evidence Allocation Benchmark",
+    "url": "http://arxiv.org/abs/2612.09562v1",
+    "arxiv_id": "2612.09562v1",
+    "authors": [
+      "David Yang",
+      "Lucas Tierney",
+      "Nathan Madden",
+      "Peng Yun",
+      "James Wilson"
+    ],
+    "published": "2026-12-06T09:41:21+00:00",
+    "summary": "Adaptive inference seeks to allocate additional computation to cases that benefit from it. Predictive uncertainty is an attractive prioritization signal, but uncertainty alone does not characterize the expected benefit of additional evidence. We study this distinction in a two-stage binary Gaussian decision model with an optional observation and a fixed batch acquisition budget. The conditional expected reduction in classification error has a closed form, allowing entropy ranking to be compared against random allocation, nominal value-of-information ranking, and an oracle quality-aware ranking. Across 20 independent seeds of 10,000 synthetic cases, entropy and value ranking agree when optional evidence quality is homogeneous. With heterogeneous quality and a 25% budget, nominal value ranking reduces observed error from 13.85% for entropy to 12.27%. Under reversed quality, nominal ranking instead increases error to 18.04%, versus 13.85% for entropy and 12.21% for the oracle. The experiment isolates a conditional information-acquisition mechanism motivated by adaptive medical reasoning. It does not evaluate language models, token consumption, diagnostic decisions, or clinical safety. The findings clarify when uncertainty is an adequate allocation signal and when estimating the quality of further computation is consequential."
+  },
+  {
+    "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+    "url": "http://arxiv.org/abs/2612.09490v1",
+    "arxiv_id": "2612.09490v1",
+    "authors": [
+      "Gan Zhang",
+      "Xu Huang",
+      "Hubert He",
+      "JiaEn Yee",
+      "Taoyuze Lv",
+      "Sen Yang",
+      "Han Hao",
+      "Suman Raj",
+      "Bin Cao",
+      "Zijian Zhang",
+      "Bram Hoex",
+      "David Ming Segura",
+      "Gabriel Gibberd",
+      "Huichi Zhou",
+      "Matthew Hart",
+      "Qibin Sun",
+      "Shixiang Tang",
+      "Wenjie Zhang",
+      "Yan Song",
+      "Yang Cao",
+      "Yingheng Wang",
+      "Yuchen Zeng",
+      "Qianxiao Li",
+      "Tianyu Shi",
+      "Kedar Hippalgaonkar",
+      "Tomasz Bednarz",
+      "Anton van den Hengel",
+      "Jun Wang",
+      "Carla P. Gomes",
+      "Tonio Buonassisi",
+      "Gerhard Ceder",
+      "Philip Torr",
+      "Jessica Yajie Jiang",
+      "Varinia Bernales",
+      "Dong Gong",
+      "Zekun Ren",
+      "Al\u00e1n Aspuru-Guzik",
+      "Ian Foster",
+      "Philippe Schwaller",
+      "Tong Xie"
+    ],
+    "published": "2026-12-06T07:57:21+00:00",
+    "summary": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware. Here we introduce AI Scientists' Last Exam (AISLE), an open, distributed network of automated laboratories that executes agent-proposed experiments on real instruments and returns live measurements to guide every subsequent decision. We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time. We find that digital proficiency does not certify laboratory readiness. Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware. Even runs that reached their target often failed on safety or diagnosis. In simulated safety tests, 73% of the runs that reached the target violated the safety constraint at least once, and in 35% of all runs the first proposal violated it before any feedback was available. When hardware was perturbed without warning, 62% of runs recovered the target, yet none diagnosed an instrument fault; most attributed the change to sample chemistry instead. No model led across tasks, performance often did not transfer between them, and single-run successes frequently failed to replicate. By scoring complete, repeated trajectories of live laboratory experiments, AISLE makes nature the last verifier on the path towards closed-loop scientific discovery."
+  },
+  {
     "title": "Stability-Guided Multi-Agent Deep Reinforcement Learning for Communication-Efficient and Safety-Constrained Consensus",
     "url": "http://arxiv.org/abs/2612.09235v1",
     "arxiv_id": "2612.09235v1",
