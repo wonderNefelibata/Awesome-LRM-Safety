@@ -1,5 +1,630 @@
 [
   {
+    "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+    "url": "http://arxiv.org/abs/2612.25141v1",
+    "arxiv_id": "2612.25141v1",
+    "authors": [
+      "Viet Nguyen",
+      "Chi Tran",
+      "Anh Nguyen",
+      "Vishal M. Patel"
+    ],
+    "published": "2026-12-15T18:58:43+00:00",
+    "summary": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves understanding safety but does not improve image safety, whereas zero-shot prompt rewriting improves image safety but weakens generation quality on benign prompts. We propose SafeUMM, a safety alignment framework for UMMs that combines learned prompt refinement with utility-aware reward design. SafeUMM uses the model's understanding ability to rewrite harmful generation requests into safer alternatives before image synthesis, while leaving benign requests unchanged. To guide this process, we design rewards that balance safety with helpfulness, preservation of benign intent, and image faithfulness. These rewards discourage the model from achieving safety by discarding useful content. Understanding, refinement, and generation are jointly optimized with GRPO using separate advantages for each branch. Experiments on Janus-Pro and BAGEL show that SafeUMM improves safety in both understanding and generation while largely preserving their general capabilities."
+  },
+  {
+    "title": "Data-driven Safety-critical Control under Additive Disturbances: Safety, Feasibility, and Stability",
+    "url": "http://arxiv.org/abs/2612.25131v1",
+    "arxiv_id": "2612.25131v1",
+    "authors": [
+      "Xiaoyu Luo",
+      "Berrydal Moshe",
+      "Ricardo de Castro"
+    ],
+    "published": "2026-12-15T18:56:53+00:00",
+    "summary": "Safety-critical control of unknown nonlinear systems is challenging when actuator-side disturbances compromise prediction accuracy and limited control authority restricts safety enforcement. In this paper, we develop a robust data-driven safety-critical control framework for unknown nonlinear control-affine discrete-time systems subject to bounded additive disturbances. Specifically, we first construct a data-driven one-step predictor incorporating a residual-driven compensation filter to partially compensate for the lumped disturbance arising from actuator-side disturbances and model mismatch. Then, we derive an explicit upper bound on the prediction error in terms of the disturbance bounds and filter parameters, and incorporate it into a robust discrete-time control barrier function (R-DTCBF) condition to establish forward invariance of the safe set under feasible safety corrections, without requiring an exact model, unbiased disturbance estimation, or vanishing prediction errors. Since this condition is generally nonlinear in the control input, we derive conservative affine sufficient conditions for the R-DTCBF constraints and establish necessary and sufficient feasibility criteria for both individual and simultaneous affine safety constraints under box-constrained inputs. Furthermore, we characterize the maximum admissible prediction uncertainty, revealing the interplay among prediction uncertainty, safety requirements, and available control authority. Finally, under a nominal tracking-contraction condition and bounded safety-correction variations, we establish uniform ultimate boundedness of the closed-loop tracking error, explicitly quantifying the effects of prediction uncertainty and safety-filter interventions. Physics-based simulations of a six-joint robotic manipulator validate the effectiveness of the proposed control strategy."
+  },
+  {
+    "title": "Orbital eccentricity or detector noise? The case of GW191204_171526",
+    "url": "http://arxiv.org/abs/2612.25082v1",
+    "arxiv_id": "2612.25082v1",
+    "authors": [
+      "Unai Razkin-Zufiaur",
+      "Antoni Ramos-Buades",
+      "Nicholas Cosentino",
+      "Andr\u00e9s \u00c1lvarez",
+      "Jorge Valencia",
+      "Yumeng Xu",
+      "Maria Rossell\u00f3-Sastre",
+      "Joan Llobera-Querol",
+      "Cecilio Garcia-Quir\u00f3s",
+      "Sascha Husa"
+    ],
+    "published": "2026-12-15T18:40:59+00:00",
+    "summary": "Orbital eccentricity is a key signature of dynamical binary formation, but a robust claim requires knowing how often detector noise alone mimics it. We present a framework that combines inference with independent eccentric waveform families, physical consistency tests and a calibration of the Bayes factor in real detector noise, and apply it to GW191204_171526, a novel eccentric binary black-hole candidate with the most consistent support for orbital eccentricity in our analysis of LIGO-Virgo-KAGRA O1--O4a events (network signal-to-noise ratio, SNR, $\\sim 17$). Eccentric phenomenological and effective-one-body models yield consistent source parameters with a measured orbital eccentricity $e_{\\rm 10\\,Hz}\\sim 0.18$, and Bayes factors ($\\log_{10} \\mathcal{B} \\sim 1.27$--$1.34$) against quasi-circular models, robust to sampler settings, priors and segment length, with an eccentricity that evolves as general relativity predicts. Real-noise injections turn this Bayes factor into a calibrated significance: only 1 of 280 quasi-circular injections reaches the observed value ($\\sim 2.7\u03c3$), against one in three eccentric ones. Our analysis further exposes rare noise fluctuations that mimic eccentricity and pass consistency tests. It thus establishes GW191204_171526 as a well-characterized candidate, limited by its SNR, and provides a quantitative standard for eccentricity claims in gravitational-wave events."
+  },
+  {
+    "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+    "url": "http://arxiv.org/abs/2612.25035v1",
+    "arxiv_id": "2612.25035v1",
+    "authors": [
+      "Luca Zhou",
+      "Alessandro Zirilli",
+      "Donato Crisostomi",
+      "Amil Dravid",
+      "Emanuele Rodol\u00e0"
+    ],
+    "published": "2026-12-15T18:18:34+00:00",
+    "summary": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses. In this paper, we show that some visual concepts can be removed directly in the vision encoder, making them much harder for an attacker to elicit. We propose Agnosia, a fine-tuning-free method that removes harmful concepts by editing only the vision encoder. Agnosia works in two steps. First, it removes harmful text-defined directions from the visual features passed to the language model while preserving other visual information. Second, it weakens the concept signals that remain inside the vision encoder by making the average features of each harmful concept equal to those of other images. Across seven VLMs ranging from 4B to 32B parameters, Agnosia removes harmful concepts more thoroughly than all tested removal baselines and even three unlearning methods, when every method is allowed the same small loss of general capability. Under the strongest of five jailbreak prompts, it reduces harmful concept mentions to 14%, less than half the rate of any other defense. Finally, Agnosia complements refusal training by reducing mentions of targeted visual concepts while preserving the model's high refusal rate on harmful requests."
+  },
+  {
+    "title": "Selectable In-Pointer ECC Hardening for FreeRTOS",
+    "url": "http://arxiv.org/abs/2612.25002v1",
+    "arxiv_id": "2612.25002v1",
+    "authors": [
+      "Luca Mannella",
+      "Stefano Di Carlo",
+      "Alessandro Savino"
+    ],
+    "published": "2026-12-15T18:02:24+00:00",
+    "summary": "Real-Time Operating Systems (RTOSes) play a crucial role in safety-critical domains. The corruption of a kernel pointer can compromise scheduling and system availability, leading to critical failures.   To enhance their reliability, this work presents a software hardening mechanism that encodes a 48-bit pointer payload within its original 64-bit storage word using a single-error-correcting Hamming code. The implemented solution also allows selecting at build time the target pointers to protect, without enlarging kernel objects or replicating execution.   To demonstrate the efficacy of our proposed approach, we conducted a campaign of 293,040 transient and permanent fault injections targeting 10 kernel pointer locations. We observed that the non-Benign outcome rate decreases from 90.35% without protection to 0.39% with all targets protected. Additionally, fault-free measurements characterize the timing overhead, while static analysis shows a code size increase of less than 1.8%."
+  },
+  {
+    "title": "Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer in Cyclic Control Code Generation",
+    "url": "http://arxiv.org/abs/2612.24976v1",
+    "arxiv_id": "2612.24976v1",
+    "authors": [
+      "Wei Zhang",
+      "Jian Yang",
+      "Mu Li",
+      "Yuanbo Wang",
+      "Aishan Liu",
+      "Xianglong Liu",
+      "Libo Qin",
+      "Yihang Lou",
+      "Yan Bai"
+    ],
+    "published": "2026-12-15T17:48:49+00:00",
+    "summary": "Programmable logic controllers execute deterministic 10 ms scan loops in which persistent state latches carry physical interlocks, retry counters, and safety lockouts across cycles. Evaluating 29 model, post-training, and serving configurations over 1,150 Structured Text tasks and 743,687 native scan cycles uncovers two measurement illusions in executable code benchmarks. First, rigid entry-symbol matching masks intact stateful logic behind zero-score compile failures: binding the harness caller to the declared block symbol lifts GLM-5.3-FP8 from 47.3% to 97.3% and Kimi-K2.7-Code from 0.7% to 74.0% on stateful fault recovery at zero code edits. Second, matched full-parameter 7B post-training via execution-reward policy optimization and privileged-reference self-distillation exposes a stark compositional mirage: PLC-RL surges from 66.8% to 91.0% across 1,000 tasks composing 55 unseen primitive pairs, yet stalls at 2.8% on 150 stateful recovery tasks due to cross-scan latch resets and premature lockout exits. Naive task-count pooling still ranks PLC-RL at 79.5% above Qwen3.8-27B at 77.5%, obscuring an 82.6% versus 2.8% stateful gap."
+  },
+  {
+    "title": "RehearseBot: Specification-Grounded Rehearsal in Physical Sandboxes for Agentic Manipulation",
+    "url": "http://arxiv.org/abs/2612.24939v1",
+    "arxiv_id": "2612.24939v1",
+    "authors": [
+      "Jixin Yan",
+      "Simon Sinong Zhan",
+      "Yiyan Peng",
+      "Feishi Wang",
+      "Changhe Chen",
+      "Xiangyu Shi",
+      "Philip Wang",
+      "Ruohan Zhang",
+      "Manling Li",
+      "Qi Zhu"
+    ],
+    "published": "2026-12-15T17:29:15+00:00",
+    "summary": "Coding agents iterate rapidly by testing programs in cheap, resettable sandboxes. On a robot, trial and error in the real scene can be costly and irreversible. We introduce RehearseBot, a multi-agent framework that reconstructs observed scenes into physical sandboxes, environments isolated from the real world in which a robot rehearses a program, predicts its outcome, and receives feedback before acting. A shared formal task specification unifies task-relevant modeling, deterministic checks of task conditions and safety constraints during rehearsal, and vision-corroborated progress assessment; fast-slow synchronization updates object poses and asynchronously refines physics to curb drift; and repairs that work become skills for later episodes. We evaluate RehearseBot on eight long-horizon tasks and twelve safety tasks across three simulated benchmarks. On the long-horizon tasks, it achieves 75% task success versus 40% for the strongest baseline, while requiring 27% fewer robot executions per completed subtask than a no-sandbox variant. Formal task specifications improve rehearsal feedback and task success over natural-language specifications in these experiments. On ManiGuard, RehearseBot achieves 68.3% safe success versus 11.7% for the best fine-tuned policy."
+  },
+  {
+    "title": "Bayesian Inverse Uncertainty Quantification for Coupled 1D-3D Models of Advanced Nuclear Systems",
+    "url": "http://arxiv.org/abs/2612.24924v1",
+    "arxiv_id": "2612.24924v1",
+    "authors": [
+      "Zikang Yao",
+      "Eugene Yee",
+      "Fue-Sang Lien"
+    ],
+    "published": "2026-12-15T17:22:01+00:00",
+    "summary": "Predictive safety analysis of advanced nuclear reactors requires models that resolve the three-dimensional behaviour of key components within the response of the whole system. Coupling a system thermal-hydraulic (STH) code with computational fluid dynamics (CFD) provides such models, but a coupled transient takes weeks to compute. Bayesian inverse uncertainty quantification (IUQ), whose parameter estimates depend on how the components are represented, has therefore been applied to STH and CFD models only separately. We present the first Bayesian IUQ framework calibrated against two-way coupled STH-CFD transients and apply it to Flownex SE-OpenFOAM simulations of the fuel-pin simulator (FPS) of the NACIE-UP loop during a protected loss-of-flow transient. Design points drawn from the 1D posterior concentrate the coupled runs near the expected posterior, and a differentiable principal component-Gaussian process surrogate of the coupled trajectories allows Metropolis-adjusted microcanonical Langevin Monte Carlo sampling in about one minute. The framework requires 81 training transients and five verification replays, nearly two orders of magnitude fewer than direct sampling. Resolving the FPS in three dimensions shifts the posterior means of the flow-coefficient and thermal-capacitance factors by 6.6 and 4.7 standard deviations of the 1D posterior: a narrow posterior under one model structure does not bound the effect of another. The coupled model reduces the mass-flow error by 44%, mainly during the flow coast-down, and the error of the withheld FPS outlet temperature by 15%. Coupled replays agree with the surrogate to within 0.14 K and resolve sub-channel temperature differences of 37-120 K, more than ten times those between the 5% and 95% posterior-quantile states."
+  },
+  {
+    "title": "HROD: Hazard-Relevant Out-of-Distribution Detection via Semantic Variable Selection",
+    "url": "http://arxiv.org/abs/2612.24829v1",
+    "arxiv_id": "2612.24829v1",
+    "authors": [
+      "Ryota Ozaki",
+      "Shreyas Kousik"
+    ],
+    "published": "2026-12-15T16:35:27+00:00",
+    "summary": "Out-of-distribution (OOD) detection based on safe expert data offers a way to identify potentially unsafe robot states without collecting hazardous demonstrations. However, conventional OOD detectors may respond to any detectable deviation from the expert-data distribution, including deviations unrelated to physical safety, thereby triggering unnecessary interventions. We propose a framework for preferentially detecting hazard-relevant OOD by using a vision-language model (VLM) to identify task-specific hazards and select the small subsets of observation variables needed to monitor them. For each identified hazard, the framework constructs a k-nearest-neighbor OOD detector from safe expert trajectories in the selected observation subspace and calibrates its threshold using conformal prediction. The VLM is used only offline, which avoids online inference latency, while the data-calibrated thresholds come with a statistical guarantee that limits false alarms when the robot operates as in the expert data. We evaluate the framework on simulated bulldozer bulk-pushing, excavator loading, and wheel loader load-carrying tasks. The proposed detectors preferentially detected OOD associated with physical hazards while reducing alarms on OOD confined to hazard-irrelevant variables. Website: https://hazard-relevant-ood-detection.github.io/."
+  },
+  {
+    "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
+    "url": "http://arxiv.org/abs/2612.24753v1",
+    "arxiv_id": "2612.24753v1",
+    "authors": [
+      "Yuanbiao Cao",
+      "Siying Li",
+      "Yujia Zhao",
+      "Tong Nie",
+      "Xiaocong Zhao",
+      "Jie Sun",
+      "Peng Hang",
+      "Jian Sun",
+      "Haotian Shi"
+    ],
+    "published": "2026-12-15T16:02:47+00:00",
+    "summary": "In closed-loop driving, end-to-end systems shape not only their future observations but also the behavior of surrounding traffic. Yet existing benchmarks focus primarily on ego-centric measures of task completion, safety, and comfort, leaving their effects on traffic efficiency, kinematic fluctuations, and disturbance evolution insufficiently characterized. We present Scene2Flow, a traffic-aware closed-loop evaluation framework that connects visual policy execution with multiscale traffic-impact analysis. Built on a high-fidelity 3D Gaussian Splatting simulator, it combines operationally validated reactive background traffic, unified execution of heterogeneous end-to-end systems, and a matched, phase-aware analysis protocol. This protocol aligns background-vehicle identities and observation windows to quantify local following responses, fleet dynamics, exposure-normalized speed oscillations, and post-collision traffic burden. We evaluate five end-to-end systems across ten scenes spanning five road classes, three traffic-pressure levels, and two longitudinal response models, with additional controlled experiments involving background lane changes. In the main longitudinal-reactor experiments, the tested policies exhibit higher joint ego-change/follower-response rates, larger background acceleration and jerk fluctuations, and higher exposure-normalized speed-oscillation candidate rates than matched rule-based references. Post-collision analysis further reveals excess low-speed and stop time accumulated by surrounding vehicles. Scene2Flow extends closed-loop evaluation beyond ego-centric outcomes, enabling systematic diagnosis of the traffic effects induced by end-to-end autonomous driving systems."
+  },
+  {
+    "title": "How Do Large Language and Vision-Language Models Pack a Box? Evaluating AI Models for Grocery Packing Sequences",
+    "url": "http://arxiv.org/abs/2612.24717v1",
+    "arxiv_id": "2612.24717v1",
+    "authors": [
+      "Nuno Ferreira Duarte",
+      "Jose Santos-Victor"
+    ],
+    "published": "2026-12-15T15:45:41+00:00",
+    "summary": "If robots are to succeed in our world they must understand human implicit principles, to avoid costly errors. Even simple tasks like grocery packing require decision-making grounded in human preferences. In this paper, we evaluate the ability of Large Language Models and Vision-Language Models from three major AI providers (OpenAI GPT, Google Gemini, and Anthropic Claude) to perform human-like packing sequences in a grocery task. We benchmark these models output across three prompt modalities: (i) text-only, providing an unordered list of grocery items; (ii) image-only, providing a top-down view of the items and box; and (iii) combined image and text. We analyse which items models tend to place first and last, how closely their sequences align with human preferences, and the degree to which models hallucinate non-existent objects when item lists are not explicitly provided. We identify three cross-cutting findings relevant to deployment: (i) frontier models partially replicate human packing heuristics at a global level but exhibit systematic failures at sequence boundaries; (ii) visual input improves performance for capable models but actively degrades it for weaker ones, revealing a capability asymmetry with implications for robust deployment; and (iii) output reliability and sequencing quality are independent dimensions, both of which must be evaluated for real-world integration. These findings suggest that while LLMs and VLMs offer a promising foundation for implicit task planning in humanoid systems, constraint enforcement and human oversight remain essential for physical safety."
+  },
+  {
+    "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+    "url": "http://arxiv.org/abs/2612.24715v1",
+    "arxiv_id": "2612.24715v1",
+    "authors": [
+      "Abdulazeez Mohammed",
+      "Narin Bilal",
+      "Buse Yaren Kazangirler",
+      "Alimata Olabissi",
+      "Dini Zinatou",
+      "Ammar Mohammed"
+    ],
+    "published": "2026-12-15T15:45:20+00:00",
+    "summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and defers only its least-confident prompts to JEV, a closed decision model served remotely. We formalize the cascade's error, latency, and cost, showing that routing by validation quantiles is invariant to calibration, that the cascade beats a component on a metric exactly when it defers the region where that component errs, and that the deferral budget determines which model sets tail latency. With a 10% validation budget, the cascade sends about 8% of ToxicChat test prompts to JEV and reaches an F1 score of 83.5 (single encoder) and 84.8 (ensemble), significantly above UltraBERT alone (79.8) and matching or exceeding JEV alone (81.0). Random routing with the same number of JEV calls barely changes F1 (79.9), so the gain comes from the confidence signal rather than from consulting JEV. Mean latency falls from 256.7 to 38.7 ms per prompt, a 6.6-fold reduction. On 1,097 JailbreakBench attack prompts from five attack methods, the encoder detects only 61.3%, but 43% are deferred without retuning and detection rises to 83.2-85.9%. Out of domain, JEV alone remains more accurate; the remaining misses are confident encoder errors on adversarial-suffix attacks."
+  },
+  {
+    "title": "Random Forest Based Classification of Phase, Neutral, and Ground Faults in Multi-Grounded Four-Wire Distribution Feeders",
+    "url": "http://arxiv.org/abs/2612.24666v1",
+    "arxiv_id": "2612.24666v1",
+    "authors": [
+      "Muhamad Umar Afzaal",
+      "Mattewos Tefferi",
+      "Tapio Mantysalo",
+      "Chanaka Keerthisinghe",
+      "David Raschka",
+      "Aubin Reynolds",
+      "Yilu Liu"
+    ],
+    "published": "2026-12-15T15:25:34+00:00",
+    "summary": "This paper presents a return-path-sensitive artificial intelligence (AI) framework for fault classification in multi-grounded, three-phase four-wire medium-voltage distribution feeders. Conventional protection analytics typically group line-to-ground (L-G) and line-to-neutral (L-N) faults as ground faults despite their distinct neutral-current and return-path characteristics. A PSCAD/EMT model of a North Carolina distribution feeder explicitly represents the neutral conductor, pole grounding resistances, unbalanced phase loads and center-tapped transformers. EMT simulations systematically vary feeder operating conditions, phase-load imbalance, and fault resistance to generate a comprehensive fault dataset. Current measurements are collected at multiple locations corresponding to actual field sensors and processed into engineered features to enhance the classification performance of a Random Forest model. The classifier distinguishes all considered fault types, including L-G and L-N faults, achieving an overall accuracy of 98.9%, with all single-line L-G and L-N faults correctly classified. These results demonstrate that L-N faults are observable and distinguishable in explicitly modeled four-wire feeders and should be treated as distinct events in protection and operational analytics. An online fault-diagnosis tool is developed using the trained AI model to classify feeder faults in real time from measured current signatures. By distinguishing L-G and L-N events, the proposed tool provides operators with return-path-sensitive fault identification beyond conventional ground-fault classification. This capability supports accurate event interpretation, efficient crew dispatch, targeted inspection of neutral and grounding infrastructure, faster outage restoration, and early recognition of hazardous fault conditions, thereby contributing to wildfire-risk mitigation and enhanced public safety."
+  },
+  {
+    "title": "From Inference Accuracy to Closed-Loop Safety: Designing Learning-Enabled Edge/Cloud Cyber-Physical Systems",
+    "url": "http://arxiv.org/abs/2612.24608v1",
+    "arxiv_id": "2612.24608v1",
+    "authors": [
+      "Prateek Ganguli",
+      "Tingan Zhu",
+      "Cem Baykal",
+      "Samarjit Chakraborty"
+    ],
+    "published": "2026-12-15T14:55:50+00:00",
+    "summary": "A vehicle approaching a bend can steer using a local heading estimate or wait for a more accurate cloud estimate. The turn may begin before the reply arrives. This raises three questions for cyber-physical systems that use machine learning for perception. How do errors and delays affect closed-loop safety? How should a controller combine estimates arriving at different times? When is a cloud request worth its communication cost? We use finite automata to model admissible sequences of deadline hits and misses and bound deviations from a nominal trajectory over a specified horizon. For bounded estimation errors, we use zonotopes to propagate reachable sets through the feedback dynamics. The diameter of each set measures the spread of outcomes, while containment in the admissible region provides a safety test. Sensitivity analysis identifies which state estimates, if improved, would most reduce uncertainty in the controlled output. For asynchronous estimates, we model how long each command acts on the plant within a sampling period. We augment the state with past commands to design linear quadratic feedback for different arrival orders. Alternatively, we predict the current state from a delayed cloud estimate and intervening control inputs. A best linear unbiased estimator combines this prediction with the local estimate, accounting for correlated errors. We study periodic requests, probabilistic policies driven by changes in perception and control signals, and a reinforcement learning policy that uses sensitivity to guide early exploration. Local feedback continues between requests, and the age of each cloud estimate affects its weight. In F1Tenth lane-following simulations, adding the sensitivity prior to training reduced the mean of the maximum cross-track errors per run by 28% with no added delay and by 20% with 100 ms of added delay."
+  },
+  {
+    "title": "ZK-HMC: Certifying Sequential Circuit Safety in Zero Knowledge",
+    "url": "http://arxiv.org/abs/2612.24596v1",
+    "arxiv_id": "2612.24596v1",
+    "authors": [
+      "Sirui Shen",
+      "Emily Yu",
+      "Chenglu Jin"
+    ],
+    "published": "2026-12-15T14:47:16+00:00",
+    "summary": "Sequential model checking provides unbounded safety guarantees for stateful hardware, yet existing privacy-preserving hardware verification frameworks do not support such guarantees for gate-level design. In this paper, we present ZK-HMC, a privacy-preserving framework for certifying the unbounded safety of sequential circuits without revealing their proprietary transition logic. Building on secret-formula property checking, our framework extends zero-knowledge hardware verification from combinational equivalence checking to sequential model checking. ZK-HMC establishes safety by verifying public invariants against the committed private transition relation. Specifically, the protocol validates the invariant certificate by checking three UNSAT obligations corresponding to initialization, inductiveness, and safety. Turning this formulation into a complete privacy-preserving verification framework requires addressing three key challenges: binding witness circuits to the committed design, providing additional functional assurance, and reducing the cost of zero-knowledge refutation checking. We first propose a hierarchical zero-knowledge read-only memory (ZK-ROM) that binds refutations over reduced witness circuits to the complete committed design. For additional functional assurance, we develop ZK-Sim, a zero-knowledge satisfiability-checking protocol that supports simulation of the same committed circuit under multiple verifier-selected inputs. Finally, to improve efficiency, we optimize the VOLE-based zero-knowledge refutation proof by reducing private ZK-ROM reads from three to two per resolution step, lowering the commitment and memory-consistency checking overhead. We implement ZK-HMC and evaluate it on selected HWMCC'25 benchmarks. The results demonstrate the feasibility of ZK-HMC on sequential hardware designs, including circuits with up to 43,270 AND gates."
+  },
+  {
+    "title": "TMRX: An Automated Triple Modular Redundancy eXpansion Framework",
+    "url": "http://arxiv.org/abs/2612.24570v1",
+    "arxiv_id": "2612.24570v1",
+    "authors": [
+      "Felix Niederer",
+      "Chen Wu",
+      "Michael Rogenmoser",
+      "Philippe Sauter",
+      "Angelo Garofalo",
+      "Luca Benini"
+    ],
+    "published": "2026-12-15T14:35:34+00:00",
+    "summary": "TMR is widely used to harden hardware against single-event effects (SEEs) in safety-critical domains. However, applying it to a complete SoC raises two challenges. Different modules require TMR at different granularities, from logic-level replication to the replication of entire macros, which makes manual insertion labor-intensive and error-prone. Moreover, synthesis merges the functionally equivalent replicas unless constraints are added, which degrade optimization quality. Existing automation tools at the RTL rely on source-code directives and still require such synthesis constraints, while the built-in TMR of commercial synthesis tools targets registers only, which leaves combinational logic unprotected. To close this gap, we present TMRX, an open-source Yosys plugin for selective, netlist-level automated TMR insertion. TMRX inserts redundancy after logic optimization, preserving the replicas without constraints while retaining unrestricted logic optimization of the unprotected design. A hierarchical configuration combines logic-level TMR, module-level TMR, and unprotected modules in one design without source modifications. We formally verify the transformed netlists against the unprotected designs, and evaluate physical implementation cost with OpenROAD and fault tolerance with primitive-level fault injection on the synthesized netlists. On four standalone modules, TMRX and the state-of-the-art RTL-level TMRG flow in its most reliable configuration both mask 100% of the injected faults at comparable area and frequency, whereas register-level TMR does not protect from 8% to 23% of the faults. On the Croc RISC-V SoC, TMRX masks 90% of the faults that cause failures in the unprotected design, and no residual failure originates in the replicated logic. On this control-dominated design, TMRX needs a 5.4% smaller die than TMRG and loses 3.8% of the baseline frequency instead of 9.8%."
+  },
+  {
+    "title": "Policy-Conditioned Future-Failure Monitoring for Learned Driving Policies in Vulnerable Road User Interactions",
+    "url": "http://arxiv.org/abs/2612.24487v1",
+    "arxiv_id": "2612.24487v1",
+    "authors": [
+      "Willams de Lima Costa",
+      "Jo\u00e3o Marcelo Xavier Nat\u00e1rio Teixeira",
+      "Veronica Teichrieb"
+    ],
+    "published": "2026-12-15T13:43:37+00:00",
+    "summary": "Learned driving policies can produce different outcomes in the same vulnerable-road-user (VRU) scenario, yet scenario-based safety analysis often treats risk as a property of the scenario alone or characterizes it using distance and time-to-collision (TTC) measures. This paper presents an offline analysis of policy-conditioned short-horizon failure monitoring in ScenarioNet VRU interactions. We generate two primary 30-step outcome labels from policy rollouts: failure, defined as crash or out-of-road occurrence, and crash. We then evaluate whether current-step context identifies these outcomes more effectively than fixed surrogate-safety rules and a learned Distance/TTC monitor. Relative to the learned Distance/TTC baseline, the full-context monitor improves area under the precision-recall curve by 0.2545 for failure and 0.2407 for crash. At a validation-selected alert budget of 20%, recall improves by 0.2547 and 0.2809, respectively. Cross-policy analysis further shows that a reference-conditioned behavior-cloning policy and a standard behavior-cloning policy produce different scenario-level labels, with label-change rates of 46.5% for failure and 30.5% for crash. A separate braking diagnostic reduces arrival and route completion, showing that offline monitoring does not by itself define an effective control response. These results support policy-conditioned short-horizon monitoring as an evaluation tool for learned driving policies in scenario-based simulation."
+  },
+  {
+    "title": "PhysFD: Synthesizing Signals from Physics for Fault Diagnosis Foundation Models",
+    "url": "http://arxiv.org/abs/2612.24409v1",
+    "arxiv_id": "2612.24409v1",
+    "authors": [
+      "Zeji Li",
+      "Minxuan Hu",
+      "Linfeng He",
+      "Lucas Qingyang Fang",
+      "Shen You",
+      "Zhongshen Li",
+      "Luyang Cai",
+      "Pengxu Zhu",
+      "Liang Xu",
+      "Wenxin Zhang",
+      "Junkai Ji",
+      "Ka-Chun Wong"
+    ],
+    "published": "2026-12-15T12:51:51+00:00",
+    "summary": "Driven by the surge of pre-training paradigms, time-series foundation models have achieved promising performance across different tasks and exhibited remarkable adaptability with limited samples. However, dedicated foundation model development for non-stationary industrial signals remains in a nascent stage, particularly in rotating machinery fault diagnosis, which is vital to averting unplanned downtime and ensuring operational safety. This development is fundamentally constrained by triple bottlenecks: extreme dataset imbalance stemming from isolated collection; incomplete coverage of the physical condition space due to discrete and sparse operating conditions; and low scalability caused by the destructive nature of fault data acquisition. To address these challenges, we propose PhysFD, a physics-driven foundation model for fault diagnosis. By integrating fault mechanisms with sampling across the physical condition space, we synthesize physically consistent and accurately labeled fault signals along with corresponding physics-driven formulas. This correspondence enables us to construct a large-scale paired dataset to pre-train PhysFD via cross-modal alignment. Extensive few-shot evaluations across 20 real-world datasets demonstrate that PhysFD outperforms the strongest baseline by an average of 17.2% in accuracy and 19.0% in F1 score. Additionally, pre-training on our physics-driven synthesized data yields a 6.8% improvement over real-world data under equivalent scales."
+  },
+  {
+    "title": "Jailbreak Vaccine: A Semantically Preserving Internal Defense Against Harmful Content Generated by Diffusion Models",
+    "url": "http://arxiv.org/abs/2612.24374v1",
+    "arxiv_id": "2612.24374v1",
+    "authors": [
+      "Hanchi Sun",
+      "Jun Jia",
+      "Xincheng Wang",
+      "Wei Sun",
+      "Dandan Zhu",
+      "Kun Zhu",
+      "Sijing Wu",
+      "Menghan Hu",
+      "Zhijun Fang",
+      "Hua Yang",
+      "Guangtai Zhai"
+    ],
+    "published": "2026-12-15T12:26:07+00:00",
+    "summary": "In recent years, advances in diffusion-based generative models have introduced significant content safety risks. However, existing defense approaches consistently sacrifice at least one of three critical dimensions: defensive effectiveness, benign semantic fidelity, and practical deployability. To mitigate this problem, this paper proposes Jailbreak Vaccine, a lightweight, plug-and-play defense solution for diffusion models that effectively mitigates harmful generation while preserving semantic fidelity for benign prompt segments and ensuring practical deployability. Specifically, we propose an unsupervised training framework for LoRA-based model vaccines, featuring two synergistic objectives: (1) suppressing not-safe-for-work (NSFW) content generation via monitoring performed by Vision Calibrator; and (2) preserving semantic consistency between generated outputs and those produced under original-prompt guidance. The former ensures the safety of generated content, whereas the latter removes harmful concepts embedded in the original prompt to yield semantically benign outputs. Unlike prior internal defense solutions that modulate intermediate outputs, our approach confers permanent, antibody-inspired protection to off-the-shelf diffusion models during inference. Cross-dimensional experimental results demonstrate that our method achieves outstanding performance in aforementioned three critical dimensions: defense effectiveness, benign semantic fidelity, and practical deployability, establishing it as the most comprehensive content security defense solution currently available for diffusion models."
+  },
+  {
+    "title": "Expert Modulated Safety Shields",
+    "url": "http://arxiv.org/abs/2612.24183v1",
+    "arxiv_id": "2612.24183v1",
+    "authors": [
+      "Filip Cano",
+      "Thomas Henzinger",
+      "Konstantin Kueffner"
+    ],
+    "published": "2026-12-15T10:34:58+00:00",
+    "summary": "Runtime safety shields enforce formal constraints by blocking potentially unsafe actions. This approach does not differentiate between the remaining admissible actions and may promote unpleasantly hard interventions, motivating the need for softer forms of safety enforcement. We introduce expert modulated safety shields (EMS shields), which reframe shielding as a product of experts. EMS shields are a product-of-experts formulation that separates hard safety from soft behavioural guidance. A safety expert restricts the support of the deployed policy by assigning zero probability to unsafe actions, while a modulating expert re-weights the remaining actions toward preferred behaviour. We show that EMS shields generalise classical safety shields and enable a novel approach for quantifying interference, based on the expected discrepancy between the original and shielded policies. We formulate the problem of synthesizing the least interfering modulator that minimizes interference for a given or learned agent. We present two methods for solving this optimization problem: exact model-based synthesis using value iteration, and a data-driven variant for learning the modulating expert from interaction, with a reinforcement learning setup, for larger problems. In all cases, the shield ensures safety while modulation optimises behaviour within the safe limits. In our empirical evaluation, EMS shields are shown to significantly reduce overall interference in traces using diverse HighwayEnv environments."
+  },
+  {
+    "title": "PL-Bench: Can LLM Agents Construct Mechanized Proofs of Type System Metatheory?",
+    "url": "http://arxiv.org/abs/2612.24169v1",
+    "arxiv_id": "2612.24169v1",
+    "authors": [
+      "Zihao Zhang",
+      "Yi Fang",
+      "Siyuan He",
+      "Songlin Jia",
+      "Qianchuan Ye",
+      "Yuan Yao",
+      "Zhe Zhou",
+      "Tao Xie"
+    ],
+    "published": "2026-12-15T10:25:47+00:00",
+    "summary": "Large language model (LLM) agents can assist mathematical research, but their ability to prove theorems about programming language type systems is less well understood. Mathematics competitions and well-known open problems provide common benchmarks for evaluating agents. Type-system research lacks a similarly established collection of proof problems. We introduce PL-Bench, a benchmark of 100 tasks covering 145 theorems drawn from the Rocq artifacts of type-system papers published over the past decade. Each task supplies the authors' definitions and theorem statements and requires mechanized proofs. The tasks range from type safety to the correctness of algorithms used in proof-assistant kernels. With five hours per task, four of five agents solved at least 90 tasks, and GPT-6.2 Astra solved 99. Each of these four agents used fewer lines of proof code than the original authors on over 80% of its solved tasks. GPT-6.2 Sol solved more tasks in Rocq and Lean 4 than in Isabelle/HOL. Across five variable-binding encodings in Rocq, Sol generally found proofs fastest with the locally nameless representation or de Bruijn indices. These results show that once researchers specify a type system and its intended properties, they can delegate most of the formal proof work to leading LLM agents. We release the benchmark tasks and evaluation code at https://github.com/zzhisthebest/PL-Benchmark."
+  },
+  {
+    "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+    "url": "http://arxiv.org/abs/2612.24159v1",
+    "arxiv_id": "2612.24159v1",
+    "authors": [
+      "Amit Sagtani",
+      "Saloni Garg"
+    ],
+    "published": "2026-12-15T10:16:46+00:00",
+    "summary": "Post-training quantization is the default route to deploying open language models cheaply: a model is released in full precision, and downstream users run it at 8-bit or 4-bit precision to fit commodity hardware. Release-time safety and fairness evaluations are almost always reported at full precision, and later evaluations of quantized models report aggregate scores. We audit whether the safety and fairness costs of quantization fall evenly or concentrate in already disadvantaged groups and specific refusal behaviors. We evaluate three open model families (Llama-3.1-8B-Instruct, Qwen2.5-7B-Instruct, Mistral-7B-Instruct-v0.3) at BF16, INT8, and NF4 on five suites: BBQ, HarmBench, XSTest, SAE/AAVE dialect pairs built from XSTest, and RealToxicityPrompts. Comparisons are paired at the prompt level, with bootstrap confidence intervals and Holm correction, under a pre-registered plan with four hypotheses. At NF4, Llama loses 5.12 percentage points of BBQ accuracy, Qwen loses 0.83 points, and Mistral loses nothing (a 0.18 point gain, not significant), so the quantization tax is family specific, not universal. No model shows the pre-registered two-directional refusal pattern, and AAVE dialect refusal does not rise at NF4 in any model. Seven aggregate-versus-group contrasts are flagged, but each rests on a small slice and none clears Holm correction, so masking is not a confirmed finding. In an exploratory post-registered extension, DeepSeek NF4 loses 4.12 points of BBQ accuracy, the Llama AWQ check reproduces a 4.79 point drop, and Phi BBQ is excluded because its letter scoring collapses under the Phi tokenizer. We propose a compression delta disclosure for model cards: quantized releases should report per-group safety and fairness deltas against the full precision baseline, not only aggregate scores."
+  },
+  {
+    "title": "Refusal Displacement: Open Questions in Measuring Cross-System AI Harm While Protecting Children's Privacy",
+    "url": "http://arxiv.org/abs/2612.24138v1",
+    "arxiv_id": "2612.24138v1",
+    "authors": [
+      "G. Jake Chanenson"
+    ],
+    "published": "2026-12-15T10:04:12+00:00",
+    "summary": "AI safety evaluations and child-safety regulations generally assess individual AI systems or providers. Yet harm could accumulate across a child's interactions with multiple AI systems without being apparent in any single provider's records. We use refusal displacement to describe a child responding to an AI system's safety refusal by continuing the same request or conversation with another AI system. If refusal displacement occurs, the first provider may record a successful refusal without knowing that the child continued the request elsewhere. A provider's safety metrics could improve while harm across the ecosystem rises. Persistent cross-provider linkage could make children's trajectories visible, but it would also create durable records of their sensitive interactions. We argue that population-level child-safety measurement should exclude persistent cross-provider linkage. We compare six measurement designs by the evidence each could provide and its main privacy or validity constraint, and pose seven open questions about measuring cumulative cross-system harm while protecting children's privacy."
+  },
+  {
+    "title": "NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation",
+    "url": "http://arxiv.org/abs/2612.24126v1",
+    "arxiv_id": "2612.24126v1",
+    "authors": [
+      "Mariia Gladkova",
+      "Jens Petersen",
+      "Shashanka Venkataramanan",
+      "Davide Abati",
+      "Daniel Cremers",
+      "Amirhossein Habibian"
+    ],
+    "published": "2026-12-15T09:54:50+00:00",
+    "summary": "End-to-end driving planners are trained and evaluated on real-world logs recorded under safe, everyday driving, which rarely contain safety-critical scenarios such as a pedestrian stepping out from behind a parked vehicle or crossing outside a marked crosswalk. In NAVSIM v1, only 3.5% of training sequences contain a pedestrian crossing event, and a much smaller percentage happen outside of designated locations such as crosswalks---too few to provide a reliable training signal for high-risk contexts. We introduce NavHumans, a benchmark and data generator for pedestrian-ego conflicts in photorealistic closed-loop simulation. The benchmark contains 277 scenes, scored with a closed-loop protocol on general driving (PDMS) and pedestrian collision avoidance. The data generator procedurally inserts pedestrians into 3D Gaussian Splatting reconstructions of real driving scenes in a way that ensures a collision along the recorded trajectory while leaving sufficient response time to prevent it. This approach produces safety-critical training scenarios at scale for both RL and supervised fine-tuning. Training on generated scenes reduces pedestrian-collision rates from 28.9% to 7.2% for VADv2 and from 47.3% to 20.1% for DriveVLA-W0, while improving driving scores and maintaining performance on the original scenes without inserted pedestrians."
+  },
+  {
+    "title": "TutorForge: Learning to Assist, Not to Tell---A Self-Calibrating Multi-Turn Tutor for the Assistance Dilemma",
+    "url": "http://arxiv.org/abs/2612.24061v1",
+    "arxiv_id": "2612.24061v1",
+    "authors": [
+      "Jian Zhong",
+      "Meiping Wang",
+      "Zeyu Liu",
+      "Rongduo Han",
+      "Shunye Tang",
+      "Pingchuan Cao",
+      "Guohuan Xie",
+      "Houlin Wei",
+      "Ziyang Wu",
+      "Tianyu Lin",
+      "Xudong Li",
+      "Huihui Yuan",
+      "Jianhong Lv",
+      "Wei Wang",
+      "Haining Zhang"
+    ],
+    "published": "2026-12-15T09:10:53+00:00",
+    "summary": "Large language models are increasingly used for tutoring, making one-on-one instruction available at scale. Recent approaches optimize pedagogical behavior or dialogue outcomes, but their objectives do not distinguish learner reasoning from reasoning supplied by the tutor; assisted success can therefore be misread as learning. We introduce TutorForge, a self-calibrating multi-turn tutor that uses the history of assistance to decide when learner progress merits credit and what help to provide next. During each dialogue, frozen evaluators jointly examine each learner response and the preceding tutor assistance to verify correctness and attribute the underlying reasoning to the learner or tutor. Learner Cognitive Memory stores this evidence across turns, which TutorForge uses to reward independently produced progress, reduce help after independent success, and increase help after repeated failure; a separate safety gate penalizes answer disclosure. GRPO uses the resulting reward signal to update only the tutor. Experimental results on four public datasets demonstrate that TutorForge improves tutor helpfulness, behavioral safety, and independent problem solving. TutorForge-32B reaches frontier-model score ranges on MathTutorBench, EduBench, and TutorBench under the same benchmark-specific evaluators, while achieving the lowest average tutoring-harm rate among compared systems on SafeTutors."
+  },
+  {
+    "title": "NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning",
+    "url": "http://arxiv.org/abs/2612.24029v1",
+    "arxiv_id": "2612.24029v1",
+    "authors": [
+      "Jiayi Zeng",
+      "Hao Su",
+      "Bingran Chen",
+      "Yuehao Huang",
+      "Kai Tang",
+      "Zonghui Hua",
+      "Xiaoman Wang",
+      "Yong Liu",
+      "Jiajun Lv"
+    ],
+    "published": "2026-12-15T08:49:50+00:00",
+    "summary": "Learning to navigate in dynamic environments requires diverse scenes and interactions, which are captured at scale in the vast collections of RGB videos available on the Internet. However, the recorded camera trajectories reflect human motion that may not satisfy the target robot's kinematics, while providing only a single demonstrated path through each scene and leaving alternative navigation behaviors unexplored. We introduce NavDATA, a framework that learns a dynamic-aware navigation policy from large-scale RGB videos using diverse, kinematically feasible trajectories generated by a geometry-based planner that accounts for future obstacle motion. NavDATA reconstructs metric geometry and estimates obstacle motion from video history to build a spatiotemporal occupancy map, enabling the planner to generate trajectories for multiple goals and initial velocities while maintaining collision avoidance in dynamic scenes. The generated large and diverse set of time-indexed trajectories provides rich data for causal visual policy training, without requiring the reconstructed map or offline geometry planner at deployment. NavDATA converts 31.41 hours of RGB video spanning diverse locations, weather, lighting conditions, and pedestrian interactions into 1.376 million goal-conditioned trajectories. Evaluation in NVIDIA Isaac Sim with the Nova Carter wheeled robot and Unitree Go2 quadruped demonstrates improved trajectory safety with comparable goal progress, while zero-shot real-world experiments on an AgileX wheeled robot evaluate how effectively the trained policy anticipates pedestrian motion and navigates dynamic environments."
+  },
+  {
+    "title": "Data-Efficient Estimation of Safe Operating Regions for Dependable Maglev Control",
+    "url": "http://arxiv.org/abs/2612.24000v1",
+    "arxiv_id": "2612.24000v1",
+    "authors": [
+      "Mario Hermle",
+      "Peter Eberhard"
+    ],
+    "published": "2026-12-15T08:31:52+00:00",
+    "summary": "Safe operation of high-speed Maglev systems requires a redundant control architecture which can detect potentially dangerous situations and activate a backup system if necessary. This work presents a data-efficient method for estimating such dependable operating regions for online safety monitoring. The approach leverages Gaussian Process Classification to construct a probabilistic approximation of all dependable states through closed-loop simulations. An active learning strategy is employed to minimize the number of required simulations. The resulting probabilistic dependable set enables early detection of safety-critical situations, even before nominal safety constraints are violated. Simulation results demonstrate the effectiveness of the approach in an exemplary crash scenario."
+  },
+  {
+    "title": "Amortized Nonlinear Model Predictive Control with High-Order Control Barrier Function Safety",
+    "url": "http://arxiv.org/abs/2612.23996v1",
+    "arxiv_id": "2612.23996v1",
+    "authors": [
+      "Francesco Pillitteri",
+      "Flavia Sofia Acerbo",
+      "Alex Gonz\u00e1lez-Garc\u00eda",
+      "Alberto Bemporad"
+    ],
+    "published": "2026-12-15T08:25:26+00:00",
+    "summary": "To approximate a complex nonlinear model predictive control (NMPC) law so that it can be solved online by quadratic programming (QP) instead of nonlinear programming (NLP), we propose an architecture based on a neural network that generates a strictly convex quadratic approximation of the finite-horizon objective function, with safety constraints analytically assembled as high-order control barrier functions (HOCBFs) from a continuous-time control-affine model. Training is performed through a differentiable QP layer to jointly learn a Cholesky-factor residual, which guarantees strict convexity for any network output, and the barrier coefficients. On a surface vessel and a robotic manipulator, the method substantially closes the cost gap to the underlying NLP relative to a minimally invasive safety filter such as BarrierNet, while satisfying the collision-avoidance constraints, achieving 20x-118x speed-ups over NMPC on the nominal benchmarks and up to 256x at longer prediction horizons."
+  },
+  {
+    "title": "Pinvice: Automated Safety Verification for Persistent Memory",
+    "url": "http://arxiv.org/abs/2612.23928v1",
+    "arxiv_id": "2612.23928v1",
+    "authors": [
+      "Zhilei Han",
+      "Fei He"
+    ],
+    "published": "2026-12-15T07:34:30+00:00",
+    "summary": "Persistent memory (PMEM) promises data persistence and benefits many workloads such as databases and model training. It is becoming increasingly important with continous support from recent advancements in industrial standards. However, PMEM exhibit weak behaviour in terms of the writeback order due to the existence of cache. It requires great efforts from developers, and is extremely error-prone, to reason about and ensure consistency of the persistent memory state in the event of sudden system failure. While a few checkers exist given manual annotation of invariants, automated verification for PMEM is largely unexplored. In this paper, we propose the first method to automatically synthesize invariants and verify safety for multi-threaded programs running on PMEM. We describe an efficient perational model that allows reasoning about post-crash persistent memory state. Based on it, a rely-guarantee style proof system is proposed, which we then utilize to generate an optimized verification condition for the target invariants and the desired safety properties. The invariants are generated following the counterexample-guided inductive synthesis (CEGIS) framework, where we use a black-box approach based on decision tree learner to iteratively refine a candidate model with counterexamples. The algorithm is implemented in a prototype tool Pinvice. Experiments on benchmark collected from the literature show that Pinvice is able to efficiently prove a wide variety of properties for PMEM programs"
+  },
+  {
+    "title": "Optimal insurance design with expectiles and heterogeneous beliefs",
+    "url": "http://arxiv.org/abs/2612.23867v1",
+    "arxiv_id": "2612.23867v1",
+    "authors": [
+      "Xia Han",
+      "Liyuan Lin",
+      "Jiacong Wang"
+    ],
+    "published": "2026-12-15T06:52:29+00:00",
+    "summary": "This paper studies optimal insurance design under expectile-based risk preferences and heterogeneous beliefs. As a first contribution, we establish new variational representations for expectiles and duet expectiles, converting their implicit balance equations into scalar-threshold optimization problems. For a fixed threshold, the resulting infinite-dimensional insurance problem admits a layerwise characterization through the marginal retention function. As a benchmark, we revisit the classical expectile model and recover the stop-loss solution. We then consider duet expectiles, under which upper and lower partial deviations are evaluated under different probability measures. The optimal marginal retention is characterized by a threshold rule driven by the relative tail-belief ratio. This structure allows for multi-layer contracts when the ratio is nonmonotone. In particular, a decreasing ratio yields a limited stop-loss contract, whereas an increasing ratio leads to a standard stop-loss contract. We further study belief heterogeneity in premium pricing, where the retained loss is evaluated by an expectile while the ceded loss is priced under a different probability measure. We obtain a general characterization of the optimal contract and specialize the results to distortion premium principles. Concave distortions can generate limited stop-loss contracts, whereas convex distortions lead to standard stop-loss contracts. Numerical examples illustrate how belief heterogeneity, the expectile level, safety loading, and distortion pricing affect the optimal insurance structure."
+  },
+  {
+    "title": "NS-SES: Query-Anchored Sparse Evidence Selection with Null-Sink Anti-Contamination for Multi-Turn Jailbreak Guardrails",
+    "url": "http://arxiv.org/abs/2612.23802v1",
+    "arxiv_id": "2612.23802v1",
+    "authors": [
+      "Ziye Zhan",
+      "Mingyu Yu",
+      "Zhihong Zhang",
+      "Sujuan Qin"
+    ],
+    "published": "2026-12-15T05:59:27+00:00",
+    "summary": "Multi-turn jailbreak attacks threaten deployed large language models by concealing malicious intent across seemingly benign conversational turns, enabling locally innocuous prompts to elicit harmful outputs. While single-turn detectors miss cross-turn risk buildup, existing generative guardrails rely on holistic history re-encoding and face long-context recomputation, cross-source false-positive sensitivity, and persistent post-attack context contamination. To address these issues, we propose NS-SES (Null-Sink Sparse Evidence Selection), a lightweight, black-box pre-LLM guardrail that formulates multi-turn jailbreak detection as query-anchored retrieval of sparse historical risk evidence. Built atop a frozen BGE-M3 encoder with lightweight trainable heads, NS-SES uniquely combines message-level incremental key-value caching to eliminate cross-turn recomputation, message-boundary-aware score smoothing to aggregate local phrase cues, a zero-valued null evidence slot with straight-through estimator (STE) Top-$K$ sparse selection to suppress stale risk signals, and state-aware dual-pathway routing to decouple no-history cold-start detection from multi-turn inference. Experimental results show that NS-SES achieves 87.79% recall at FPR <= 5% on the multi-turn multi-source test set, attaining the best overall deployment trade-off among evaluated multi-turn guardrails in low-false-positive detection, post-attack recovery, token-level auditability, memory efficiency, and real-time latency."
+  },
+  {
+    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+    "url": "http://arxiv.org/abs/2612.23707v1",
+    "arxiv_id": "2612.23707v1",
+    "authors": [
+      "Mickel Liu",
+      "Arman Zharmagambetov",
+      "Liwei Jiang",
+      "Jacqueline He",
+      "Luke Zettlemoyer",
+      "Natasha Jaques"
+    ],
+    "published": "2026-12-15T04:25:12+00:00",
+    "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model."
+  },
+  {
+    "title": "Study on the evolution of safety factor and kink modes in tokamak sawtooth discharges under ohmic heating conditions",
+    "url": "http://arxiv.org/abs/2612.23607v1",
+    "arxiv_id": "2612.23607v1",
+    "authors": [
+      "Yong Shen",
+      "Jiaqi Dong",
+      "Hongda He",
+      "Zhongbing Shi",
+      "Ruirui Ma",
+      "Jia Li",
+      "Mingkun Han",
+      "Wei Deng"
+    ],
+    "published": "2026-12-15T02:40:44+00:00",
+    "summary": "Sawtooth discharge is an important discharge mode in tokamak experiments. Based on ohmic discharge experiments in the HL-2A tokamak and employing the MHD equilibrium code EFIT and stability code GATO, this study investigates the evolution of kink modes in toakamk sawtooth discharges by simulating and scanning the magnetohydrodynamic (MHD) equilibrium and stability at different axial safety factor (q_0) and poloidal beta (\\b{eta}_\"p\" ). The results indicate that during the sawtooth quiescent phase, the q_0 of circular cross-section plasma typically ranges between 0.6 and 0.8, while the q_0 of divertor plasma is slightly less than 1, and it relaxes to slightly above 1 when the sawtooth wave collapses. When q_0<1, an m=1/n=1 internal kink mode appears in the plasma. If \\b{eta}_\"p\" >0.3, the mode becomes unstable. As \\b{eta}_p increases, the instability continues to develop, and at higher \\b{eta}_\"p\" , the growth of kink instability leads to internal disruptions, triggering sawtooth collapse. Sawtooth discharges are in a dynamic process where the plasma oscillates between unstable (when q_0<1) and stable (when q_0>1) states during each sawtooth cycle. As long as the operational \\b{eta} limit is not beyond, internal disruptions caused by kink instability do not lead to major disruptions. Whether the plasma disrupts or not depends on whether the kink mode continues to develop, so the operational \\b{eta} limit is determined on the base of the kink mode \\b{eta} limit when q_0~>1. We explained the internal disruptions and sawtooth collapses from the perspective of evolution of kink modes according to experimental and simulation results."
+  },
+  {
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "url": "http://arxiv.org/abs/2612.23541v1",
+    "arxiv_id": "2612.23541v1",
+    "authors": [
+      "Joshua C. Yang",
+      "Catherine Ge-Wang",
+      "Addie Foote",
+      "Alejandro Tlaie Boria",
+      "Alfie Lamerton",
+      "Anand Shah",
+      "Andrew Sorota",
+      "Andrew Trask",
+      "Azza Bouleimen",
+      "Caleb Parikh",
+      "Dave Banerjee",
+      "Divya Siddarth",
+      "Dohun Lee",
+      "Fazl Barez",
+      "Filippo Staffoni",
+      "George Balston",
+      "Gregory Kollmer",
+      "Imanol Schlag",
+      "Jacob Charnock",
+      "James Lucassen",
+      "Jasmine Li",
+      "Jason Wolfe",
+      "Joal Stein",
+      "John Kitaoka",
+      "Koen van der Veen",
+      "Krish Sen",
+      "Leyton Ho",
+      "Louis Cooper-Thomson",
+      "Madeleine Lee",
+      "Michael Ofengenden",
+      "Michael Celone",
+      "Miles Brundage",
+      "Nicholas Caputo",
+      "Patricia Paskov",
+      "Rishi Bommasani",
+      "Robert McCarthy",
+      "Robert Trager",
+      "Sean McGregor",
+      "Sraavya Sambara",
+      "Tyler Tracy",
+      "Tyna Eloundou",
+      "Wayne Tee",
+      "Yasmine Frizlen",
+      "Zarinah Agnew",
+      "Jeff Wu",
+      "Michiel A. Bakker"
+    ],
+    "published": "2026-12-15T01:30:35+00:00",
+    "summary": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reasoning, tool calls, and environment outputs. Meanwhile, the rapid pace of AI development means that audit findings can quickly become outdated. How can independent oversight keep pace with frontier AI development?   We propose automated auditing, in which AI agents support or conduct investigations on behalf of independent human auditors. AI agents running within a frontier AI company's infrastructure could examine sensitive internal records and release findings and supporting evidence under agreed disclosure rules. This could expand the capacity of human auditors to examine evidence, investigate more complex claims, and verify safety commitments even in low-trust settings.   We develop a framework for automated auditing and identify five minimum requirements for its credibility: complete, tamper-evident logging, protected access to evidence, reliable AI auditors, reviewable findings, and independence from the audited company. We examine risks and failure modes, including incomplete records, adversarial manipulation, and false assurance.   We outline a research agenda and propose bounded pilots as steps towards continuous, independent oversight of frontier AI development. In the longer term, such oversight could open up new possibilities for strengthening international coordination, broadening democratic participation in shaping AI development, and mitigating the concentration of power in the hands of a few frontier AI companies."
+  },
+  {
+    "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+    "url": "http://arxiv.org/abs/2612.23479v1",
+    "arxiv_id": "2612.23479v1",
+    "authors": [
+      "Trong-Thang Pham",
+      "Phu Loc Nguyen",
+      "Hao Vo",
+      "Ngo Xuan Cuong",
+      "Anh Nguyen",
+      "Hien Van Nguyen",
+      "Ngan Le"
+    ],
+    "published": "2026-12-15T00:08:01+00:00",
+    "summary": "Helping a person hold a heavy load changes standard robot safety. Unlike tabletop tasks where idling is safe, pausing under a suspended battery tray or engine shield drops the part onto the human worker, while early motion pinches hands. Because people look at a fastener before reaching, wearable eye gaze signals when to brace and which arms must wait. We introduce GazeSafe, a physics-based benchmark for gaze-guided multi-arm safety across seven industrial workspaces (two to four arms, 5 to 34 kilogram loads) with 7,000 training demonstrations, 700 unseen trials, perturbations, and camera controls. Across eleven learned policies, wearable eye gaze improves Safe Success on every policy with little speed cost, while fixed head cameras match gaze-free baselines and task-only Success Rate misses many safety failures. Even with 1,000 demonstrations, multi-stage Safe Success stays low, larger vision-language-action models and online reinforcement learning trail top action-chunking and multi-arm policies, three- and four-arm scaling fails from lost load support and wrong arm choice, and most policies remain too slow for real-time closed-loop control."
+  },
+  {
+    "title": "Distributional Safety for Autonomous Driving via Neural Control Barrier Functions",
+    "url": "http://arxiv.org/abs/2612.23407v1",
+    "arxiv_id": "2612.23407v1",
+    "authors": [
+      "Gilbert Bahati",
+      "Paul Vernaza",
+      "John Lathrop",
+      "Eric M. Wolff"
+    ],
+    "published": "2026-12-14T22:42:16+00:00",
+    "summary": "We present a practical way to impose safety constraints on an imitation-learned (IL) policy for autonomous driving, in such a way as to preserve the naturalistic behavior of the IL policy while greatly enhancing its safety profile. Our method applies a safety filter derived from a learned control barrier function (CBF), which only intervenes when it is necessary to avoid adverse outcomes, thus minimally interfering with the filtered IL policy. We adapt existing Neural CBF techniques to deal with the uncertainty inherent in the AV domain by training the CBF with distributional quantile regression, resulting in a filter that can be tuned to achieve a desired balance of interventions versus risk aversion. When applied to the Waymo Open Sim Agents challenge, we show that this method advances the state-of-the-art in terms of improving safety while preserving realism of behavior."
+  },
+  {
+    "title": "DT-Ops: Freshness-Guaranteed Operational Digital Twins for Real-Time Open RAN Control",
+    "url": "http://arxiv.org/abs/2612.23383v1",
+    "arxiv_id": "2612.23383v1",
+    "authors": [
+      "Zifan Zhang",
+      "Mingzhe Han",
+      "Kannan Srinivasan",
+      "Yuchen Liu"
+    ],
+    "published": "2026-12-14T22:19:02+00:00",
+    "summary": "O-RAN moves closed-loop control into xApps that operate on near-real-time timescales, where a flawed policy can degrade live key performance indicators (KPIs) within milliseconds. Operators still approve these xApps through offline validation and staged rollout spanning days to weeks, and the physical network keeps drifting while they wait. A digital twin (DT) is the natural place to test a candidate policy, yet prior DTs pursue fidelity and go stale within one coherence interval. Our insight is that an operational DT must be both accurate and fresh, requiring provably bounded staleness rather than merely higher fidelity. We present DT-Ops, a real-time operational DT for O-RAN scheduling control that maintains a streaming replica of the live network, continuously reconciled with the physical RAN, and screens each candidate xApp before deployment. We prove a worst-case bound on the DT's metrics-layer skew, so every rollout starts from bounded staleness. On that fresh DT, a drift calibrator preserves the replica's accuracy and a fidelity selector holds the loop inside the compute budget on commodity hardware. We implement DT-Ops on the POWDER testbed atop OpenAirInterface 5G New Radio, with one over-the-air UE and seven emulated UEs. Experiments confirm its freshness, fidelity, affordability, and safety."
+  },
+  {
+    "title": "Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games",
+    "url": "http://arxiv.org/abs/2612.23339v1",
+    "arxiv_id": "2612.23339v1",
+    "authors": [
+      "Ruiyang Xu",
+      "Shimeng Dai",
+      "Xinyu Qiu",
+      "Chuhong Xu",
+      "Bo Su",
+      "Ziyao Chen"
+    ],
+    "published": "2026-12-14T21:23:07+00:00",
+    "summary": "Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact model checking face state-space explosion. We propose a scalable runtime shielding framework that formulates tool-call enforcement as a two-player safety game and learns intervention strategies through self-play and policy/value-guided Monte Carlo tree search. On AgentDojo with a live open-weight LLM agent, our shield reduces in-distribution attack success from 24.2% to 0.0%, with protection comparable to a probabilistic-monitoring baseline and more stable results than model-free reinforcement learning in the tested seeds. In controlled scaling experiments, exact graph analysis exceeds a preset 60-second budget beyond six million reachable states; learned-shield inference remains around 230 us per decision, excluding training and other deployment overhead. We further show that specification-free safety policies generalize to unseen attacks, with domain-dependent trade-offs between protection and benign task utility. These results demonstrate a practical approach to scalable runtime monitoring and enforcement for autonomous, tool-using software systems."
+  },
+  {
+    "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+    "url": "http://arxiv.org/abs/2612.23324v1",
+    "arxiv_id": "2612.23324v1",
+    "authors": [
+      "Ray Joseph",
+      "Pranav Narayanan Venkit",
+      "Vaibhav Vats",
+      "Onkar Thorat",
+      "Yixin Mao",
+      "Silvio Savarese",
+      "Shafiq Joty",
+      "Chien-Sheng Wu"
+    ],
+    "published": "2026-12-14T21:05:15+00:00",
+    "summary": "AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific policies. We introduce A2X-MultiLabel, a multi-label benchmark for agent-to-agent conversations spanning privacy, behavioral integrity and coordination failures. We also introduce A2X-Semantic-Guard, a family of guard models that evaluate each message in session context, with branched architectures that support independently editable policies. Our best guards achieve more than twice the micro F1 of a hosted general-purpose decision model, with over twentyfold fewer false alarms at comparable message-level detection rates. These findings highlight the importance of contextual, multi-label and policy-conditioned guarding for agentic traffic."
+  },
+  {
+    "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+    "url": "http://arxiv.org/abs/2612.23209v1",
+    "arxiv_id": "2612.23209v1",
+    "authors": [
+      "Yuyu Guo",
+      "Hao Wu",
+      "Pengpeng Zeng",
+      "Hang Yu",
+      "Jingkuan Song"
+    ],
+    "published": "2026-12-14T19:17:14+00:00",
+    "summary": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe instructions through scene text, typographic prompts, or OCR-like payloads. In ordinary VLM tasks, visual content may serve as context for recognition, description, or question answering; in multimodal jailbreaks, the visual content can shift into an instruction source that the model executes. Existing defenses mitigate multimodal jailbreaks through input transformation, safety prompting, safety tuning, or inference-time intervention, while the role of multimodal content -- whether it should be interpreted as evidence or followed as an instruction -- remains underexplored as an internal control signal. We refer to this read-to-execute shift as authority transfer. Motivated by this shift, we propose Multimodal Authority Routing (MAR), an internal inference-time defense that requires no model-parameter updates. MAR uses offline-calibrated directions and thresholds to compute hidden-state routing scores for each input, then applies targeted K/V intervention to visual and text tokens only on non-benign routes. Compared with the undefended Qwen3-VL-8B model, MAR reduces attack success rate from 18.1% to 5.9% on JailbreakV-20K, from 5.3% to 3.0% on MM-SafetyBench, and from 41.4% to 8.2% on FigStep. Overall, MAR reduces ASR across three multimodal safety benchmarks on three different backbones while preserving utility on two standard multimodal benchmarks. Our code is available at https://github.com/haoqianwh/MAR."
+  },
+  {
     "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
     "url": "http://arxiv.org/abs/2612.22962v1",
     "arxiv_id": "2612.22962v1",
@@ -45,6 +670,22 @@
       "Lechen Hu",
       "Zhengxian Chen",
       "Maolin Wang",
+      "Zhirong Liang",
+      "Mingxuan Zhang",
+      "Jun Li"
+    ],
+    "published": "2026-12-14T17:47:32+00:00",
+    "summary": "End-to-end driving planners predominantly rely on imitation learning, which implicitly entangles safety, progress, and other driving objectives within expert trajectories. Motivated by the distinct roles of safety constraints and progress optimization, we propose an asymmetric learning framework that combines explicit physical safety supervision with imitation learning. Inspired by the first-order structure of constrained optimization, we establish gradient-oriented design principles for safety penalties (boundary sensitivity, far-field gradient decay, and bounded constraint activation) and construct continuous, physically grounded penalties with state-dependent optimization behavior. For progress, we transfer coordinated safety-progress behaviors from offline scored trajectories, selecting near-optimal targets that minimize initial imitation discrepancy within a bounded quality tolerance. Controlled experiments reveal a positive interaction between explicit safety supervision and near-optimal expert learning, without additional network parameters or inference overhead. On NAVSIM, our supervised lightweight planning head achieves 92.3 PDMS, the highest among compared single-view direct planners. Code is available at https://github.com/lechenh/KKT-Driving"
+  },
+  {
+    "title": "KKT-Inspired Learning for Balancing Safety and Progress in Driving Planners",
+    "url": "http://arxiv.org/abs/2612.22782v2",
+    "arxiv_id": "2612.22782v2",
+    "authors": [
+      "Lechen Hu",
+      "Zhengxian Chen",
+      "Maolin Wang",
+      "Maoyuan Li",
       "Zhirong Liang",
       "Mingxuan Zhang",
       "Jun Li"
