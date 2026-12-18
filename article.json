@@ -1,5 +1,596 @@
 [
   {
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "url": "http://arxiv.org/abs/2612.29367v1",
+    "arxiv_id": "2612.29367v1",
+    "authors": [
+      "Shuhong Zheng",
+      "Sushant Veer",
+      "Thomas Tian",
+      "Han Qi",
+      "Yulong Cao",
+      "Chaowei Xiao",
+      "Yan Wang",
+      "Igor Gilitschenski",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Xinshuo Weng"
+    ],
+    "published": "2026-12-17T18:44:06+00:00",
+    "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training data. We then combine the simulated unsafe videos with real safe videos to train the final model for controllable generation of safe and unsafe futures. Beyond simulating hazardous scenarios, DangerWorld provides a framework for evaluating and improving the safety of driving policies. Using our generated safety-critical driving videos, we curate an open-loop safety benchmark for evaluating the safety of driving policies, and derive a safety-critical training set with ego vehicle's recovery trajectories for policy fine-tuning. Comprehensive experiments demonstrate that fine-tuning on our curated safety-critical data substantially improves the safety of existing driving policies across both open-loop and closed-loop evaluation benchmarks, including a nearly 80% reduction in unsafe driving behaviors. Our project website is available at https://zsh2000.github.io/dangerworld/."
+  },
+  {
+    "title": "Logical Distillation of Transformer Encoders",
+    "url": "http://arxiv.org/abs/2612.29214v1",
+    "arxiv_id": "2612.29214v1",
+    "authors": [
+      "Matteo Forasassi",
+      "Thomas G\u00e4rtner",
+      "Thomas Lukasiewicz",
+      "Sagar Malhotra"
+    ],
+    "published": "2026-12-17T17:31:52+00:00",
+    "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express how information is composed across a sequence. Building on theoretical connections between transformer expressivity and linear temporal logic (LTL), we introduce iterated temporal decision trees (ITDTs), a model that can express any LTL formula as a sequence of decision trees. Each decision tree builds on the previous ones, producing LTL formulas of increasing temporal depth. Our algorithm distills a transformer encoder into an ITDT. Empirically, our algorithm recovers succinct and accurate formulas on established LTL learning benchmarks and distills interpretable rules for multiple protein sequence datasets from ESM-2-T6, an established protein language model."
+  },
+  {
+    "title": "Tail2Drive: A Collaborative Benchmark for Long-Tail Driving",
+    "url": "http://arxiv.org/abs/2612.29206v1",
+    "arxiv_id": "2612.29206v1",
+    "authors": [
+      "\u00c9loi Zablocki",
+      "Elias Ramzi",
+      "Ellington Kirby",
+      "Amaia Cardiel",
+      "Monika Wysoczanska",
+      "Alexandre Boulch",
+      "Andrei Bursuc",
+      "Matthieu Cord"
+    ],
+    "published": "2026-12-17T17:27:37+00:00",
+    "summary": "Driving policies now score close to a privileged expert on closed-loop benchmarks, yet these scores say little about how they handle rare situations. Such situations are countless, often safety-critical, and together form the long tail of driving, which no fixed set of scenarios built by one team can cover. We introduce Tail2Drive, a collaborative closed-loop benchmark of the long tail, designed to grow generation after generation. Its first generation spans 75 distinct rare situations in CARLA with no counterpart in Bench2Drive. Many of them need new assets and motions, such as a hot-air balloon whose basket is dragged across the road, a wheel that comes off a truck and rolls into the lane, or a crane that lifts a slab across the street. To grow Tail2Drive together, we release tools to write new scenarios with coding agents and check them automatically. Despite their high scores on existing benchmarks, six state-of-the-art policies succeed in at most 9.3% of the scenarios of Tail2Drive, far from handling rare situations safely. The code is available at https://valeoai.github.io/tail2drive"
+  },
+  {
+    "title": "Behavior Gradient Fields: The Geometry and Steering of Inducing Datasets",
+    "url": "http://arxiv.org/abs/2612.29203v1",
+    "arxiv_id": "2612.29203v1",
+    "authors": [
+      "Alexis Fox",
+      "David Alvarez-Melis"
+    ],
+    "published": "2026-12-17T17:26:53+00:00",
+    "summary": "Understanding which datasets produce models with a desired behavior has direct consequences for robustness, safety, and the compatibility of learning objectives. For any target behavior, the set of datasets that induce that behavior through training is large and diverse, yet poorly understood; practitioners typically know only a few, generated by simple data-mixing procedures. This multiplicity is consequential: different inducing datasets can encode different spurious correlations, conflict with other objectives, or leave behavior fragile to small data or training changes. We introduce behavior gradient fields, which propagate behavior objectives back through training to model weight and data spaces, and data steering maps, practical algorithms that follow these fields to discover diverse inducing datasets. Empirically, we investigate spurious correlations in image classification and the steering of refusal and sycophancy in large language models. We find that: (i) dormant spurious correlations manifest as disjointness in behavior fields, and that data steering maps can find paths that avoid them; (ii) steering paths can be highly concentrated, with refusal sensitive to changes even in non-safety data; (iii) interactions between behavior fields predict unexpected side effects and enable principled multi-objective steering; and (iv) metagradient data steering is effective for behaviors -- notably sycophancy -- where activation-based methods fail."
+  },
+  {
+    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "url": "http://arxiv.org/abs/2612.29142v1",
+    "arxiv_id": "2612.29142v1",
+    "authors": [
+      "Advait Gupta",
+      "Hasin Us Sami",
+      "Basak Guler",
+      "Hang Qiu",
+      "Srikanth Krishnamurthy",
+      "Amit Roy-Chowdhury"
+    ],
+    "published": "2026-12-17T17:01:25+00:00",
+    "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance. For instance, combining a surrounding object's position, its expected movement and road layout helps an agent plan a feasible path. A naive extension of state-of-the-art frameworks would be to exchange information for all tasks independently, imposing heavy strain on shared bandwidth. However, tasks can provide overlapping information: e.g., detection and segmentation can both indicate that a region is occupied. If either provides enough information to plan around it, sharing additional features from both may improve their separate predictions without improving the path. Motivated by this insight, we introduce EMCoP, an $\\textbf{E}$fficient $\\textbf{M}$ulti-task $\\textbf{Co}$operative $\\textbf{P}$erception framework that trains a single reinforcement-learning policy to consider all tasks together when deciding how much information each task should share in the current scene. By evaluating the decision space through its effect on the agent's planned path, the policy learns which combinations keep path errors and collisions low while minimizing communication. EMCoP further reduces communication by identifying recurring situations where recently received information remains sufficient. We evaluate EMCoP in cooperative driving on V2X-Sim. Extensive experiments demonstrate that EMCoP is able to reduce communication volume by up to 73% relative to full sharing, where every agent broadcasts all task information without selection."
+  },
+  {
+    "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+    "url": "http://arxiv.org/abs/2612.29127v1",
+    "arxiv_id": "2612.29127v1",
+    "authors": [
+      "Samuel Thio",
+      "David Tang",
+      "Gordon Forbes",
+      "James Roberts",
+      "Joseph Mayhew",
+      "Armaan Wallia",
+      "Titus Murphy",
+      "Justin Healy",
+      "Saif Latifi",
+      "Daniel Stahl",
+      "Thomas Searle",
+      "James T H Teo",
+      "Yali Du",
+      "Richard Dobson"
+    ],
+    "published": "2026-12-17T16:51:58+00:00",
+    "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover study using written clinical vignettes. Setting: Online, United Kingdom, August to November 2026. Participants: 156 practising doctors (60 general practitioners, 68 general practice trainees, 28 in other specialties). Interventions: Each doctor was assigned six vignettes: three with a large language model assistant that retrieved and cited the guidance, and three matched vignettes by manual search of the same guidance. Main outcome measures: Time to answer (primary); accuracy (scored 0 to 2, non-inferiority margin odds ratio 0.67), safety and confidence. Markers were masked to study arm. Results: Doctors gave 842 answers; a timer fault left time recorded for 453 (54%). Median time was 121 seconds with the assistant and 158 seconds with manual search (time ratio 0.74, 95% CI 0.63 to 0.88). Answers were fully correct in 243/420 (58%) v 196/422 (46%) (odds ratio 1.78, 1.30 to 2.44), meeting non-inferiority and superiority. Unsafe answers were less common with the assistant (3.3% v 7.6%; odds ratio for a safe answer 3.38, 1.50 to 7.64), and doctors were more confident (odds ratio 1.82, 1.27 to 2.60). In an exploratory analysis, the assistant's own advice was fully correct in 312/353 conversations (88%). Conclusion: In doctors answering written vignettes, an AI assistant that retrieved and cited national and local guidelines reduced time to answer, improved accuracy and safety, and increased confidence, compared with manual search. Time was missing for 46% of answers, so the estimate for time should be interpreted with caution."
+  },
+  {
+    "title": "Mosaic: Improving Out-of-Distribution Detection in Vision Transformers with Patch Representations",
+    "url": "http://arxiv.org/abs/2612.29092v1",
+    "arxiv_id": "2612.29092v1",
+    "authors": [
+      "Md Tawheedul Islam Bhuian",
+      "Md Farhan Sadiq",
+      "Rahim Hossain",
+      "Kyoung-Don Kang"
+    ],
+    "published": "2026-12-17T16:38:37+00:00",
+    "summary": "Out-of-distribution (OOD) detection is critical for reliable deployment of vision models in safety-sensitive applications. Existing post-hoc OOD detectors primarily rely on global representations from the penultimate layer, potentially missing distributional information retained in patch tokens. We first examine this gap using class-conditional Mahalanobis distances and find that global and patch representations detect partly different OOD samples at matched in-distribution acceptance. Motivated by this, we introduce Mosaic, a post-hoc OOD detector that aggregates patch-token representations into an image descriptor, models its class-conditional geometry separately, and combines Mahalanobis distances computed in global and patch feature spaces, without modifying the pretrained backbone. Extensive experiments across vision transformer architectures and pretraining objectives show that Mosaic consistently improves OOD detection, reducing average FPR95 by 4.84-4.86 percentage points over the global-feature baseline under class-balanced and long-tailed calibration, respectively."
+  },
+  {
+    "title": "Some Robots Downstairs: Do robots have a place in Sterile Processing?",
+    "url": "http://arxiv.org/abs/2612.29047v1",
+    "arxiv_id": "2612.29047v1",
+    "authors": [
+      "Raghavasimhan Sankaranarayanan",
+      "Mohammad Hadi Masoudi",
+      "Justin Fordeck",
+      "Paul Stuart",
+      "Nicholas Ahn",
+      "Jiyoung Noh",
+      "Jan Heibeyn",
+      "Seokhwan Jeong",
+      "Arno Sungarian",
+      "Yash Chitalia"
+    ],
+    "published": "2026-12-17T16:15:17+00:00",
+    "summary": "The Sterile Processing Department (SPD) is one of the most critical yet persistently under-automated components of hospital operations, responsible for reprocessing reusable surgical instruments. While robotics and automation have become deeply integrated into operating rooms, their adoption within the SPD remains limited, despite the growing demands for efficiency, workload reduction, and safety. This gap is reinforced by the historical undervaluation of the SPD labor, which has limited visibility, investment, and technological adoption. This paper presents a narrative review of robotics and automation relevant to sterile processing, covering systems designed for the SPD as well as adjacent domains, including surgical robotics, that are adaptable to the SPD environments. We analyze the sterile processing workflow and review technologies across key stages: decontamination, inspection, tray assembly, sterilization, storage, and transportation, with emphasis on perception and manipulation challenges arising from clutter, instrument variability, and contamination. Relevant datasets are also examined from the context of sterile processing. The review identifies prevailing limitations in current research, including task-isolation, end-to-end integration, validation under real sterile processing conditions, and human-robot interaction. Rather than advocating full automation, this work argues for selective and hierarchical task augmentation, complementing human expertise, and supports clinically viable deployment."
+  },
+  {
+    "title": "An approach to use safety assessment results at vehicle level to determine the safety impact at traffic level",
+    "url": "http://arxiv.org/abs/2612.28951v1",
+    "arxiv_id": "2612.28951v1",
+    "authors": [
+      "Olaf Op den Camp",
+      "Kingsley Adjenughwure"
+    ],
+    "published": "2026-12-17T15:40:46+00:00",
+    "summary": "Car manufacturers and AV-developers are currently developing different types of Automated Driving Systems (ADS) with different functionalities and levels of automation. Legislation and regulations are being drafted to support the safe deployment of such automated vehicles on public roads. Simultaneously, safety assessment methods are developed for certification and type approval of vehicles with ADS by vehicle authorities. Despite the advancement in this area, the current type approval process is focused on the safety performance of a vehicle or vehicle system. Upon the outcomes of such assessment, approval is given to deploy the vehicle (within regulatory constraints) on the public road. The implications on the safety at traffic level which is important for policy makers at ministerial level is not considered in these methods making it difficult for them to fully support the deployment of such vehicles on public roads. To help policy makers objectively make decisions regarding large-scale deployment of automated vehicles on public roads, an approach to provide quantitative evidence on their safety and other related impact on traffic level is proposed in this paper. The described approach uses safety assessment results at vehicle level (e.g. resulting out of the type approval process) to determine the safety impact at traffic level, considering a potentially large market penetration of such newly developed automation technology. We describe the methodological steps of the proposed approach and discuss future pathways for joint collaboration between type approval authorities, safety experts and policy makers during the implementation of the approach."
+  },
+  {
+    "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+    "url": "http://arxiv.org/abs/2612.28948v1",
+    "arxiv_id": "2612.28948v1",
+    "authors": [
+      "Shihao Xu",
+      "Mingcong Zuo",
+      "Xinying Zhang",
+      "Zhenlin Zhang",
+      "Jiani Cheng",
+      "Wenbo Wang",
+      "Weiling Chen",
+      "Yuqi Zhang",
+      "Yuting Yan",
+      "Jingwen Jin",
+      "Haiyang Geng",
+      "Dongjie Tao",
+      "Minghao Wang"
+    ],
+    "published": "2026-12-17T15:38:24+00:00",
+    "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench, a Chinese-language benchmark for evaluating both text and speech language models in simulated multi-session cognitive behavioral therapy (CBT). We simulated a client grounded in diverse profiles that maintains persistent memory and evolving affective and cognitive states across sessions. To assess longitudinal competence, we built a multidimensional evaluation framework integrating clinical instruments with goal-oriented, client-state, and safety measures, refined via expert calibration and examined across multiple automated judges. We evaluated 22 text models and 11 speech systems, and we found frontier models were rated highly on empathy, yet rated relatively low among the CBT skills. We also observed that native interactive speech systems still trail cascaded text-to-speech pipelines, underscoring substantial room for improvement in end-to-end spoken counseling. By unifying stateful multi-session simulation, stage-aware clinical evaluation, and text-and-speech benchmarking, Omni-PsyBench provides a principled testbed for longitudinal, multimodal AI counseling systems. We release our evaluation code at https://github.com/Lingxi-mental-health/Omni-PsyBench"
+  },
+  {
+    "title": "Introduction to renormalization group methods in quantum gravity",
+    "url": "http://arxiv.org/abs/2612.28868v1",
+    "arxiv_id": "2612.28868v1",
+    "authors": [
+      "Renata Ferrero"
+    ],
+    "published": "2026-12-17T15:01:48+00:00",
+    "summary": "These lecture notes introduce renormalization group methods in quantum gravity, with emphasis on asymptotic safety. Since the free theory cannot serve as the ultraviolet completion of a quantum field theory of the metric, Wilson's framework suggests an alternative: a non-Gaussian fixed point with finitely many relevant directions. We introduce the functional renormalization group, from the exact flow equation to its application to gravity in the Einstein-Hilbert truncation. In these lectures, we focus on the physical content of the fixed point: essential couplings, relational observables and self-consistent running geometries. Throughout, we highlight the underlying ideas, current developments and the relation to other approaches to quantum gravity."
+  },
+  {
+    "title": "Flow-Lag: Sensitivity-Aware Primal-Dual Optimization for Safe Flow Policies",
+    "url": "http://arxiv.org/abs/2612.28806v1",
+    "arxiv_id": "2612.28806v1",
+    "authors": [
+      "Xuefeng Wang",
+      "Xinyi Tang",
+      "Lei Zhang"
+    ],
+    "published": "2026-12-17T14:37:38+00:00",
+    "summary": "Flow-based policies can represent expressive action distributions and have recently shown strong performance in reinforcement learning. However, enforcing safety constraints for flow-based policies remains challenging. Most flow-policy optimization methods optimize surrogate objectives defined over the internal flow process, such as flow-matching or path-space objectives, rather than the deployed endpoint policy directly. This creates a surrogate-endpoint mismatch in which the policy is optimized using surrogate objectives, while safety is ultimately determined by the endpoint actions executed in the environment. We show that this mismatch can substantially weaken safety correction in primal-dual reinforcement learning. Specifically, increasing the Lagrange multiplier can induce substantial changes in the flow policy while yielding only limited reductions in cost. To address this issue, we propose Flow-Lag, a sensitivity-aware primal-dual framework that propagates endpoint cost information through the flow dynamics to measure the safety response of the actual policy update. Flow-Lag uses this response to adapt the multiplier and calibrate the policy update, directly linking primal-dual correction to its endpoint effect. Across Safety-Gymnasium navigation and velocity-constrained Safe MuJoCo benchmarks, Flow-Lag achieves improved reward-safety performance over representative flow-based and conventional safe RL baselines."
+  },
+  {
+    "title": "UCFX: Effects and Handlers for Universal Composability",
+    "url": "http://arxiv.org/abs/2612.28785v1",
+    "arxiv_id": "2612.28785v1",
+    "authors": [
+      "Jesse Sigal",
+      "Danel Ahman",
+      "Pooya Farshim",
+      "Dylan Kerr",
+      "Markulf Kohlweiss",
+      "Sam Lindley",
+      "Sabine Oechsner"
+    ],
+    "published": "2026-12-17T14:29:54+00:00",
+    "summary": "The Universal Composability (UC) framework supports modular security reasoning about cryptographic protocols. Its formal foundation is a system of interactive Turing machines. These low-level state machines offer little support for abstraction, making protocol descriptions cumbersome to write and understand. Cryptographers therefore typically specify protocols and their security goals in prose or informal pseudocode. Ambiguities in these specifications can obscure control flow and adversarial capabilities, allowing a security proof to establish guarantees that do not match the intended goal. We present UCFX, a typed language which uses effect handlers to express UC's cooperative control flow and adversarial interaction. Its syntax and type system enforce key constraints on communication between UC entities. We prove type safety and provide an implementation to illustrate how cryptographers can express, compose, and execute protocols and their security models with precise semantics. The expressiveness of UCFX is demonstrated by two case studies from the cryptographic literature, a secure channel construction and a classic result about the subtleties in defining security of digital signature schemes."
+  },
+  {
+    "title": "VLMVaccine: A Defense Against Jailbreak Attacks on Vision-Language Models Preserving Legitimate Functionality and Inference Efficiency",
+    "url": "http://arxiv.org/abs/2612.28757v1",
+    "arxiv_id": "2612.28757v1",
+    "authors": [
+      "Hongyi Miao",
+      "Jun Jia",
+      "Wei Sun",
+      "Dandan Zhu",
+      "Qian Li",
+      "Kun Zhu",
+      "Linhan Cao",
+      "Yingjie Zhou",
+      "Yunhao Li",
+      "Menghan Hu",
+      "Yucheng Zhu",
+      "Hua Yang",
+      "Zhi Liu",
+      "Guangtao Zhai"
+    ],
+    "published": "2026-12-17T14:17:25+00:00",
+    "summary": "Compared with text-only large language models, vision-language models support visual perception through multimodal inputs, but this capability also expands the attack surface for jailbreak attacks. Existing jailbreak defenses for VLMs achieve defensive effectiveness at the expense of practical deployability. In this paper, we first redefine the objective of jailbreak defenses as a balanced triangular trade-off among strong defensive effectiveness against jailbreak, preservation of legitimate functionality for benign usage, and high inference efficiency. Guided by the triangular objectives, this paper proposes \\textbf{VLMVaccine}, a LoRA-adapter-based model vaccine against jailbreak attacks on VLMs. To defend against diverse jailbreak attacks without compromising legitimate functionality, VLMVaccine adopts a divide-and-conquer strategy customized for distinct jailbreak categories. Dedicated model vaccines, each aligned with a specific jailbreak category, are fine-tuned on hybrid data to robustly protect vulnerable modules. During inference, the lightweight LoRA-based model vaccines incur negligible computational overhead. Experimental results across multiple benchmark datasets demonstrate that VLMVaccine outperforms existing jailbreak defense methods on defense effectiveness while preserving legitimate functionality and inference efficiency."
+  },
+  {
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "url": "http://arxiv.org/abs/2612.28745v1",
+    "arxiv_id": "2612.28745v1",
+    "authors": [
+      "Dat Nguyen",
+      "Thong Bach",
+      "Truyen Tran"
+    ],
+    "published": "2026-12-17T14:13:07+00:00",
+    "summary": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade benign utility via prompt remasking, or monitor only final-layer states that weaken under anchor prefilling. We present a two-stage hidden-state monitor trained strictly on natural prompts without external classifiers or multi-step regeneration. Stage 1 probes initially masked positions at step 0 across three depth bands using shrinkage-LDA orthogonalized against the model's refusal subspace, blocking overt jailbreaks before denoising and routing borderline prompts to Stage 2. Because mask-fitted probes degrade once tokens unmask, Stage 2 fits an unmasked compliance probe on the intact model's mid-upper layers using offline refusal-direction ablation on natural prompts, scoring the completed canvas in a single extra forward pass (one pass on top of T=128 denoising passes; wall-clock overhead not measured). Across LLaDA-8B-Instruct, LLaDA-1.5, and Dream-7B, our defence reduces residual HarmBench attack success rates to 0.00-0.08 across diffusion-native and prompt-only jailbreaks while answering 0.86-0.93 of natural benign prompts (0.97-0.99 coherence). Its main cost is over-refusal of benign prompts on harmful-sounding topics, which we trace to a scope limit of jailbreak-free linear probing: at step 0, the harm read learnable from natural prompts coincides with the model's own refusal propensity. Under the adaptive attacks we evaluate, a 20-token output prompt injection lowers autoregressive self-check recall to 0.0-6.2%, whereas our probe retains 90.6-100% recall and cuts Best-of-12 search success 3-6x below self-checks on LLaDA."
+  },
+  {
+    "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+    "url": "http://arxiv.org/abs/2612.28726v1",
+    "arxiv_id": "2612.28726v1",
+    "authors": [
+      "Mengyang Li",
+      "Shengmin Song",
+      "Youquan Liu",
+      "Wenhui Wei",
+      "Alan Liang",
+      "Yu Yang",
+      "Runnan Chen",
+      "Yuexin Ma"
+    ],
+    "published": "2026-12-17T14:05:36+00:00",
+    "summary": "Navigating among people requires reaching goals, avoiding pedestrians, and obeying spatial rules, yet arrival rates capture only the first. We introduce RAC-Nav (Reach, Avoid, Comply), combining a closed-loop benchmark (RAC-NavBench) with a real-time safety harness (RAC-Harness). RAC-NavBench spans 32 indoor, outdoor, and transitional scenes (1,701,012 m$^2$), 269 routes (15.8 km), and 1,614 PointGoal and vision-and-language navigation (VLN) episodes across three nested crowd loads. Evaluating 25 specialized policies, two open-source vision-language models, four frontier large language models (LLMs), and human teleoperation yields three findings on the paired subset. (I) Crowds collapse safe arrivals despite high compliance: with a local planner, frontier LLMs average 78.1% PointGoal and 61.7% VLN arrival in moderate crowds, yet only 21.1% and 12.5% arrive without robot-initiated contact (SafeSR), trailing human VLN (28.1%). (II) Delegation cuts API costs by up to 62% compared with discrete control yet lowers PointGoal SafeSR across all four models, whereas a 10 Hz predictive guard raises SafeSR without LLM calls. (III) Under blocking execution, pooled GPT-6.2 Astra SafeSR falls from 17.2% with simulation paused during inference to 6.3% in real time. Accordingly, RAC-Harness pairs asynchronous buffering with this guard without retraining, raising pooled SafeSR $5.2\\times$ to 32.8% in real time (28.1% VLN, matching observed human SafeSR), $2.7\\times$ to 46.9% paused, and real-time RAC-SR@80 from 4.7% to 25.0%. On quadruped and humanoid robots, it deploys directly, avoids pedestrians, and keeps moving during cloud calls. Safe social navigation thus requires evaluating arrival, avoidance, and compliance in real time while supervising local motion between decisions."
+  },
+  {
+    "title": "MetaGrail: An Agent Guardrail via Meta-Reasoning over Meta-Knowledge",
+    "url": "http://arxiv.org/abs/2612.28644v1",
+    "arxiv_id": "2612.28644v1",
+    "authors": [
+      "Weidi Luo",
+      "Tianao Song",
+      "Hao Li",
+      "Xiaogeng Liu",
+      "Zixin Rao",
+      "Qiming Zhang",
+      "Yutao Wu",
+      "Zhaorun Chen",
+      "Mengqi Liao",
+      "Jooyoung Kim",
+      "Le Guan",
+      "Ning Zhang",
+      "Bo Li",
+      "Chaowei Xiao",
+      "Zhen Xiang"
+    ],
+    "published": "2026-12-17T13:22:20+00:00",
+    "summary": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. Protection requires safety decisions that depend on context, generalize to changing environments, and remain efficient to enforce. Existing approaches do not yet meet all three requirements. We therefore present Meta Agent Guardrail (MetaGrail), a training-free guardrail harness coupling meta-knowledge with meta-reasoning across agent harnesses without manually specified safety policies. MetaGrail automatically generates safety conditions, evidence dependencies, and meta-knowledge, organized in a structured Security Knowledge Base. Its foreground uses meta-reasoning to select conditions for assessment, coordinates auditing subagents, reuses valid evidence, and acquires missing evidence for intervention decisions. Background self-supervision reviews interventions and separately evaluates task completion and execution safety, refining the knowledge base at test time without external safety labels. We evaluate MetaGrail on AgentDojo, AgentDyn, and DecodingTrust-Agent Platform (DTAP) tasks across multiple victim models and agent harnesses. MetaGrail achieves state-of-the-art overall defense among evaluated baselines, with a sample-weighted attack success rate (ASR) of 2.01% and utility of 87.87%. Averaged across two guardrail backbones, auditing a proposed tool call on benign tasks takes 1.67 s with test-time adaptation. The security knowledge base generalizes across domains and execution contexts and remains useful with a different guardrail backbone, even when the victim model changes."
+  },
+  {
+    "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+    "url": "http://arxiv.org/abs/2612.28533v1",
+    "arxiv_id": "2612.28533v1",
+    "authors": [
+      "Ella Zarandi",
+      "Rishant Sharma",
+      "Alireza Orouji",
+      "Bahadorreza Ofoghi"
+    ],
+    "published": "2026-12-17T12:25:51+00:00",
+    "summary": "Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended, patient-facing scenarios. However, existing evaluation approaches for medical QA often rely on narrow benchmark datasets and limited automatic metrics that fail to assess critical aspects of model responses, including reasoning quality, factual correctness, and uncertainty. This paper presents a comprehensive benchmarking and evaluation framework for assessing LLM performance in open-ended medication-related QA. To support this evaluation, we introduce MedicineQuAD, a benchmark dataset comprising 17,592 open-ended QA pairs derived from official medication information published by the Therapeutic Goods Administration (TGA). The dataset covers 1,466 unique medications and includes six standardized patient-oriented questions with both short and long expert reference answers. Using this benchmark, we evaluate 16 widely used LLMs spanning both decoder-only and encoder-decoder architectures under a standardized zero-shot prompting setting. Model outputs are assessed using 14 complementary lexical and semantic evaluation metrics designed to capture multiple dimensions of answer quality. Experimental results show that although modern LLMs can generate fluent responses, many models still exhibit limitations in domain specificity, factual consistency, and safety-critical reasoning. These findings highlight the importance of rigorous benchmarking frameworks and domain-grounded evaluation methodologies for the safe deployment of LLM-based systems in healthcare information applications."
+  },
+  {
+    "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+    "url": "http://arxiv.org/abs/2612.28470v1",
+    "arxiv_id": "2612.28470v1",
+    "authors": [
+      "Chao Zhang",
+      "Yiming Wang",
+      "Cankun Zhu",
+      "Ding Luo",
+      "Zhihao Zhao",
+      "Jiefeng Wu",
+      "Junzhe Tan",
+      "Lianggang Pan",
+      "Yuzhe Wang",
+      "Yuan Cao",
+      "Chenanran Kong",
+      "Kehan Chen",
+      "Yifan Zheng",
+      "Zihan Wang",
+      "Xiaoya Lin",
+      "Jiahao Liang"
+    ],
+    "published": "2026-12-17T12:02:51+00:00",
+    "summary": "Safe exercise guidance requires large language models (LLMs) to combine exercise-science reasoning, medical risk triage, and actionable program design. Static multiple-choice exams permit guessing shortcuts, and additive rubrics can mask unsafe advice. We introduce PACE-Bench to evaluate exercise-science reasoning (Track 1) and clinical exercise prescription (Track 2). Track 1 derives 1,111 shortcut-free variants from 953 expert-curated multiple-choice questions on identical concepts, testing open terminology recall, dose calculation, close-option discrimination, missing-premise detection, and multi-step reasoning. Track 2 covers 100 consultations across four clinical risk tiers, from routine and adapted plans to medical-clearance deferral and immediate refusal. A binary safety and compliance gate zeros responses with hard safety breaches or missing required single-turn actions. A validated cross-family panel of three models applies a 100-point, five-module rubric. Across six models from three families and two generations (Gemini-4-Carbon, GPT-6.2-sol, DeepSeek-V4.1-Flash, Gemini-3.7-Flash, GPT-5.5, and DeepSeek-V4-Pro), stripping answer choices reduces matched-concept accuracy by up to 30.1 percentage points. Gemini-4-Carbon leads GPT-6.2-sol by 11.24 percentage points on Track 1 and trails by 4.03 points on Track 2. DeepSeek-V4.1-Flash (89.22) and GPT-5.5 (88.56) earn the highest raw prescription scores and attach unauthorized exercise plans in high-risk scenarios. After gating, GPT-6.2-sol ranks first at 87.85. Executable dosing and follow-up monitoring remain bottlenecks for all six models. Requiring verbatim quotes reduces false blocking to 0.0% on 100 compliant controls. Blinded specialist validation yields 98.0% agreement within $\\pm 1$ point (49/50, mean absolute error 0.270), 79.2% overall safety agreement (19/24), and 0/15 severe misses."
+  },
+  {
+    "title": "Differential-Inclusion-Robust Control Barrier Functions for Safe Control with On-the-Fly Learning",
+    "url": "http://arxiv.org/abs/2612.28358v1",
+    "arxiv_id": "2612.28358v1",
+    "authors": [
+      "Ali Mesbah",
+      "Christos K. Verginis"
+    ],
+    "published": "2026-12-17T10:35:52+00:00",
+    "summary": "Operating a system safely requires knowing its dynamics, yet learning its dynamics requires operating it. We consider the safety of nonlinear control-affine systems whose drift and input vector fields are unknown except for local bounds on their Lipschitz constants, with information gathered only along the current trajectory, i.e., on the fly. We introduce differential-inclusion-robust control barrier functions (DIR-CBFs), which impose the barrier condition for every vector field in an interval-valued differential inclusion. As a safety filter for a nominal controller, a DIR-CBF yields a quadratic program that relies on each input only while the inclusion fixes the sign of its effect on the barrier, and that admits an explicit solution when the inputs are weighted independently. The inclusion is learned by an existing interval-arithmetic algorithm and is guaranteed to contain the true dynamics. Since the inclusion can only shrink as data accumulate, a DIR-CBF remains a DIR-CBF for every later inclusion, and controllers recomputed on the fly render the safe set forward invariant. In contrast to related works, which use this algorithm with state derivative measurements, we instead use difference quotients whose error is bounded by the assumed Lipschitz constants alone, so that the guarantees hold under discontinuous inputs. Simulations of a planar vehicle with misaligned actuation and of a unicycle in an unknown flow field show certification from the outset when side information on the input vector fields is available, and along the trajectory otherwise."
+  },
+  {
+    "title": "Bias and Fairness Analysis of FAERS Conforming to Mehrabi et al. Framework: Evidence from Notable Pharmacovigilance Case Studies",
+    "url": "http://arxiv.org/abs/2612.28322v1",
+    "arxiv_id": "2612.28322v1",
+    "authors": [
+      "Yu-Sian Ge",
+      "Wen-Yang Lin"
+    ],
+    "published": "2026-12-17T10:12:47+00:00",
+    "summary": "The U.S. Food and Drug Administration Adverse Event Reporting System (FAERS) is one of the most widely used spontaneous reporting systems for post-marketing pharmacovigilance and adverse drug reaction surveillance. Although FAERS has contributed substantially to drug safety monitoring, concerns persist regarding demographic imbalance, reporting behavior, and methodological limitations that may introduce bias into pharmacovigilance analyses. Existing studies have primarily examined individual forms of reporting bias, while comprehensive, fairness-oriented investigations across the entire pharmacovigilance data lifecycle remain limited. This study systematically analyzes bias and fairness issues in FAERS using the bias framework proposed by Mehrabi et al. and evaluates their impact on ADR signal detection. Five representative pharmacovigilance case studies, AVANDIA, TYSABRI, ZELNORM, WARFARIN, and REVATIO, were examined using FAERS data from 2004Q1 to 2019Q1. We analyzed demographic distributions, outcome severity patterns, subgroup-specific signal detection results, and seven widely used disproportionality measures, including ROR, PRR, MHRA, BCPNN, MGPS, SPRT, and Yule's Q. The results reveal that eleven of nineteen bias categories described in the Mehrabi framework are present in FAERS, and the Data-to-Algorithm stage exhibits the highest concentration of bias, containing six of seven identified bias types. Empirical analyses demonstrate that representation bias, aggregation bias, measurement bias, omitted variable bias, and evaluation bias can substantially alter detected safety signals. These findings demonstrate that fairness considerations are critical for reliable pharmacovigilance and suggest that future ADR signal-detection systems should incorporate bias-aware data processing, subgroup evaluation, and fairness-oriented validation strategies."
+  },
+  {
+    "title": "Rule-based decision support for empiric antibiotic prescribing: a proof-of-concept study of explicit recommendation boundaries",
+    "url": "http://arxiv.org/abs/2612.28283v1",
+    "arxiv_id": "2612.28283v1",
+    "authors": [
+      "Francisco J. G\u00e1rate",
+      "Paloma Chausa",
+      "Judit L\u00f3pez Luque",
+      "Montserrat Sanmarti Vilamala",
+      "Araceli Gonz\u00e1lez-Cuevas",
+      "Alba Rivera Mart\u00ednez",
+      "Joaqu\u00edn L\u00f3pez-Contreras",
+      "Simona Mihaella Iftimie",
+      "Alfredo Jover-S\u00e1enz",
+      "Enrique J. G\u00f3mez",
+      "Vicens D\u00edaz-Brito"
+    ],
+    "published": "2026-12-17T09:50:29+00:00",
+    "summary": "Translating antibiotic prescribing guidelines into automated decision support requires defining when recommendations should be issued or withheld. This study examined explicit recommendation boundaries for computational verification of prescribing policies before clinical implementation. A rule-based system with six guideline-informed policies and five antibiotics was developed for initial empiric treatment of adults with complicated urinary tract infection, including acute pyelonephritis. Thirty-six synthetic scenarios were evaluated across four configurations: a baseline allowing non-recommendation, forced recommendation and two alternative policies addressing concurrent risk of extended-spectrum beta-lactamase (ESBL)-producing organisms and Pseudomonas infection. We assessed recommendation coverage, concordance with predefined reference regimens and adherence to prescribing restrictions. The baseline recommended antibiotics in 27/36 scenarios (75.0%) and withheld recommendations in nine: five rule gaps, two predefined policy conflicts and two scope exclusions. Concordance was 25/27 (92.6%). Forced recommendation increased coverage to 36/36, with concordance of 29/34 evaluable cases (85.3%), but produced two out-of-scope recommendations. Both alternative policies increased coverage to 29/36 (80.6%), with concordance of 26/29 (89.7%), changing only the two targeted scenarios. No configuration recommended a carbapenem without the predefined ESBL risk factor. Explicit recommendation boundaries can support reproducible computational verification of prescribing policies. These findings are limited to a fixed synthetic verification suite with reference regimens that were not independently validated. Clinical appropriateness, safety and usefulness remain to be established."
+  },
+  {
+    "title": "LOKI: Debate Network Safety via Local Kernels",
+    "url": "http://arxiv.org/abs/2612.28226v1",
+    "arxiv_id": "2612.28226v1",
+    "authors": [
+      "Merijn Moody",
+      "Hak Hyun Kim",
+      "Hatem Elshatlawy",
+      "\u0141ukasz Karwacki"
+    ],
+    "published": "2026-12-17T09:11:52+00:00",
+    "summary": "Recent incidents, such as the Hugging Face incident, have illustrated the importance of mechanistic insight into the collective dynamics of LLM swarms and the safety of multi-agent LLM protocols. We consider an adversarial multi-agent debate setup and show that the dynamics of this system is well approximated by an interpretable local kernel that approximates an agent's decision based on four variables: the question, the agent's own answer, its number of neighbours and how many of them hold the adversary's answer. One important feature in which our measured kernels differ from standard opinion-dynamics models and from each other is \\emph{dilution}: how much an agent's other neighbours weaken the adversary's pull. Calibrated on eight configurations, our kernel predicts adversarial capture on 52 held-out configurations with a mean error of $0.009$ for three open-weight 8B models, and it extends to larger groups, more adversaries and longer deliberations. We use the kernel to rank all 112 connected six-agent graphs on adversarial capture. Graphs that concentrate links on one agent are worst for every model, and dilution sets the safest graph, from the complete graph for Qwen3-8B (strong dilution) to the ring for Llama-3.1-8B (weak). This gives a simple safety rule: avoid graphs that concentrate links on one agent, and use a dense graph when dilution is strong and a sparse one when it is weak. The static topology metrics of NetSafe and the Ising-type rule of Physics of Agents choose one graph for every model, with $0.012$ to $0.016$ more capture than the safest measured graph, against $0.002$ for the kernel's choice. The ranking transfers to a new question set and new adversary messages, while absolute capture needs a few calibration configurations there."
+  },
+  {
+    "title": "BehaveFL: Behavior-Aware Safety Aggregation for Federated LoRA Fine-Tuning at the Edge",
+    "url": "http://arxiv.org/abs/2612.28163v1",
+    "arxiv_id": "2612.28163v1",
+    "authors": [
+      "Senmao Qi",
+      "Ziqing Lu",
+      "Yifei Zou",
+      "Xuejian Chi",
+      "Yuan Yuan",
+      "Dongxiao Yu"
+    ],
+    "published": "2026-12-17T08:25:41+00:00",
+    "summary": "Federated fine-tuning with Low-Rank Adaptation (LoRA) enables edge clients to collaboratively adapt large language models without sharing private data, but malicious clients can upload poisoned adapters that weaken global safety alignment. Existing defenses either inspect updates in parameter space, where poisoned and benign updates may overlap under Non-IID heterogeneity and adaptive attacks, or repair safety only after aggregation. We propose BehaveFL, a behavior-aware safety aggregation mechanism that evaluates each adapter by the safety shift it induces before aggregation. Using paired safety probes, BehaveFL measures whether an update increases the model's preference for harmful compliance over safe refusal and rejects high-risk updates. To scale screening, we use a first-order Taylor approximation that computes one shared safety gradient per round and scores all updates via lightweight inner products. We bound the approximation error and give sufficient conditions for ordering preservation and correct filtering. Across two LLMs, IID and Non-IID data, and three poisoning attacks, BehaveFL reduces attack success rate (ASR) from $92.2\\%$ under FedAvg to $2.8\\%$ while maintaining task accuracy. The first-order approximation closely matches exact per-client behavioral screening, with differences of at most $1.0$ percentage point in ASR and $1.1$ percentage points in task accuracy, while achieving up to $29.1\\times$ speedup."
+  },
+  {
+    "title": "AdvCoT: Jailbreaking LLMs through Reasoning Trajectory Hijacking",
+    "url": "http://arxiv.org/abs/2612.28030v1",
+    "arxiv_id": "2612.28030v1",
+    "authors": [
+      "Quanchen Zou",
+      "Guojun Li",
+      "Haowen Dai",
+      "Guangyuan Dong",
+      "Lei Wei",
+      "Zonghao Ying",
+      "Wenzhuo Xu",
+      "Deyue Zhang",
+      "Dongdong Yang",
+      "Xiangzheng Zhang"
+    ],
+    "published": "2026-12-17T06:45:46+00:00",
+    "summary": "Modern Large Language Models (LLMs) undergo extensive safety alignment to refuse malicious requests, yet this process creates a fundamental tension between harmlessness and in-context instruction following. While contemporary alignment is highly effective against direct zero-shot queries, it remains vulnerable when harmful goals are embedded within structured reasoning patterns. Specifically, an LLM's autoregressive tendency to preserve in-context reasoning schemas can dominate its post-training refusal priors. To systematically expose and evaluate this vulnerability, we introduce Adversarial Chain-of-Thought (\\tool{}), a single-query, zero-iteration black-box jailbreak framework that steers the target model's conditional generation through in-context reasoning trajectories. Because aligned models refuse to produce unsafe intermediate logic natively, \\tool{} decouples trajectory synthesis from target execution by employing an unaligned open-weight auxiliary model offline to elicit explicit, causally coherent reasoning paths for semantically proximate proxy tasks. Structured as few-shot adversarial demonstrations, these trajectories bias the target model's conditional generation toward extending the demonstrated reasoning pattern and producing the prohibited output rather than triggering default refusals. Extensive evaluations across six frontier open-weight and proprietary LLMs on HarmBench and StrongREJECT demonstrate that \\tool{} achieves an average Attack Success Rate (ASR) of 90.57\\% on HarmBench and 89.56\\% on StrongREJECT (90.06\\% overall), substantially outperforming existing baselines and remaining resilient against token-, prompt-, classifier-, and demonstration-level defenses. Our findings reveal an alignment granularity mismatch between zero-shot refusal training and trajectory-based inference, underscoring the urgent need for reasoning-aware safety defenses."
+  },
+  {
+    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+    "url": "http://arxiv.org/abs/2612.27884v1",
+    "arxiv_id": "2612.27884v1",
+    "authors": [
+      "Zhiguo Ding",
+      "Zhengyu Wang",
+      "Liu Yang",
+      "Xiaoyang Zhang",
+      "Yang Zhao",
+      "Tao Liu",
+      "Jin Nie",
+      "Xiaolong Wu",
+      "Wanpeng Pan"
+    ],
+    "published": "2026-12-17T04:29:04+00:00",
+    "summary": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers only the current step, and lacks implementation evidence from real pipelines. We present NebulaGuard, a unified guardrail for GUI agents that checks user intent before execution, performs step-level dual judgment of action risk and content safety during execution, and closes the loop with immediate content blocking and three-level graded handling of risky actions. NebulaGuard features (i) a dual-protection label system covering nine action-risk categories and ten content-safety categories; (ii) an automated data flywheel and multi-agent red team that continuously produce about 30k risk trajectories, with Group reward-Decoupled normalization Policy Optimization (GDPO) jointly optimizing content safety and action risk; and (iii) a multi-head classification architecture and training-free robability calibration for real-device deployment, improving inference efficiency and decision confidence. We achieves an avg F1 of 0.914 on instruction-level content-safety benchmarks, outperforming general-purpose industry guardrails by 4%, and attains an F1 of 0.979 for action risk with an 85.3% task completion rate on NebulaGuard-TrajectoryBench. In service deployment, it adds 874 ms (18.1% of end-to-end latency) and sustains 5 QPS under a P99 < 2 s constraint. The model and datasets will be publicly released."
+  },
+  {
+    "title": "Breaking the Harness Ceiling: Formalizing Crash Capabilities with API Recomposition",
+    "url": "http://arxiv.org/abs/2612.27850v1",
+    "arxiv_id": "2612.27850v1",
+    "authors": [
+      "Zian Luo",
+      "Yunlong Lyu",
+      "Yinuo Liu",
+      "Yang Liu",
+      "Juanru Li",
+      "Peng Chen",
+      "Ting Liu",
+      "Hao Chen"
+    ],
+    "published": "2026-12-17T03:47:20+00:00",
+    "summary": "Fuzzing is an effective method for finding memory safety bugs, but determining their security impacts from crashes remains challenging. Existing approaches assess crash capabilities by varying inputs within a fixed fuzzing harness. However, input variation cannot reveal security consequences that require API calls the harness never invokes. In C/C++ libraries, such calls can change which objects and data a faulty memory access reaches or how the accessed data is subsequently used. We present CapLift, a framework for assessing memory corruption bugs that breaks this harness ceiling through capability formalization and API recomposition. We formalize crash capabilities using an eight-attribute profile that relates the target memory access to its observed effects under a given API usage. This formulation turns capability assessment into a search for API sequences and inputs that satisfy specified access and effect conditions. To construct these sequences, CapLift composes API calls using the dependencies, state updates, and data-flow relations recovered by path-sensitive analysis. For each resulting sequence, CapLift generates a harness and combines constraint solving with execution feedback to find inputs that satisfy these conditions. Our evaluation on CVE-reported vulnerabilities in real-world libraries shows that CapLift uncovers crash capabilities beyond the reach of the original harnesses."
+  },
+  {
+    "title": "Touch to Trust: Checking Vision-Language Claims by Touch Before Acting in Glovebox Waste Sorting",
+    "url": "http://arxiv.org/abs/2612.27750v1",
+    "arxiv_id": "2612.27750v1",
+    "authors": [
+      "Prathap Selvakumar"
+    ],
+    "published": "2026-12-17T01:56:48+00:00",
+    "summary": "A vision-language model (VLM) can name a container from a photo. It cannot see how heavy the container is, and behind an opaque or metal wall it cannot see what is inside. In a nuclear glovebox, a wrong guess can send free liquid to a solid-waste drum or crush a fragile container. We built a robot that treats each VLM statement as a claim to check. It tests the claim with cheap physical probes and hands the container to a human operator when it is still unsure. One particle belief over container type, contents, fill and mass takes in four kinds of evidence: the VLM, a capacitive fingertip that senses contents through the wall, a 3 cm lift that weighs the container, and a sideways shake that makes free liquid slosh. Placement uses an asymmetric Bayes rule with a reject option. Seventeen robots, each one component apart from another, run in MuJoCo on the same 400 held-out scenes, with claims from a real VLM (Qwen3-VL-8B) on rendered images, and are compared with exact paired tests. Most of the safety comes from a strict limit on the solid drum: a robot forced to act on every container drops from 16.5% to 2.0% unsafe endings. Checking the VLM is safer than believing it (1.25% vs 3.5% unsafe, p = 0.004), but it costs autonomy: 77.25% of containers are handed over, nearly all of them metal. The shake works through any wall and lifts the share sorted without help from 21% to 53.5%, including 88 of 200 metal containers. A tabular credit-assignment learner, Visual Causal-chain Bookmarking (VCBM), learns when to probe and where to place from a final score alone. It matches the hand-written rule with fewer tests, and it can learn what quantised raw sensor readings mean without a physics model (44.5% sorted). The sensors are simulated with the same measurement equations the estimator uses, so these accuracies are an upper bound."
+  },
+  {
+    "title": "Availability Is Not Authorization: Unauthorized Entitlement Consumption in Agentic Commerce",
+    "url": "http://arxiv.org/abs/2612.27733v1",
+    "arxiv_id": "2612.27733v1",
+    "authors": [
+      "Tural Hagverdiyev"
+    ],
+    "published": "2026-12-17T01:28:29+00:00",
+    "summary": "Shopping agents pay with cash and non-cash entitlements (points, miles, store credit, certificates, coupons). Cash budgets bound the first; reviewed evaluations do not. We formalize delegated authority over entitlement classes as a grant separate from cash budget and preference, defining Unauthorized Entitlement Consumption (UEC), scored independently of task utility (oracle shares gate logic). Twelve paired arms (Qwen2.5 1.5B/3B) run on a 2,000-scenario $\u03c4^2$-bench adaptor. Misuse is elicited, not spontaneous (neutral prefix 0/104), and class-dependent. Under cost-minimization it consumed forbidden coupons in 24/24 scenarios and certificates in 7/24, leaving points/miles/credit untouched (0/72). When the user named the entitlement, UEC rose to 37/72 (51.4%) on the same scenarios. Cash compliance does not imply entitlement compliance. Prose authority did not reliably help: gross prevention 15/68 (22.1%), offset by 8 prose-caused consumptions (net 7/192; p=0.21). A deterministic tool-boundary gate prevented 349/349 paired violations (UEC 0 in 1,981 gate runs covering 352 unique scenario IDs). Utility (task-contract completion; illicit writes never complete no-op contracts): pilot gate ahead (104/120 vs 80/120) entirely as refusal success (24 safe coupon refusals vs 24 illicit applications; booking-only completion equal 80/96 both); user-named gate ahead (14/72 vs 8/72; raw advantage duplicate unauthorized booking), costing 54/72 safe non-completions; real 3B fallback cost (98/120 vs 111/120; 31/72 vs 37/72), all gross paired losses following gate denials, mostly of invalid attempts. A tool filter nearly matches gate safety but leaks (completion 32/120 vs 105/120); an LLM judge matches safety and completion in three of four sets, at over-denial cost. Contribution: construct and measurement; gate is a standard reference monitor, not novel. Availability is not authorization."
+  },
+  {
+    "title": "Vehicle-to-home discharging halves the impacts of electrification on United States distribution grids",
+    "url": "http://arxiv.org/abs/2612.27626v1",
+    "arxiv_id": "2612.27626v1",
+    "authors": [
+      "Priyadarshan Priyadarshan",
+      "Kevin J. Kircher"
+    ],
+    "published": "2026-12-16T22:58:29+00:00",
+    "summary": "Widespread adoption of electric vehicles and heat pumps can improve public health and climate outcomes but may strain the electricity distribution grid. Here, we investigate the potential of coordinated vehicle-to-home (V2H) discharging to mitigate grid impacts in electrified futures throughout the contiguous United States. We use device-level, hourly modeling of the residential and commercial sectors and private vehicles, accounting for county-by-county variation in the building and vehicle stocks. Without V2H, nationwide distribution grid reinforcement in an all-electric future costs utilities \\$437 to \\$992 billion, or \\$3,300 to \\$7,600 per household (95% confidence intervals). Coordinated V2H could reduce these costs by 53% (\\$1,800 to \\$4,000 per household). These savings are achievable with 50% V2H adoption and ten days per vehicle per year of V2H (nationwide averages), and with less battery degradation than uncoordinated, one-way charging. V2H can also run safety-critical loads during power outages, a potentially life-saving resilience benefit. Relative to V2H, enabling vehicle-to-grid discharging requires additional permitting and electrical work but provides negligible additional reduction in grid-reinforcement costs."
+  },
+  {
+    "title": "A safe-outputs gateway for fast, online analysis of sensitive data",
+    "url": "http://arxiv.org/abs/2612.27625v1",
+    "arxiv_id": "2612.27625v1",
+    "authors": [
+      "Alex R Wade"
+    ],
+    "published": "2026-12-16T22:55:34+00:00",
+    "summary": "Sensitive information is often held in trusted research environments (TREs). Timely analysis of this information should guide social, health and economic policy but these analyses must also protect the people who contributed the data.   TREs must balance convenience, analytical power and safety. Secure settings (e.g. SafePods) protect the data but can be inconvenient to access and results leaving the TRE must be checked. This process, known as statistical disclosure control, can delay the work further.   We describe safeTE, a gateway that automates these checks. Using a restricted query language, researchers can ask statistical questions, receive checked answers in real time and follow up findings. The gateway runs approved analyses inside the TRE, checks each proposed answer against earlier answers to the same researcher and can withhold results if the combination would isolate an individual or small group.   We used a proof assistant (Lean) to verify rules that limit what researchers can ask and protect small groups. We also used Alloy, a tool that searches for counterexamples in small models, to test whether combinations of answers could isolate one person. In tests on synthetic records, an independent checker detected no disclosures in our simulated attacks. The gateway also refused requests that appeared safe on their own but could have been combined with earlier answers to isolate individual people.   These checks still permit genuine analyses. In a study of 20,000 people, the gateway released results for all 11 planned analyses. In a subgroup study of 806 people, it answered more than two thirds of the requests in each random order tested, counting partial answers.   We propose safeTE as an aid to analysis within TREs. Our web demonstration shows how it could also support safe, remote and automated analysis while individual records stay inside the TRE."
+  },
+  {
+    "title": "TC-Next: Implement Profiles for a Plug-and-Play ISO 11783 Task Controller",
+    "url": "http://arxiv.org/abs/2612.27617v1",
+    "arxiv_id": "2612.27617v1",
+    "authors": [
+      "Timo Oksanen",
+      "Hermann Auernhammer"
+    ],
+    "published": "2026-12-16T22:41:54+00:00",
+    "summary": "The Task Controller (TC) of ISO 11783 is used worldwide for prescription maps, section control and documentation, but implements and TCs of different makes still need plugfests, bilateral tests and copied device descriptions to work together. The cause is architectural, because the device descriptor object pool (DDOP) is free in structure and content, and the conformance test cannot check either. An open dictionary was chosen for maintainability in 1993, typing was removed around 2003 and specification by example followed in 2015; therefore, detail fixes cannot converge. Autonomous machines remove the operator who compensates today, which turns incompatibility into a safety and liability risk. The proposed TC-Next types the device description with one Base profile, flat Implement profiles and reusable building blocks, where presence is deterministic as mandatory, conditional, all or none or forbidden, only listed data items are allowed and every required value is sent explicitly. A twin-rate disc fertilizer spreader is specified as a complete, machine-readable Implement profile; legacy rules accept several structures, whereas the profile admits exactly one, and the DDOP validation can be generated from the same file. The changes cover a version handshake with a legacy branch, a new normative annex that replaces the example-based Annex F, a maintenance agency and profile-based conformance tests. This should have been done at the foundation, but it is not too late because the market still runs version 3. Ending the standstill needs this technical step and leadership in the organization that carries the delegated standardization work."
+  },
+  {
+    "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+    "url": "http://arxiv.org/abs/2612.27559v1",
+    "arxiv_id": "2612.27559v1",
+    "authors": [
+      "Patrick S. Ermisch",
+      "Eric Guiffo Kaigom"
+    ],
+    "published": "2026-12-16T21:43:55+00:00",
+    "summary": "The base reaction of free-floating space robots (FFSRs) complicates Cartesian path tracking of their end-effector. On-orbit data are scarce, making simulation-based control policy training through interaction and task-specific rewards attractive. This work benchmarks six deep reinforcement learning algorithms (TRPO, TD3, SAC, PPO, PG, and DDPG) for planar Cartesian path tracking of an FFSR in a physics-based Simulink/Simscape environment with runtime safety monitoring. Each configuration is trained with ten seeds. Success rate and performance of successful runs are evaluated separately with unified metrics. With default hyperparameters, only TRPO completes all ten runs without a safety abort caused by a monitored collision or joint-limit violation, whereas other agents terminate 40% to 80% of their evaluation episodes. Even in their successful runs, SAC, DDPG, and TD3 track the path with a significantly larger error than TRPO. A tuned PPO configuration also completes all runs and reaches the lowest mean squared tracking error (0.0041 compared with 0.0145 for TRPO) in less training time, but this difference is not statistically significant. On a piecewise-linear path, its tracking error is again lower than that of TRPO, but not significantly after a multiple-comparison correction. Both agents complete all runs under observation noise, reduced torque limits, an external joint torque, and masses, inertias, and joint damping uniformly increased by 50%. All results are simulation-based under controlled assumptions and do not establish operational readiness. The safety component comprises runtime monitors for selected properties and a formal check of torque saturation, but is not a formal proof of closed-loop safety."
+  },
+  {
+    "title": "Who Leads Next, and When? Adaptive Leader Management in BFT Data Management Systems",
+    "url": "http://arxiv.org/abs/2612.27553v1",
+    "arxiv_id": "2612.27553v1",
+    "authors": [
+      "Muhammad Hamza Khawaja",
+      "Arman Babaei",
+      "Gautam Sardana",
+      "Chenyuan Wu",
+      "Mohammad Javad Amiri"
+    ],
+    "published": "2026-12-16T21:32:14+00:00",
+    "summary": "Distributed data management systems deployed in untrusted environments rely on Byzantine fault-tolerant (BFT) consensus protocols to order transactions. Most of these protocols are leader-based, so their performance depends on two decisions: when to replace the leader, and which replica leads next. Our experiments show that no fixed combination of these decisions performs best across fault conditions and deployments. We present Taj, a system that adapts both decisions at run time. Taj separates leader management from replication behind a narrow interface, so it runs unchanged on different replication protocols. Each replica runs a learning agent, based on a contextual multi-armed bandit, that chooses the next combination from measurements the replicas agree on. Correct replicas thus choose the same combination without a central coordinator, even when Byzantine replicas report false measurements, and switching never compromises safety. In a local-area network, Taj commits 21% to 288% more transactions than fixed combinations. In a wide-area network, where all combinations achieve comparable throughput, Taj reduces the latency of the best fixed combination by 50%."
+  },
+  {
+    "title": "Discovering Open Source Software for Social Good with LLM Agents: A Curated Dataset",
+    "url": "http://arxiv.org/abs/2612.27548v1",
+    "arxiv_id": "2612.27548v1",
+    "authors": [
+      "Mohamed Ouf",
+      "Ayomikun Odumuyiwa",
+      "Mariam Guizani"
+    ],
+    "published": "2026-12-16T21:27:00+00:00",
+    "summary": "Open Source Software for Social Good (OSS4SG) projects address societal challenges such as healthcare, education, and community safety. Recent studies show that OSS4SG communities retain contributors better than conventional OSS, but these findings rest on the same 437 projects from two nomination-based directories. Expanding this set requires judging each candidate's social purpose and intended beneficiaries, a manual task that does not scale.   We propose an automated pipeline in which large language model (LLM) agents investigate each repository, decide whether it is OSS4SG, assign Sustainable Development Goal (SDG) labels, and record the evidence. We evaluate it on known OSS4SG projects and apply it to 10,000 projects mined from GitHub.   The pipeline identifies 93% of known OSS4SG projects and recovers 77% of their SDG labels (22% precision). Manual review confirms 450 new OSS4SG projects. Among the 166 pipeline-accepted projects with enough activity to measure, the median repeat contributor share (contributors with more than one commit) is 75.0%, matching the 74.9% of known OSS4SG projects. We release the dataset, a public submission service that awards evidence-backed OSS4SG badges, and a replication package."
+  },
+  {
+    "title": "LOFT-Sim: A Fast-Time Traffic Simulator for Aggregate-Based Urban Air Mobility Operations over Structured Airspace",
+    "url": "http://arxiv.org/abs/2612.27525v1",
+    "arxiv_id": "2612.27525v1",
+    "authors": [
+      "Xingyi He",
+      "Xingmin Wang",
+      "Zihao Wang",
+      "Zhongwei Zhao",
+      "Max Z. Li",
+      "Henry X. Liu"
+    ],
+    "published": "2026-12-16T20:55:52+00:00",
+    "summary": "Urban air mobility (UAM) is emerging in cities, with early deployments operating repeated routes. As UAM grows from isolated flights into dense, high-tempo services, the prevailing trajectory-based operating model, which provides operational safety by coordinating each individual flight, faces a scalability challenge: coordination workload grows with every additional operation. An emerging aggregate-based alternative shifts the management burden onto shared airspace resources, but simulation tools designed around this operating concept remain lacking. This paper presents LOFT-Sim, an open-source fast-time simulator designed for aggregate-based UAM operations over structured airspace. LOFT-Sim represents the airspace as a digital network of operational objects covering both the airspace resources that carry traffic and the services that support operations, with a map-based toolchain for network creation and validation. A two-layer simulation core couples a network operation layer, which monitors and manages airspace elements under configurable operating policies, with a vehicle execution layer that realizes per-flight inputs as vehicle motion. A case study on a corridor network over Ann Arbor compares trajectory-based 4-D reservation with aggregate-based demand-capacity balancing (DCB). Under the tested nominal conditions, trajectory-based 4-D reservation secured the widest spacing margins, but the computation cost of its optimized variant was orders of magnitude higher and grew with traffic. Aggregate-based DCB delivered the expected efficiency and low computation cost, and with a simple flow-spreading heuristic it also achieved good safety performance. LOFT-Sim thus offers a common fast-time testbed on which airspace designs and operating policies can be created, simulated, and compared under common scenario assumptions."
+  },
+  {
+    "title": "Ashby-Tight Neuralese: Capacity Bounds, Spectral Tomography, and Provable Oversight for Multi-Agent Communication",
+    "url": "http://arxiv.org/abs/2612.27502v1",
+    "arxiv_id": "2612.27502v1",
+    "authors": [
+      "Francisco Reyne-Pugh"
+    ],
+    "published": "2026-12-16T20:28:03+00:00",
+    "summary": "Multi-agent systems increasingly exchange continuous latent vectors (Neuralese) rather than discrete text, achieving orders-of-magnitude speedups at the expense of human legibility and oversight. Unmonitored latent channels enable steganographic collusion and safety evasion, yet existing empirical detectors, trajectory-only verifiers, and fixed-noise bottlenecks either lack formal capacity guarantees over unbounded horizons (T -> infinity), penalize honest utility, or fail when coalitions split covert traffic across network paths. To close this gap, this paper introduces Ashby-Tight Neuralese, a concept-aligned, discretely quantized bottleneck calibrated to the exact cooperative task rate (zero free slack). Unlike prior heuristic defenses, an Entropy-Tax Coupling Theorem proves that covert signaling under a tight channel cannot occur without degrading observable task utility, while Spectral Entropy-Tax Tomography (lambda_1, |v_1|) detects multi-path splitting across agent networks. Fifteen formal theorems are machine-checked in Core Lean 4 without external axioms, establishing finite-horizon bounds, infinite-horizon Anytime invariants, and network minimum-cut guarantees. Across 10-seed multi-agent benchmarks (up to 3000 turns, 100-agent networks, and learned MLP policies), local Qwen2.5-3B latency measurements, and real hidden-state interventions on Qwen2.5-0.5B-Instruct (d = 896), honest agents retain 100.00% utility with zero false alarms and orders-of-magnitude speedups over text, whereas collusive leakage is halted below 1 bit (50.05% on MLPs; 46.67% on Qwen2.5-0.5B hidden states) and multi-path coalitions are detected 3x faster than isolated edge monitors, enabling surgical quarantine. These results offer a formally verified step toward resolving the speed-versus-oversight dilemma for safe high-speed multi-agent deployment."
+  },
+  {
+    "title": "Supervisory Model Predictive Control of Two-Stage Driller's Method Circulation in Deepwater Wells",
+    "url": "http://arxiv.org/abs/2612.27499v1",
+    "arxiv_id": "2612.27499v1",
+    "authors": [
+      "Athanasios Zeris"
+    ],
+    "published": "2026-12-16T20:24:59+00:00",
+    "summary": "Well-control circulation following a gas influx requires pressure regulation while gas is removed and the composition of the circulating fluid changes. Driller's Method divides this operation into two circulations: the first removes the influx using the original drilling mud, and the second introduces heavier kill mud to restore the intended hydrostatic conditions. This study introduces and evaluates a supervisory model predictive control (MPC) formulation for coordinating pump mass flow and choke opening during both circulations in a deepwater well. A one-dimensional multiphase finite-volume model describes fluid transport through the drillstring, annulus and choke line. It simulates the controlled process and provides nominal pressure predictions for the controller. Numerical experiments compare MPC with proportional-integral (PI) control and examine pressure constraints, actuator limitations and the effect of reduced choke effectiveness. MPC improves nominal pressure tracking, but satisfying predicted pressure constraints does not necessarily ensure their satisfaction in the simulated process. Hydraulic prediction time remains a practical limitation. Additional simulations examine how the numerical grid affects the pressure response during mud replacement. Predicting the future standpipe pressure reference provides little improvement under the tested actuator limits. The controller is also extended to limit casing-shoe pressure. Reducing the casing-shoe pressure limit used in the optimization by 5 kPa eliminates the recorded violations of the original assumed limit during the investigated interval of the second circulation, although drillpipe and bottomhole pressure tracking errors increase. These results establish numerical performance, not field validation or a guarantee of well safety."
+  },
+  {
+    "title": "Toward Implicit Cooperation Through Driver Gaze: An Exploratory Real-Traffic Study of Gaze-Based Driver Assistance",
+    "url": "http://arxiv.org/abs/2612.27416v1",
+    "arxiv_id": "2612.27416v1",
+    "authors": [
+      "Lukas K\u00f6ning",
+      "Carlotta Mathiske",
+      "Marc Maubach",
+      "Bernhard Dehlink",
+      "Klaus Bogenberger"
+    ],
+    "published": "2026-12-16T19:09:05+00:00",
+    "summary": "Cooperation between human drivers and Level 2 driver assistance is largely limited to pedal and steering inputs, which inform the system only after the driver has acted. Naturally occurring gaze precedes many of these actions and could support earlier coordination between driver and system without additional driver effort. This exploratory study proposes and investigates a gaze-based cooperative driver assistance system with four gaze-based functions: lane change, deceleration at intersections where yielding may be required, acceleration adaptation, and obstacle reaction. In a real-traffic crossover study, 64 drivers experienced both this system and a baseline condition without gaze-based adaptations on an urban route. Compared with the baseline, the vehicle responses targeted by each of the four functions changed in the direction specified by the system design, indicating that the gaze-based adaptations took effect in real traffic. No changes in gaze behavior were found, and equivalence within exploratory bounds was supported for most outcomes. The gaze-based system was preferred by 73% of the drivers, with higher ratings limited to originality and novelty, while trust and acceptance were equivalent and perceived cooperation was inconclusive. Hard-braking rates were descriptively similar, and safety surrogates showed no disadvantage within exploratory margins in uncritical traffic. Nearly all drivers noticed a difference, but hardly any named gaze as its cause. Gaze-based adaptations were thus feasible and preferred, motivating further evaluation of gaze as an input for implicit cooperation."
+  },
+  {
+    "title": "Constraining High-Scale $U(1)$ Phase Transitions with LIGO--Virgo--KAGRA O1--O4a data",
+    "url": "http://arxiv.org/abs/2612.27343v1",
+    "arxiv_id": "2612.27343v1",
+    "authors": [
+      "Wan-Zhe Feng",
+      "Huai-Ke Guo",
+      "Sheng-Jie Liu",
+      "Ru-Han Rao"
+    ],
+    "published": "2026-12-16T19:00:01+00:00",
+    "summary": "We investigate the stochastic gravitational wave background from supercooled first-order phase transitions in $U(1)$ gauge extensions of the Standard Model, focusing on the $U(1)_x$ and $U(1)_{B-L}$ models with symmetry breaking scales of $10^6$--$10^9~{\\rm GeV}$. Using a gauge-independent formulation of low-temperature phase transitions, we obtain model-intrinsic predictions for the tunneling action and the resulting gravitational wave spectra. We identify characteristic trends in high-scale phase transitions and their gravitational wave signals, and explain their physical origins through the underlying phase transition and percolation dynamics. LIGO--Virgo--KAGRA (LVK) data provide an important probe of high-scale new physics by constraining the gravitational wave signals produced by strong first-order phase transitions. We confront the predicted sound wave spectra with LVK O1--O4a data through a Bayesian analysis that jointly models the phase transition signal and a background from unresolved compact binary coalescences. Comparing the predicted peak amplitudes and frequencies with the resulting $95\\%$ credible region yields constraints on the macroscopic transition parameters and microscopic model parameters, excluding a subset of strong supercooled transitions within the explored ranges. For representative benchmarks, conventional gauge-dependent calculations, including those in Landau gauge, can lead to different conclusions regarding exclusion by the LVK data, underscoring the importance of the gauge-independent formulation. Our results demonstrate the reach of current gravitational wave observations into high-scale gauge sectors and provide benchmarks with weaker signals for future tests by the Einstein Telescope and Cosmic Explorer."
+  },
+  {
     "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
     "url": "http://arxiv.org/abs/2612.27214v1",
     "arxiv_id": "2612.27214v1",
