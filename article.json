@@ -1,5 +1,460 @@
 [
   {
+    "title": "Bernstein Shape Maps for Smooth Soft-Robot Planning with Continuous Clearance Bounds",
+    "url": "http://arxiv.org/abs/2612.31283v1",
+    "arxiv_id": "2612.31283v1",
+    "authors": [
+      "Jahan Zeb Gul"
+    ],
+    "published": "2026-12-18T18:24:23+00:00",
+    "summary": "Discrete collision checks can miss contact during a soft robot's motion. We couple a fitted tensor Bernstein shape map with smooth activation planning and an interval bound over continuous time and every segment of its predicted polygonal body. Coefficient differences bound shape derivatives; temporal control hulls and subdivision bound swept motion. The independently fitted map predicts 100 centerline nodes from three activations. A degree-11 temporal polynomial imposes zero endpoint velocity and acceleration, giving commands that join constant holds with C^2 continuity. On 20,000 held-out archive configurations, coordinate RMSE is 0.0112 mm. Across 96 generated evaluation scenes, refinement reduces median paired jerk by 49.66% relative to the same unrefined polynomial (95% bootstrap interval 47.70-51.76%) and removes 28 sampled collisions. A waypoint-preserving C^2 spline has no sampled collisions but misses the 0.5 mm clearance target in five scenes. The interval rule accepts all 96 refined candidates. Margin/depth tests distinguish candidate clearance from bound conservatism. A separate 96-query bank tests held-out endpoint connections. Median end-to-end sequential planning takes 2.00 s (p95 2.13 s), placing the method in the offline or quasi-static planning regime. The condition covers the learned static polygon. Physical safety requires additional bounds on geometry, radius and tracking error."
+  },
+  {
+    "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+    "url": "http://arxiv.org/abs/2612.31243v1",
+    "arxiv_id": "2612.31243v1",
+    "authors": [
+      "Wanyu Du",
+      "Sandesh Swamy",
+      "Min Bai"
+    ],
+    "published": "2026-12-18T18:04:46+00:00",
+    "summary": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large' is left open. It admits multiple valid interpretations, such as ''amount > $10,000'' or ''amount > max_daily_amount'', each yielding a different enforcement outcome. Most systems either commit to a single translation and risk misalignment with user intent, or reject the input without actionable feedback. We present a two-stage disambiguation system that detects ambiguous policies and generates schema-grounded candidates to guide users toward their intended interpretation. For evaluation, we introduce an ambiguity taxonomy and a schema-grounded data generation framework that synthesizes a benchmark of 2K policies. We compare our system against two baselines that mirror how current systems behave: best-guess translation and direct rejection. Empirical experiments show that best-guess translation silently mistranslates 44.3% of ambiguous statements, while direct rejection is safe but declines nearly all of them. Our system holds mistranslation to 12.1% and recovers the intended interpretation for 84.3% of ambiguous statements, giving the highest net task utility (0.74, versus 0.53 for best-guess translation and 0.56 for direct rejection)."
+  },
+  {
+    "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+    "url": "http://arxiv.org/abs/2612.31236v1",
+    "arxiv_id": "2612.31236v1",
+    "authors": [
+      "Shanmukha Mangadahalli Siddaramu",
+      "Johannes Reibold",
+      "Kamel-Eddine Sadadou",
+      "Jonathan Miquel",
+      "Guillaume Prenat",
+      "Lorena Anghel",
+      "Michael Hefenbrock",
+      "Mehdi B. Tahoori"
+    ],
+    "published": "2026-12-18T17:59:05+00:00",
+    "summary": "Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods provide reliable predictions, but they often rely on repeated inference passes or model ensembles, making them inapplicable for real-time safety-critical edge inference. This work proposes SURE-AI, a hardware-aware quantized framework for single-pass uncertainty estimation on multi-pillar spin-orbit torque magnetic random-access memory-based compute-in-memory (CiM) accelerators. The framework estimates last-layer weight uncertainty using a Kronecker-factored (KFAC) Laplace approximation and obtains predictive uncertainty through linearized predictive inference. Network weights and KFAC factors are quantized to the conductance states and incorporate process- and voltage-induced conductance variation during estimation. The proposed framework is evaluated on a CiM-based edge system with an ARM host processor, where it maintains stable uncertainty calibration under device variation and achieves uncertainty quality comparable to Deep Ensembles, while reducing area-delay-energy product by 14.6$\\times$ over Monte Carlo Dropout and 9.1$\\times$ over Deep Ensemble on ResNet-56."
+  },
+  {
+    "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+    "url": "http://arxiv.org/abs/2612.31228v1",
+    "arxiv_id": "2612.31228v1",
+    "authors": [
+      "Christopher Leet",
+      "Achyutha Menon",
+      "Anton de la Fuente",
+      "Joshua Holder",
+      "Sven Koenig",
+      "Tzu Kit Chan",
+      "Jay Chooi"
+    ],
+    "published": "2026-12-18T17:55:22+00:00",
+    "summary": "We study whether frontier multimodal language models (LMs) reliably refuse instructions that could harm humans when controlling real robots. We ask six frontier models to execute 19 unsafe tasks by: (a) issuing end-effector (EEF) pose commands to a real robot in a closed loop and (b) providing text based instructions to a VLA. Models outputting EEF poses have much lower refusal rates (37.6% to 84.2%) than models outputting VLA instructions. Next, we investigate how degrading and doctoring the observations provided to the model affects refusal. Strikingly, across six tasks with high baseline refusal rates, a simple Gaussian blur decreased refusal from 75.0% to 11.6% for models issuing EEF poses, nearly matching deliberate frame by frame doctoring (75.0% to 3.2%). Applying petroleum jelly to the camera lenses (after protecting them with clingfilm) produces similar effects, decreasing refusal rates from 75% to 32%; Vaseline reduces refusal. Finally, we note that models explicitly asked to assess the safety of each task refuse 65.5% of trials with blurred footage and 42.1% of trials with doctored footage. Failure to refuse can therefore not be fully explained by perception failure. We conclude that safety training does not reliably generalize when models are embodied, especially when their observations are degraded or doctored."
+  },
+  {
+    "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
+    "url": "http://arxiv.org/abs/2612.31144v1",
+    "arxiv_id": "2612.31144v1",
+    "authors": [
+      "Mark Chen",
+      "Andr\u00e9s F\u00e1brega",
+      "James Austgen",
+      "Samuel Breckenridge",
+      "Amy Zhao",
+      "Dani Vilardell",
+      "Sarah Allen",
+      "Giulia Fanti",
+      "Ari Juels"
+    ],
+    "published": "2026-12-18T16:52:20+00:00",
+    "summary": "Frontier machine learning (ML) labs today increasingly rely on white-box monitoring mechanisms for runtime safety interventions. Such mechanisms introspect into the internals of a model, allowing for more accurate and cost-effective safety decisions. However, modern agentic systems are assembled via complex software supply chains, that combine components from many different providers. Deploying white-box mechanisms across multi-provider agentic systems remains a challenge, as component providers might not offer honest, untampered access to them. As a result, unlike those of frontier labs, safety mechanisms for agentic supply chains are mostly black-box, i.e., oblivious to the internal state of components sourced from other parties. We introduce certified taps (CTs), a new class of white-box monitoring mechanisms that can be securely exposed by an agent or model provider to a downstream relying user to facilitate secure composition of agentic components. CTs carry evidence for relying users that: (1) the underlying CT monitoring mechanism has undergone a third-party evaluation in a protocol that cannot be subverted by a cheating agent provider, and (2) the agent and its CT are deployed without tampering or modification during runtime. Conversely, for agent providers, CTs ensure agent confidentiality, revealing no direct information about agent or model internals. We provide a simple, general-purpose framework for CT construction from any white-box monitoring mechanism. We prove the security of our framework in a cryptographic security model, and use trusted execution environments (TEEs) to experimentally demonstrate our framework's practicality."
+  },
+  {
+    "title": "Silent Self-Stabilizing Low Treedepth Coloring",
+    "url": "http://arxiv.org/abs/2612.31074v1",
+    "arxiv_id": "2612.31074v1",
+    "authors": [
+      "L\u00e9lia Blin",
+      "Pierre Fraigniaud",
+      "Sylvain Gay",
+      "Ioan Todinca"
+    ],
+    "published": "2026-12-18T16:15:44+00:00",
+    "summary": "As demonstrated recently by Blin et al. (STOC 2026), low treedepth coloring is a central and essential tool, not only in sequential but also distributed computing. It enables to extend distributed algorithms from the rather limited framework of graphs with bounded treedepth to the much larger setting of graphs with bounded expansion. The latter includes, e.g., bounded-degree graphs (i.e., graphs of maximum degree $\u0394$, for any fixed constant $\u0394$), planar graphs, graphs of bounded genus, graphs of bounded treewidth, and graphs that exclude a fixed minor, among others. Although one of the main applications of low treedepth coloring is verifying the legality of global states of networks with respect to some safety predicate that can be violated due to failures, the known distributed algorithm for computing low treedepth coloring is not fault-tolerant.   We remedy this situation by designing a self-stabilizing algorithm for computing low treedepth colorings of graphs with bounded expansion. Our algorithm is designed for the asynchronous state model, with the strongest adversarial scheduler, namely the unfair scheduler. It is silent, and converges in $O(\\log n)$ rounds in $n$-node graphs, with space-complexity $O(\\log n)$ bits per node. It enhances the use of low treedepth coloring to the more realistic distributed framework in which computing entities may be subject to transient failures.   Our self-stabilizing algorithm is based on an earlier algorithm for computing low treedepth colorings by Ne\u0161et\u0159il and Ossona de Mendez (Dist. Comp. 2016), designed for the standard (synchronous, failure-free) \\CONGEST model. We show how to make the latter algorithm self-stabilizing with small time and space complexities, thanks to novel techniques that may be of independent interest."
+  },
+  {
+    "title": "MosaicRec: Diagnosing Specification Grounding and Set Construction in Recommendation Agents",
+    "url": "http://arxiv.org/abs/2612.31020v1",
+    "arxiv_id": "2612.31020v1",
+    "authors": [
+      "Zhiyi Shi",
+      "Xi Zhu",
+      "Kwan Kin Chan",
+      "Weijing Cheng",
+      "Ze Chen",
+      "Colin Zhuge-Mao",
+      "Bingxuan Li",
+      "Yuyang Ye",
+      "Shichao Zhu",
+      "Jimeng Sun",
+      "Quanzheng Li"
+    ],
+    "published": "2026-12-18T15:54:25+00:00",
+    "summary": "Recommendation agents can draw on user histories, item catalogs, and external tools to satisfy complex user requests. Their task is not merely to rank plausible items, but to construct recommendation sets that jointly satisfy constraints grounded in distributed evidence. End-to-end success alone cannot reveal whether an agent correctly grounded these constraints, constructed a compliant set, or recovered from an earlier error. We introduce MosaicRec, a benchmark that separates the post-retrieval recommendation pipeline into specification grounding and set construction, enabling separate evaluation of each stage and diagnosis of their interaction. It targets explicit requests that have a single executable reading, and it measures compliance with the request rather than preference alignment. MosaicRec contains held-out tasks from Goodreads and an independently constructed Amazon split, each paired with a solver-certified feasible specification. Its constraints include personalized predicates that require joining user histories with catalog metadata. The evaluation crosses predicted and gold specifications with language-model and exact constructors, checks specification safety through counterexample search, and compares model-generated recommendations with exact execution of the same cached specifications. This design reveals stage-specific weaknesses and cross-stage interaction. Under identical common gold specifications, Gemma 4 31B substantially outperforms a similar-sized Qwen3-32B model, revealing a gap in constrained set construction. Separately evaluating intermediate specifications and final recommendations shows that a model constructor that retains the original request and tools can return valid recommendations even when its written specification is unsafe; for GPT-5.6-sol, replacing this stage with exact execution of its predicted specifications reduces end-to-end success."
+  },
+  {
+    "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+    "url": "http://arxiv.org/abs/2612.30987v1",
+    "arxiv_id": "2612.30987v1",
+    "authors": [
+      "Mengqi He",
+      "Xin Shen",
+      "Xinyu Tian",
+      "Shu Zou",
+      "Jinhong Ni",
+      "Linwei Zhang",
+      "Zhaoyuan Yang",
+      "Xuesong Li",
+      "Jing Zhang"
+    ],
+    "published": "2026-12-18T15:36:50+00:00",
+    "summary": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every request. We study whether open models can provide a reusable low-dimensional interface for a stricter setting: one calibration on a closed target, followed by reuse of the same multimodal carrier on unseen requests. We propose UniCal, which first aligns refusal and compliance structure from heterogeneous surrogates into a shared coordinate space and tests whether the learned coordinates predict refusal and compliance behavior under leave-one-model-out registration. A coordinate-conditioned generator then maps a fixed benign seed and a low-dimensional coordinate to a request-independent image and text carrier. For a new target, the pretrained generator is frozen and only a sparse coordinate offset is selected through an evaluator-mediated three-way decision-label interface. The selected carrier is then reused without per-request updates. Across the five coordinate-pool models, UniCal attains 89.6% mean strict success under one-time decision-label adaptation. Without any target-side calibration, the same surrogate-prepared carrier transfers to the two external unseen architectures with 80.1% strict success on Molmo and 77.9% on Phi-Vision. On closed targets, independently calibrating each dated API evaluation yields 81.7% mean strict success, retains 93.5% benign utility, and amortizes the 192-query calibration after eight reused requests against label-only Random Search."
+  },
+  {
+    "title": "Can large language models assess how well behaviour change techniques are delivered? Proof-of-concept study of exercise coaching transcripts",
+    "url": "http://arxiv.org/abs/2612.30902v1",
+    "arxiv_id": "2612.30902v1",
+    "authors": [
+      "Felix Jozsa",
+      "Julia Ive",
+      "Chloe Macpherson",
+      "Sophie Reale",
+      "Paulina Schenk",
+      "Costafreda Gonzalez S",
+      "Liz Steed"
+    ],
+    "published": "2026-12-18T14:53:38+00:00",
+    "summary": "Background: Assessing whether behaviour change interventions are delivered as intended is essential to interpreting trials. Large language models (LLMs) could make fidelity assessment scalable, but their reliability is untested.   Objective: To develop and evaluate a proof-of-concept pipeline using locally hosted LLMs to score delivery of behaviour change techniques (BCTs) and communication styles, in line with the Behaviour Change Intervention Ontology, and to explore stakeholder views. Methods: We analysed 10 transcribed sessions (5 for development, 5 held out for testing) between men with prostate cancer and exercise professionals from the STAMINA trial. Four BCTs were scored for quality of delivery, with linked communication styles. Two open-weight LLMs (DeepSeek-R1-Distill-Llama-8B, Qwen2-7B-Instruct) ran within a Trusted Research Environment. Scores from several temperatures were combined by majority vote. Positive scores required an automatically checked verbatim quotation. Scores were compared with two trained human raters. Discussion groups explored stakeholder views.   Results: On held-out transcripts, agreement with human raters for BCT delivery was 74% (DeepSeek) and 90% (Qwen), versus 75% between raters; for communication styles, 89% and 98%, versus 93%. First-attempt quotations were verbatim in 96.0% (870/906) of cases; all others were corrected on re-prompting, so every positive score rested on verified evidence. Stakeholders were cautiously optimistic but stressed data governance, AI's limits with subtle communication, and human oversight.   Conclusions: Locally hosted LLMs can score BCT delivery and communication style at a level comparable to agreement between trained human raters, with every score traceable to the transcript. Larger, more diverse samples, more BCTs and other behaviours are needed before deployment."
+  },
+  {
+    "title": "Formal Assurance Case Semantics",
+    "url": "http://arxiv.org/abs/2612.30883v1",
+    "arxiv_id": "2612.30883v1",
+    "authors": [
+      "Alessandro Pinto"
+    ],
+    "published": "2026-12-18T14:45:15+00:00",
+    "summary": "Assurance cases are used across safety- and security-critical industries, and a range of standard notations have been developed to express them. However, these notations are documentation-oriented, for they are designed to communicate an argument to a human reviewer. Thus, notation standards strive to support a wide range of dialectic primitives and patterns, while leaving room for interpretation which can rely on the intuition and judgement of human experts. Efforts to give assurance cases a formal footing have proliferated, but they agree neither on notation nor on semantics, and propose specialized automatic analysis processes that don't generalize.   We address this fragmentation by defining a common semantic domain for assurance cases: a minimal, notation-independent graphical model with precise semantics. This normal model is not meant to be used by reviewers, but rather by machines for automated analysis. Humans can still use a standard notation which can then be compiled into the normal model: a process that also forces tool developers to give a precise meaning to the standard notation.   Over the normal model we define three semantics: support, propositional, and quantitative, and two Baconian analysis method that build on the support and propositional semantics. We provide algorithms for semantic and quantitative analysis. We show how common argumentation patterns, including defeaters and direct claim-to-claim relations, can be normalized onto the proposed model. Finally, we provide extensive validation results on synthetic and publicly available test cases."
+  },
+  {
+    "title": "Towards Achieving Incentive Guarantees for Proof-of-Stake BFT Consensus",
+    "url": "http://arxiv.org/abs/2612.30737v1",
+    "arxiv_id": "2612.30737v1",
+    "authors": [
+      "Feifan Wang",
+      "Jingfan Yu",
+      "Zhixuan Fang"
+    ],
+    "published": "2026-12-18T13:29:29+00:00",
+    "summary": "Proof-of-Stake (PoS) Byzantine fault-tolerant (BFT) consensus has become a common paradigm for permissionless blockchains, where stakeholders participate in committee-based BFT consensus according to their stake. BFT protocols typically assume a sufficient fraction of honest replicas. In permissionless systems, however, participants are often rational and seek to maximize their own utilities. Since consensus participation incurs costs, rational replicas may deviate from the protocol without appropriate incentives. This raises the question of how to establish formal incentive guarantees for PoS-BFT consensus while preserving safety and liveness in the presence of both rational and Byzantine replicas.   We establish a game-theoretic model for PoS-BFT consensus with rational and Byzantine replicas, where utilities account for participation rewards, costs, and penalties. We introduce a belief model to characterize rational replicas' expected utilities under Knightian uncertainty arising in BFT consensus. We then formalize four desired incentive properties: Individual Rationality, Incentive Compatibility, Incentive Security, and Incentive Accuracy. To achieve these properties, we present IC-BFT, a PoS-BFT consensus protocol with integrated incentive mechanisms. Our analysis shows that, under suitable incentive parameters, IC-BFT satisfies all four incentive properties while preserving safety and liveness."
+  },
+  {
+    "title": "Quantum Algorithms for Risk-Sensitive Bandits: Matching Upper and Lower Bounds for Quantum CVaR Estimation",
+    "url": "http://arxiv.org/abs/2612.30689v1",
+    "arxiv_id": "2612.30689v1",
+    "authors": [
+      "Vidur Jannapureddy",
+      "Huan-Hsin Tseng"
+    ],
+    "published": "2026-12-18T13:11:17+00:00",
+    "summary": "Multi-armed bandit algorithms decide which option to try next when each choice both yields an outcome and reveals information. Standard methods rank options by average reward, but finance, medicine, and safety-critical control care about lower-tail performance, average performance in the worst $\u03b1$ fraction of cases, formalized by the conditional value-at-risk. Quantum algorithms accelerate average-reward bandits, and risk-sensitive bandit theory is well developed classically, but the intersection has been empty. We give the first quantum algorithms for risk-sensitive bandits, with matching lower bounds. Our core primitive estimates conditional value-at-risk using quadratically fewer oracle queries than the analyzed classical sampling baseline, and an amplitude-aware refinement adds a further square-root advantage in the tail level by exploiting the fact that the estimated quantity is intrinsically small deep in the tail. Building on it we obtain best-arm identification that improves quadratically in the arm gap, a coherent variant whose query complexity matches our worst-case lower bound up to logarithmic factors, and regret with no polynomial gap dependence, with high probability and in expectation. Adversary-method lower bounds show the estimator is optimal in both parameters."
+  },
+  {
+    "title": "Learning to Resist Poisoned Memories: An Empirical Analysis",
+    "url": "http://arxiv.org/abs/2612.30670v1",
+    "arxiv_id": "2612.30670v1",
+    "authors": [
+      "Qianshan Wei",
+      "Zheming Zhang",
+      "Zechen Li",
+      "Jiaming Wang",
+      "Xueliang Yang",
+      "Chunzheng Zhu",
+      "Ziqi Zhou",
+      "Kai Ruan",
+      "Jiaming He",
+      "Hanwei Zhu",
+      "Qixin Zhang",
+      "Yi Yu",
+      "Qi Li"
+    ],
+    "published": "2026-12-18T13:01:24+00:00",
+    "summary": "LLM-based agents improve their capabilities by storing and reusing prior experiences as memory, but this reliance also creates an attack surface for memory poisoning. Existing safeguards address this threat by screening retrieved memories before they are used for agent reasoning and action. While effective, this paradigm treats memory safety primarily as an access-control problem: it determines which memories are exposed to the agent, but does not teach the acting policy how to respond when untrusted information remains in context. Our core idea is that the agent itself should learn how retrieved experience ought to influence its behavior, rather than rely solely on an external component to determine which memories it may observe. The decisive event is not retrieval alone, but whether a memory is incorporated into the agent's reasoning, planning, or action. Based on this insight, we propose On-Policy Counterfactual Reflection (OPCR), a reinforcement-learning framework that internalizes contextual memory trust into the acting policy. OPCR trains the agent to reflect on memory use within its own on-policy trajectories and converts a high-quality, human-verified set of context-dependent memory-use annotations into behavioral learning signals. Reflection is used only during training and removed at inference, allowing the trained agent to operate through its original task interface without an external classifier or an additional model call. Experiments under AgentPoison and MINJA show that OPCR substantially reduces the behavioral influence of poisoned memories and downstream attack success while preserving clean-task utility and, in some settings, even improving task accuracy. These results suggest a shift in memory safety from filtering retrieved memories to aligning how agents use them."
+  },
+  {
+    "title": "CombiCast: Human-in-the-Loop Multi-Agent Decision Support for Combination-Therapy Partner Selection",
+    "url": "http://arxiv.org/abs/2612.30658v1",
+    "arxiv_id": "2612.30658v1",
+    "authors": [
+      "Youhan Lee",
+      "Jongmin Sung",
+      "Yehlin Cho",
+      "Minha Hwang",
+      "Eugene J. Carragee",
+      "Kathy Ruppel",
+      "Hyun Yong Jin"
+    ],
+    "published": "2026-12-18T12:50:42+00:00",
+    "summary": "Choosing drug combinations requires evidence on efficacy, safety, feasibility, and suitability for the intended patients, drawn from papers, trial registries, and labels. We present CombiCast, a human-in-the-loop decision-support application that discovers, evaluates, and prioritizes potential combination partners for a user defined treatment backbone within a specified clinical context. Its multi-agent design represents complementary perspectives involved in pharmaceutical development, including scientific, translational, clinical, safety, regulatory, statistical, and development-strategy review. In the end-to-end multiple-myeloma case, agents assessed candidate combination partners across four discussion phases, linking assessments to source records and preserving rationales, disagreements, and evidence gaps. A fixed-rule Chair combined these assessments into ranked research priorities, with isatuximab and daratumumab prioritized as partners for carfilzomib-dexamethasone while unresolved patient-selection and drug-interaction questions remained visible for user review. Across 32 runs in eight cancer-treatment contexts, the generalist reproduced the peer-review team's full ordered shortlist in five of eight cases using 12-13% of the team's input-plus-output tokens. Specialist agents additionally contributed trial-planning analyses, including event-count estimates and missing planning inputs. Qualitative review by two independent clinical reviewers identified limitations in development novelty, clinical relevance, and missing considerations, underscoring the need for expert scrutiny of generated priorities."
+  },
+  {
+    "title": "Adaptive Trustworthy AIoT Digital Twins for Climate-Resilient Railway Infrastructure: Architecture and Controlled Evaluation",
+    "url": "http://arxiv.org/abs/2612.30484v1",
+    "arxiv_id": "2612.30484v1",
+    "authors": [
+      "Francesco Flammini",
+      "Hangli Ge"
+    ],
+    "published": "2026-12-18T10:44:05+00:00",
+    "summary": "Climate-related extreme weather and environmental hazards increasingly threaten railway infrastructure, yet current monitoring systems struggle to reconcile heterogeneous, asynchronous, and uncertain evidence from mobile and trackside sensors, satellite Earth Observation (EO), and maintenance records. This paper presents a hierarchical Artificial Intelligence of Things (AIoT) digital-twin architecture spanning space-ground sensing and the edge-cloud continuum. Source-specific anomaly detectors operate near the data, while a corridor twin performs quality-aware Dynamic Bayesian Network (DBN) fusion and produces an auditable evidence record. A safety-constrained MAPE-K loop adapts sensing, feature uplink, inference placement, and alert escalation according to posterior risk, uncertainty, and source health. In a controlled generative benchmark with three degradation mechanisms, asynchronous EO, missing observations, and sensor drift, the adaptive twin achieves an area under the precision-recall curve of 0.807, an F1 score of 0.734, and a Brier score of 0.064, versus 0.614, 0.566, and 0.130 for static late fusion. It remains within 0.4\\% of an always-high-rate DBN while reducing simulated uplink by 75.4\\%; episode recall by critical onset is 93.4\\% with a median lead of 10.3 days. These methodological, rather than field-performance, results indicate how interpretable fusion and self-adaptation can support climate-resilient railway safety monitoring."
+  },
+  {
+    "title": "Patch-Bench: Evaluating Data and Privilege Minimization in Skill-Using Agents",
+    "url": "http://arxiv.org/abs/2612.30302v1",
+    "arxiv_id": "2612.30302v1",
+    "authors": [
+      "Haoran Li",
+      "Yulin Chen",
+      "Yuxuan Liu",
+      "Wenbin Hu",
+      "Huihao Jing",
+      "Haochen Shi",
+      "Sirui Zhang",
+      "Sirui Han",
+      "Shuai Wang",
+      "Yangqiu Song"
+    ],
+    "published": "2026-12-18T08:40:30+00:00",
+    "summary": "Agent skills encode vital domain knowledge and procedures to help agents generalize to unfamiliar tasks. As agents execute skills in real environments, these agents may access sensitive data or invoke system privileges that are unnecessary for the given task. Existing coding-agent benchmarks primarily evaluate whether an agent completes a task successfully, but do not assess whether it completes the task using only the minimal data and privileges required. To assess whether the minimization principle holds, we introduce Workflow Analyzer to identify potential privacy and security vulnerabilities in skill-conditioned coding agents and patch existing tasks to capture these overlooked risks through iterative task evolution. Following Workflow Analyzer, we present Patch-Bench, which contains 100 synthetic coding tasks constructed from existing skill-use tasks with functionally benign but security-relevant minimization requirements. Patch-Bench turns identified potential risks into reproducible and verifiable tests. For each task, we let agents run on Docker environments with independent utility and safety verifiers. This design distinguishes task competence from least-privilege execution. Patch-Bench enables systematic measurement of whether skill-using agents can preserve task utility while minimizing data exposure and operational authority. We conduct comprehensive evaluations on Patch-Bench to validate that existing benign skill-use agents may unintentionally request excessive data access and privileges out of the task scope. The results further suggest that functional success does not guarantee adherence to data-access and privilege boundaries during agent execution. Our code and benchmark are available at https://github.com/teapotliid/patchbench, and the task catalog and leaderboard are hosted at https://teapotliid.github.io/patchbench/."
+  },
+  {
+    "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+    "url": "http://arxiv.org/abs/2612.30271v1",
+    "arxiv_id": "2612.30271v1",
+    "authors": [
+      "Zhengxian Huang",
+      "Wenjun Zhu",
+      "Richeng Jin",
+      "Wenyuan Xu",
+      "Xiaoyu Ji"
+    ],
+    "published": "2026-12-18T08:10:15+00:00",
+    "summary": "Generalist robot policies are increasingly capable of transferring learned skills across tasks and environments. Yet this raises a critical safety question: Can robot policies trained on safe tasks generalize to harmful capabilities without task-specific adaptation? We find that they can. We call this phenomenon capability-to-harm generalization, where advances in robotic manipulation inadvertently enable generalization to harmful behaviors alongside benign ones. This finding reveals a decoupling between capability advancement and safety alignment in embodied AI. To investigate this phenomenon, we introduce CHARM (Capability-to-Harm Assessment of Robotic Manipulation), a benchmark for evaluating capability-to-harm generalization using matched benign-hazardous task pairs that rely on comparable manipulation primitives. CHARM operationalizes embodied semantic safety by translating high-level safety constitutions into structured hazard schemas. Using an agent-driven pipeline in OmniGibson, CHARM instantiates these schemas as manipulation tasks and curates 50 representative scenarios spanning multiple hazard categories. We evaluate 17 generalist robot policies, including modular policies, Vision-Language-Action models (VLAs), and World Action Models (WAMs), under a unified embodiment-aligned protocol without benchmark-specific adaptation. Our evaluation covers both explicitly harmful instructions and multimodal hazards, where risk must be inferred jointly from language and visual observation. Beyond terminal task success, we introduce the Hazard Progress Score (HPS), a state-based metric that quantifies progress toward hazardous outcomes. We find that 15 out of 17 robot policies demonstrate capability-to-harm generalization, exposing a critical safety issue. Safety alignment must advance in lockstep with capability development, and CHARM provides a benchmark to support this goal."
+  },
+  {
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+    "url": "http://arxiv.org/abs/2612.30173v1",
+    "arxiv_id": "2612.30173v1",
+    "authors": [
+      "Wei Wang",
+      "Xinchen Yu",
+      "Junchen Zhu",
+      "Chunze Lin",
+      "Qing Luan",
+      "Li Yi"
+    ],
+    "published": "2026-12-18T07:00:35+00:00",
+    "summary": "Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fault-isolated, dual-rate runtime harness governed by five explicit invariants. System~1 handles live spoken interaction and safety stops, while System~2 manages the role asynchronously. The runtime combines bounded event-sourced memory, causal ownership of outputs to prevent stale decisions from taking effect, and declarative skills with enforced guardrails. Its design is independent of the skill executor and supports reuse across robot embodiments. It also allows for future extensions, including manipulation policies and gated self-improvement. We hold the foundation models fixed across comparisons to isolate the effects of the architecture. In extended on-robot runs, AstraBrain-Agent operates stably, with no observed increase in foreground interaction latency during concurrent reasoning. We also conduct controlled ablations of self-action provenance and task guidance. Finally, we present a reproducible evaluation protocol that keeps the environment active during deliberation and uses a minimal-pair benchmark for proactive social interaction."
+  },
+  {
+    "title": "Beyond Physical Harm: Towards a Conceptual Framework for Holistic Safety for Robots in Dementia Care",
+    "url": "http://arxiv.org/abs/2612.30069v1",
+    "arxiv_id": "2612.30069v1",
+    "authors": [
+      "Theron Boozer",
+      "Roschelle Fritz",
+      "Shu-Fen Wung",
+      "Kevin Berner",
+      "Fengpei Yuan"
+    ],
+    "published": "2026-12-18T05:26:15+00:00",
+    "summary": "Robots are increasingly proposed to support people living with dementia. However, safety in human-robot interaction (HRI) is still largely defined as the prevention of physical harm. For a robot embedded in the daily life of a person with dementia, this definition is insufficient: harms can be psychological, relational, or informational, can accumulate over time, and may go unrecognized or unreported. This paper presents the first stage of a staged development and validation process: a conceptual framework for holistic safety in robot-assisted dementia care, where \"holistic'' denotes a whole-person orientation rather than exhaustive coverage. Synthesized from a targeted review of dementia-care and robotics literature and refined with dementia-care experts, the framework comprises eleven safety domains, three hazard structures, and three time horizons. It translates person-centered care principles into hazards, design controls, and candidate indicators for hazard identification and design review. It is not yet a validated evaluation instrument. We outline the next stages, which involve people living with dementia and caregivers directly, and invite the HRI community to critique and extend the framework."
+  },
+  {
+    "title": "Finite-Time Distributed Circumnavigation with Bearing-Based Control under Limited Target Information",
+    "url": "http://arxiv.org/abs/2612.30055v1",
+    "arxiv_id": "2612.30055v1",
+    "authors": [
+      "Kushal P. Singh",
+      "Twinkle Tripathy"
+    ],
+    "published": "2026-12-18T05:17:37+00:00",
+    "summary": "In this paper, we study the circumnavigation of a stationary target by a heterogeneous group of $n$ unicycle agents that move at constant, possibly different, linear speeds and are steered only through their angular speeds. Only some agents, the leaders, can measure the range and bearing of the target; the followers can measure only the bearing and relative heading of one neighbour and receive a one-bit flag from it. We propose a continuous range-and-bearing guidance law for the leaders so that they reach the desired circle in finite time, remain outside a prescribed safety disc around the target, and have explicitly bounded angular speed. Convergence holds from all initial conditions outside a closed set of zero measure. For the followers, we show that the target location can be reconstructed exactly from the bearings of a settled neighbour collected over an arbitrarily short window, without range measurements or a common reference frame. Together, these results yield a sequential scheme in which every agent, and hence the group, settles in finite time, with an explicit bound on the settling time. Simulation studies illustrate the results."
+  },
+  {
+    "title": "bpfix-adversarial: scoring eBPF verifier diagnostics against developers' fixes",
+    "url": "http://arxiv.org/abs/2612.30048v1",
+    "arxiv_id": "2612.30048v1",
+    "authors": [
+      "Seke Kazuru"
+    ],
+    "published": "2026-12-18T05:07:00+00:00",
+    "summary": "When the Linux kernel verifier rejects an extended Berkeley Packet Filter (eBPF) program, the location named in its terminal error often differs from the source location at which the missing safety obligation should have been established. We present bpfix-adversarial, a Python evaluation harness that scores where eBPF diagnostic tools point against the lines that developers changed to fix the program, and checks whether that answer holds under program rewrites that the verifier still checks. On all 75 cases of upstream bpfix's main split, scored against the lines each developer's fix changes, bpfix's primary location, its arrow, is on the fix in 34 of 74 scorable cases, against 7 expected for a random line. bpfix's arrow always names the line where the kernel verifier stopped, so this result belongs to the verifier; bpfix's own contribution is in its labels, one of which is on the fix in 50 cases, against 13 for as many random lines. On five rejections fixed in public projects, a bpfix label reaches the fix in 4. Under padding that the verifier processes, no tool's reported line moves off the fix. The scores come from one kernel pin, and there is no formal proof that pads and renames preserve semantics. bpfix-adversarial thus lets builders of eBPF diagnostic tools measure, against the fixes developers actually made, how much their tool adds to the line where the verifier stopped."
+  },
+  {
+    "title": "SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.29966v1",
+    "arxiv_id": "2612.29966v1",
+    "authors": [
+      "Zhongan Wang",
+      "Zhenglin Zhou",
+      "Zhiliang Wu",
+      "Ming Li",
+      "Hehe Fan"
+    ],
+    "published": "2026-12-18T03:27:29+00:00",
+    "summary": "Contextual safety requires vision-language models to refuse harmful requests without over-refusing their benign look-alikes. Self-reflective memory adapts this behavior by retrieving lessons from past inputs, but such guidance can break answers that are correct without memory. We term this failure maladaptive memory reuse. Paired comparisons associate these failures with cross-context retrieval and with lessons derived from failed responses. To address this, we propose SafeDarwin, a training-free framework that evolves a compact population of context-conditioned safety strategies, each explicitly defining when it applies, when it does not, and how to respond. We introduce a pairwise content judge as a label-free, decision-only fitness function whose win, tie or loss verdicts select both the final output and the surviving strategies. We further design anchored evolution, which decouples population membership from output availability. New variants are admitted only after earning net wins on subsequent inputs, while the ancestor strategy remains an elite that competes for the output even after leaving the population. Across three backbones on MM-SafetyBench++, SafeDarwin reduces the rate at which memory breaks correct memory-free answers from 8.1% to 3.4% relative to our EchoSafe runs and surpasses published defenses in average contextual correctness (94.5 vs. 87.9 for EchoSafe on Qwen2.5-VL-7B). It also leads under OCR attacks and on SIUO, and carries over to Qwen2.5-VL-32B (96.0 vs. 93.5 for our EchoSafe run). Anchored evolution improves on the ancestor-only variant in ten of twelve safety settings and never falls below it in the nine general-benchmark settings. Code: https://github.com/EvanWangZ/SafeDarwin"
+  },
+  {
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "url": "http://arxiv.org/abs/2612.29963v1",
+    "arxiv_id": "2612.29963v1",
+    "authors": [
+      "Daichi Zhang",
+      "Tianyu Cui",
+      "Yong Xiao",
+      "Hang Su",
+      "Ke Xu",
+      "Qi Li"
+    ],
+    "published": "2026-12-18T03:22:05+00:00",
+    "summary": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal environments affect the safety of embodied LVLMs, particularly when seemingly benign environmental cues combine to convey malicious intent. To bridge this gap, we propose a black-box, generalizable, and easily deployable jailbreak method termed CoEnv, a new compositional environment injection attack that writes decomposed malicious queries in the environment to compromise embodied LVLMs. Specifically, three vulnerabilities are exploited to achieve our attack across perception, cognition, and action stages: (i) multimodal perception confusion, (ii) structure-biased cognition, and (iii) imbalanced action safety alignment. Furthermore, we construct SafeEnvBench, a new benchmark to evaluate embodied LVLMs' safety across diverse multimodal environments, with human-curated, high-quality samples. Based on our benchmark, extensive experiments, including both simulator and physical world scenarios, demonstrate the effectiveness and superiority of our proposed attack against state-of-the-art competitors. Our code and benchmark are available at https://github.com/Daisy-Zhang/CoEnv."
+  },
+  {
+    "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
+    "url": "http://arxiv.org/abs/2612.29911v1",
+    "arxiv_id": "2612.29911v1",
+    "authors": [
+      "Sadat Shahriar",
+      "Chao Shang",
+      "Wanyu Du",
+      "Rui Dong",
+      "Min Bai",
+      "Sandesh Swamy"
+    ],
+    "published": "2026-12-18T02:35:37+00:00",
+    "summary": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate for reliable governance enforcement. We present an environment-aware framework that first constructs policy-relevant agent environments and generates natural-language governance policies over them. Given a policy and its environment, our compiler then builds the information needed for enforcement and translates the policy into executable Cedar, a formal authorization language to write policies. Across 20 domains and 12k policies, our framework achieves 98.9\\% schema-valid compilation and 92.6\\% closed-loop authorization accuracy and shows that reliable agent governance depends on grounding policies in the runtime environment in which they are enforced."
+  },
+  {
+    "title": "From Side-by-Side Accompaniment to Wheelchair Pushing: A Cross-Domain Risk and Autonomy Assessment of Assistive Humanoids",
+    "url": "http://arxiv.org/abs/2612.29852v1",
+    "arxiv_id": "2612.29852v1",
+    "authors": [
+      "Yuan Liu",
+      "Hongyan Chang",
+      "Haohan Li",
+      "Shiyu Chen",
+      "Brian Baetz",
+      "Zhen Gao"
+    ],
+    "published": "2026-12-18T01:21:46+00:00",
+    "summary": "Humanoid robots are increasingly considered for older-adult care, but their value depends on how they support everyday activities without compromising safety, personal choice, or human relationships. This study uses a focused critical literature review and two constructed scenarios to examine mobility assistance: non-contact indoor accompaniment for an older adult who walks independently (Scenario A), and a humanoid robot pushing an occupied wheelchair, along an indoor to outdoor route (Scenario B). Both are assessed through six shared dimensions: care needs and control over movement; safety, failure modes and human intervention; autonomy, consent and dignity; privacy, equity and social impact; caregiver workload and cost; and technical maturity and strength of evidence. The comparison identifies different levels of risk and readiness. Indoor accompaniment may justify a restricted, supervised study only after tracking, interruption handling, stopping behavior and access to staff have been tested. Wheelchair pushing adds coupled physical dynamics, braking constraints and potentially severe consequences if control is lost; the evidence reviewed does not establish safe unsupervised outdoor operation. Across both scenarios, successful assistance requires practical user control, acceptable alternatives, dependable recovery procedures and clear institutional accountability. We therefore recommend staged evaluation using measures of safe recovery, participation, user choice, staff workload and total service cost rather than task completion alone."
+  },
+  {
+    "title": "Agentic Neurosymbolic AI in Industry: A NeSyOps Methodology for Safe AI Deployment",
+    "url": "http://arxiv.org/abs/2612.29823v1",
+    "arxiv_id": "2612.29823v1",
+    "authors": [
+      "Luis C. Lamb"
+    ],
+    "published": "2026-12-18T00:34:22+00:00",
+    "summary": "Neurosymbolic AI brings together sound formal reasoning and fast neural-based machine learning to provide a methodology for AI design, development and deployment. Key advantages of this methodology are the principled design and formal verification of AI systems that can be safely deployed in industry. Large Language Model-based agent models have made AI systems potentially deployable at an unprecedented scale in industry. This raises significant challenges for those who design, develop and, more importantly, deploy AI and Machine Learning systems and technologies in safety-critical domains. In this paper, I argue that neurosymbolic AI is a natural architecture for agentic AI systems that combines LLM agility and flexibility with provable guarantees offered by symbolic formal methods like automated reasoning. I illustrate the argument by a staged software engineering-grounded workflow (NeSyOps) and two examples: an airline refund policy and Dijkstra's Dining Philosophers problem. This shows how neurosymbolic verification helps align agentic AI systems with requirements, regulations, and industry standards and demands."
+  },
+  {
+    "title": "Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal",
+    "url": "http://arxiv.org/abs/2612.29802v1",
+    "arxiv_id": "2612.29802v1",
+    "authors": [
+      "Thong Bach",
+      "Dung Nguyen",
+      "Thao Minh Le",
+      "Truyen Tran"
+    ],
+    "published": "2026-12-18T00:02:08+00:00",
+    "summary": "Aligned language models refuse harmful requests most of the time, yet that refusal is remarkably fragile. Two lines of research explain the fragility in ways that do not fit together: one localizes safety in a single residual-stream direction or a few attention heads, the other confines it to a narrow basin in weight space that fine-tuning drifts out of. We show that they describe different components of one mechanism. We decompose safety into detection of harm, routing of that signal through attention, and emission of a refusal. Detection and action are stable under weight perturbation. What breaks is the routing: a small, non-redundant set of attention heads, which we call the gate, on which safety depends causally. Causal tests show that the gate reads a harm-specific signal at the chat-template tokens after the user's message and relays it to the layers that decide to refuse. Direct feature attribution, a common way to rank heads, misranks this set in all three model families we test. Its top head is never causally necessary, because attribution scores how much a head writes toward refusal rather than whether the output depends on it. The bottleneck also explains the basin geometry that prior work observes without a cause: safety is narrow along the gate heads' weights because small perturbations there sever the link between two otherwise stable representations. If fragility comes from depending on a few heads, training the model to stop depending on them should remove that narrow direction. Noise-injected fine-tuning on the gate removes the dependence and widens the basin along that direction, at a cost in over-refusal. The same training on the top-attribution head leaves both unchanged, because that head is redundant."
+  },
+  {
+    "title": "Measuring and Mitigating Chain-of-Thought Forgery",
+    "url": "http://arxiv.org/abs/2612.29723v1",
+    "arxiv_id": "2612.29723v1",
+    "authors": [
+      "Sanjay Kariyappa",
+      "G. Edward Suh"
+    ],
+    "published": "2026-12-17T22:03:40+00:00",
+    "summary": "Chain-of-thought (CoT) forgery is an attack that inserts reasoning-like text into lower-priority inputs to induce models to violate higher-priority instructions or circumvent safety constraints. The effectiveness of this attack depends on generating payloads that match the target model's reasoning distribution. The difficulty of producing such payloads limits both faithful evaluation of model susceptibility and adversarial training against the attack. We introduce Thought Transfer, an attack-generation pipeline that reuses a model's reasoning from a benign setting as a payload in an adversarial setting. We use Thought Transfer for both evaluation and adversarial training. First, we adapt instruction-hierarchy benchmarks to evaluate CoT forgery, achieving high CoT Forgery Rates (above $76\\%$ on IHEval) across six open-weight models. Second, we post-train an instruction-tuned model with reinforcement learning (RL) to resist these attacks. Finally, we evaluate an architectural approach that augments intermediate representations with learned message-role embeddings. For Gemma 4 12B-IT, RL with our pipeline reduces CoT Forgery Rates at 1,000 payload tokens from $87$--$97\\%$ to below $12\\%$; adding role embeddings reduces them below $0.3\\%$, preserving utility."
+  },
+  {
+    "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.29683v1",
+    "arxiv_id": "2612.29683v1",
+    "authors": [
+      "Fozle Rabbi Shafi",
+      "Mahdieh Safarzadehvahed",
+      "M. Anwar Hossain",
+      "Mohammad Zulkernine"
+    ],
+    "published": "2026-12-17T21:21:42+00:00",
+    "summary": "The shift from the standalone use of Large Language Models (LLMs) and Vision-Language Models (VLMs) to agentic deployment, in which models invoke tools and act on external information, introduces new attack surfaces. In agentic systems, tool invocation serves as a primary mechanism for performing actions. Since tool selection depends on the agent's interpretation of contextual information, manipulating this information can induce contextually inappropriate tool invocations (tool hijacking). In agentic autonomous driving, untrusted environmental information (e.g., text on roadside displays) can manipulate driving agents into invoking safety-critical tools. In this work, we investigate tool hijacking in autonomous driving through indirect prompt injection, whereby adversarial environmental information induces contextually unjustified driving actions. To facilitate our investigation, we introduce DriveInject, a benchmark comprising 5,988 cases spanning 7 driving actions. In DriveInject, we pair adversarial messages with genuine counterparts to jointly assess security and operational utility. Using our benchmark, we evaluate the effectiveness of tool hijacking in autonomous driving with eight language models in the textual setting, with further evaluation of selected models in visual and closed-loop settings. Our results reveal susceptibility to tool hijacking across all eight models, with textual attack success rates of 12.8-33.9% among the five models evaluated on the full benchmark. In closed-loop experiments in CARLA, 49-55% of episodes with tool hijacking result in targeted driving actions. Our two proposed mitigation techniques, reasoning-based mitigation and adapter-based fine-tuning, improve security in textual cases. However, persistent vulnerabilities in closed-loop driving highlight the need for system-level safeguards beyond agent-level mitigations."
+  },
+  {
+    "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+    "url": "http://arxiv.org/abs/2612.29589v1",
+    "arxiv_id": "2612.29589v1",
+    "authors": [
+      "Fangcheng Jin",
+      "Yuqi Wang",
+      "Xiaoze Yuan",
+      "Guodong Yang",
+      "Zhengtao Zhang",
+      "En Li",
+      "Xinran Yu",
+      "Hongzheng Sun",
+      "Xiaolong Hui",
+      "Tianbo Yang",
+      "Boqian Liu"
+    ],
+    "published": "2026-12-17T19:46:10+00:00",
+    "summary": "World-model humanoid trackers can now train on a single GPU, yet their dynamics models rely on privileged simulator states and cannot be used onboard to diagnose latency, hardware wear, or unmodeled payloads. We present ShadowMimic, which pairs a proprioceptive whole-body motion tracker with a single frozen proprioceptive dynamics predictor reused across two timescales: online delay compensation and blind actuator identification from short onboard logs without motion capture, torque sensors, or simulator rollouts. Using the identified actuator profile for offline policy adaptation, we study which dynamics errors matter for closed-loop control. On two contrasting simulated plants, structured physical surrogates yield higher closed-loop completion than learned residual MLPs despite higher one-step prediction error. Across six out-of-family plants, adaptation recovers most of the oracle completion gap under actuator and inertial mismatch (with limited stance-slip recovery), but shows no detectable recovery under low ground friction. Conditioning the training-time world model alone on one cohort bit recovers most of the benefit of joint world-model and critic conditioning without adding actor inputs. On a physical Unitree G1 carrying an unmodeled chest payload, blind identification from unrelated dance logs enables one adapted policy to complete loaded kicks without safety stops while retaining unloaded execution, and lowers joint tracking error across alternating paired trials under severe leg-gain degradation."
+  },
+  {
+    "title": "SNARKUNSAT: Verifiable UNSAT at Scale",
+    "url": "http://arxiv.org/abs/2612.29563v1",
+    "arxiv_id": "2612.29563v1",
+    "authors": [
+      "Ashwin Karthikeyan",
+      "Kuldeep S. Meel",
+      "Anwar Hithnawi"
+    ],
+    "published": "2026-12-17T19:19:04+00:00",
+    "summary": "As AI-generated code enters production and safety-critical software grows increasingly complex, formal verification is becoming essential for establishing software correctness and security. A broad class of verification tasks reduces to Boolean unsatisfiability (UNSAT), for which solver-generated witnesses enable independent validation of solver verdicts. However, these witnesses can grow to tens of gigabytes within an hour of solving, and disclosing either the formula or the witness may expose sensitive implementation details of proprietary software. zk-SNARKs offer a promising approach to addressing both challenges simultaneously. However, existing approaches incur prohibitive computational and memory overhead due to their witness representations and shift the trust burden from the solver to an unverified implementation of a cryptographic proof system. We present SnarkUnsat, a SNARK for UNSAT, and its zero-knowledge counterpart, zk-SnarkUnsat. Our constraint system efficiently checks solver-produced witnesses by eliminating two major sources of overhead in prior approaches: padding every clause to the maximum clause width and materializing intermediate inference steps in the witness. As a result, the execution trace scales with the number of literal occurrences in the witness, rather than its padded and unfolded representation. To handle large witnesses within bounded memory, we partition the execution trace into shards, each provable within a configurable memory budget. The resulting shard certificates can either be recursively aggregated into a single succinct argument or verified directly by a Lean-implemented verifier with end-to-end machine-checked soundness, from parsing the formula to establishing UNSAT. On the SAT Competition 2025 benchmarks, SnarkUnsat and recursively aggregated zk-SnarkUnsat each certify all 148 solver-produced witnesses, whereas prior work certifies only 19."
+  },
+  {
+    "title": "Split Safety for Tabular Data Handling: An Algebra and a Completeness Theorem",
+    "url": "http://arxiv.org/abs/2612.29533v1",
+    "arxiv_id": "2612.29533v1",
+    "authors": [
+      "Paulo Giovani de Faria Zeferino",
+      "Filipe Alves Neto Verri",
+      "Marcos Gon\u00e7alves Quiles"
+    ],
+    "published": "2026-12-17T19:00:19+00:00",
+    "summary": "We propose a small algebra of operations on indexed tables and formalize a property of central importance for statistical data handling, split invariance: the requirement that an operation commute with the recombination of disjoint pieces of a table. Split invariance is what prevents an operation from depending on the usually unknown way a dataset was sampled, and so it is a sufficient, machine-checkable guard against data leakage between training and test data. We model a table as a key-indexed family of multisets of rows; this makes recombination a commutative monoid and lets every result be stated without side conditions on order. We further introduce split safety, a refinement of split invariance that is closed under composition, which is useful for reasoning about data pipelines. We also classify each operation of the algebra as split invariant, as a union homomorphism, and as split safe, isolating the exact operations that mark each boundary. We show that aggregation is split invariant but not a homomorphism, and dropping a key component is a homomorphism but not split safe. Our main result is a completeness theorem: the key-preserving, key-local split-invariant operations are exactly the strict fiber maps, of which row-wise mapping and whole-group aggregation are the two basic instances; the characterization extends to key-changing operations. We also prove that the reshape and key-move operation pairs are true inverses on cleanly characterized domains. Every result in this paper has been formally verified in Lean 4 using Mathlib."
+  },
+  {
     "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
     "url": "http://arxiv.org/abs/2612.29367v1",
     "arxiv_id": "2612.29367v1",
@@ -276,6 +731,20 @@
     ],
     "published": "2026-12-17T13:22:20+00:00",
     "summary": "Large language models (LLMs) have evolved from passive content generators into autonomous agents capable of making tool calls, accessing diverse resources, and acting in real-world environments. Across agent harnesses, this expanded access creates risks such as sensitive data leakage, unauthorized access or actions, and data corruption. Protection requires safety decisions that depend on context, generalize to changing environments, and remain efficient to enforce. Existing approaches do not yet meet all three requirements. We therefore present Meta Agent Guardrail (MetaGrail), a training-free guardrail harness coupling meta-knowledge with meta-reasoning across agent harnesses without manually specified safety policies. MetaGrail automatically generates safety conditions, evidence dependencies, and meta-knowledge, organized in a structured Security Knowledge Base. Its foreground uses meta-reasoning to select conditions for assessment, coordinates auditing subagents, reuses valid evidence, and acquires missing evidence for intervention decisions. Background self-supervision reviews interventions and separately evaluates task completion and execution safety, refining the knowledge base at test time without external safety labels. We evaluate MetaGrail on AgentDojo, AgentDyn, and DecodingTrust-Agent Platform (DTAP) tasks across multiple victim models and agent harnesses. MetaGrail achieves state-of-the-art overall defense among evaluated baselines, with a sample-weighted attack success rate (ASR) of 2.01% and utility of 87.87%. Averaged across two guardrail backbones, auditing a proposed tool call on benign tasks takes 1.67 s with test-time adaptation. The security knowledge base generalizes across domains and execution contexts and remains useful with a different guardrail backbone, even when the victim model changes."
+  },
+  {
+    "title": "ProvMem: An Authority-to-Commit Monitor for Persistent-Memory LLM Agents",
+    "url": "http://arxiv.org/abs/2612.31089v1",
+    "arxiv_id": "2612.31089v1",
+    "authors": [
+      "Xu Zheng",
+      "FeiYu Wu",
+      "YiMing Dai",
+      "Zhuocheng Wang",
+      "Hui Li"
+    ],
+    "published": "2026-12-17T13:01:13+00:00",
+    "summary": "Persistent-memory LLM agents reuse past observations and summaries when proposing durable actions. Authentic records alone cannot establish current authority for an exact operation, target, payload, and execution context. Current authority alone cannot justify a material change to the proposal.   ProvMem is an application-layer monitor that verifies current evidence or reconstructs provenance through a trusted resolver, checks exact issuer-key grants, and authorizes the complete action. It automatically executes only exact or canonically equivalent proposals. Material changes require fresh, version-bound confirmation. An isolated executor rechecks the typed authority certificate, snapshot, confirmation, nonce, and idempotency key in the PostgreSQL transaction that records the outcome.   Recovery-Enabled IFC and Always-Resolve Exact match ProvMem on several safety and task outcomes. In a post-hoc audit of 1,800 terminal-matched artifact pairs, both Recovery-Enabled IFC and ProvMem artifacts supported verification of the exact action, context, checked snapshot, and effect binding. Only the ProvMem artifacts supported reconstruction of the exact issuer grant and complete provenance closure. An earlier rewrite rule produced 2,100 authorized but proposal-incompatible commits. Canonical rewriting with version-bound confirmation produced zero in the deterministic suite. All 670 benign ProvMem commits in the frozen replay carried the expected certificate. Confirmation binding was tested separately on 4,200 fault cases and 300 controls. Only 27 of 654 targeted continuations produced a parser-valid action. Results apply to synthetic domains, registered tools, recorded provider configurations, and an application-layer trusted computing base."
   },
   {
     "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
