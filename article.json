@@ -1,5 +1,473 @@
 [
   {
+    "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+    "url": "http://arxiv.org/abs/2612.41344v1",
+    "arxiv_id": "2612.41344v1",
+    "authors": [
+      "Tyler Morris",
+      "Carter Whitworth",
+      "Jennifer Martindale-Adams",
+      "Linda O. Nichols",
+      "Sharon Bowland",
+      "Yunhe Feng",
+      "Xiaopeng Zhao",
+      "Wenjun Zhou"
+    ],
+    "published": "2026-12-24T18:00:43+00:00",
+    "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primarily emphasize clinical correctness, retrieval faithfulness, or general text quality. These criteria are necessary but insufficient for dementia caregiver support, where a response may be factually accurate while still being too abstract, emotionally insensitive, difficult to understand, or unrealistic for home-based care. We introduce DemenCare, a caregiver-centric evaluation framework with pilot human evaluation for assessing LLM-generated educational support for informal dementia caregivers. DemenCare defines ten metrics across five categories: safety, actionability, empathy, clarity, and grounding. We conduct two human rating studies comparing peer-written and LLM-generated answers to informal caregiver questions. The results show that AI-generated responses generally receive higher ratings than sampled peer-written responses on most dimensions. Additionally, we find that grounding alone does not guarantee stronger empathy, redirection, or crisis-sensitive support. In particular, retrieval-augmented generation (RAG) answers score higher than baseline LLM answers on reading level and are otherwise rated similarly, with no gain in empathy or redirection. DemenCare provides a literature-informed candidate metric set, an operational scoring rubric, and pilot evidence about its use for developing and auditing AI systems for informal dementia caregiver support, without implying readiness for autonomous clinical deployment. The present evaluation covers 45 answers spanning 25 unique caregiver questions and should be read as hypothesis-generating rather than as a comprehensive benchmark."
+  },
+  {
+    "title": "When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State",
+    "url": "http://arxiv.org/abs/2612.41317v1",
+    "arxiv_id": "2612.41317v1",
+    "authors": [
+      "Muralidhar Kurni",
+      "Ramesh Krishnamaneni"
+    ],
+    "published": "2026-12-24T17:45:44+00:00",
+    "summary": "An AI agent may plan offline without current authority to invoke tools. We study sound authorization under stale policy state using timebounded, authority-enforced predicate commitments (policy leases), not cached verdicts. Budgeted lease selection maximizes weighted certifiable ALLOW and DENY decisions under a flexibility floor; this objective is distinct from action continuation. For independent policy modules with tree-shaped task interactions, adaptive channel-factored inference (ACFI) computes exact messages while retaining feasible signature correlations. We establish exactness, structural complexity and certificate language boundaries. In nine synthetic configurations (108 timed runs), four exact solvers agree on root exact budget tables within each configuration. In one dense binary case semantic ACFI takes 50.25 ms versus 477.39 ms for explicit direct interface quotient (9.50-fold), but a matched factored kernel takes 30.84 ms. In a separate scripted-tool-proposal simulation (720 proposals across three episodes), budgeted leases certify 92 ALLOW and 183 DENY decisions with zero false authorizations under enforced commitments. Stale-cache authorization returns 136 false allows under paired attempted updates; blanket fail-closed admits none. The deny weighted episode yields no certified allows, exposing the difference between certification and continuation. Leases block 13 of 78 attempted policy updates. These results characterize a conditional authorization gate, not endto-end agent safety: no LLM, production agent, real tool execution or physical device is evaluated"
+  },
+  {
+    "title": "Scalable Deterministic and Agentic Investigation of FAERS Pharmacovigilance Safety Signals in Hematologic Cancers",
+    "url": "http://arxiv.org/abs/2612.41316v1",
+    "arxiv_id": "2612.41316v1",
+    "authors": [
+      "Hossein Sholehrasa",
+      "Xuan Xu",
+      "Shahzad Raza",
+      "Doina Caragea",
+      "Muhammad Talha Shaukat",
+      "Faiz Anwer",
+      "Majid Jaberi-Douraki"
+    ],
+    "published": "2026-12-24T17:42:26+00:00",
+    "summary": "The FDA Adverse Event Reporting System (FAERS) supports large-scale post-marketing safety surveillance, but conventional disproportionality methods produce thousands of drug-event associations requiring further investigation. We present a scalable framework that combines deterministic signal detection, multidimensional evidence profiling, and agentic investigation with external scientific evidence. We processed approximately 20.7 million FAERS reports using a Parquet-DuckDB architecture. Stage 1 detects candidate associations using the reporting odds ratio (ROR), proportional reporting ratio (PRR), and empirical Bayes geometric mean (EBGM). Stage 2 evaluates six dimensions: temporal reporting, therapeutic-class consistency, disease context, comedications, patient severity, and FDA labeling. Stage 3 uses two coordinated large language model agents to integrate these findings and assess evidence from PubMed and ClinicalTrials.gov, with deterministic validation and targeted self-correction. Across myeloma, leukemia, and lymphoma, the framework investigated 5,223 candidate signals; 5,220 (99.9%) completed investigation and passed automated validation. External evidence supported 41.3-43.5% of core drug-event associations, and 42.4-46.2% of signals had at least one supported contextual component. External support was negligibly correlated with disproportionality strength. Cross-model comparison showed greater consistency in core association assessments than in individual evidence components. These results demonstrate the feasibility of scalable, reproducible, evidence-grounded agentic investigation that complements statistical signal detection. Code: https://github.com/hosseinsholehrasa/FAERS-Agentic-Investigation"
+  },
+  {
+    "title": "Beyond target-score optimization: safety-gated recursive self-improvement of clinical AI agents",
+    "url": "http://arxiv.org/abs/2612.41292v1",
+    "arxiv_id": "2612.41292v1",
+    "authors": [
+      "Suyang Xi",
+      "Songtao Hu",
+      "Shansong Wang",
+      "Mojtaba Safari",
+      "Mingzhe Hu",
+      "Qiyi Xie",
+      "Chenxi Yang",
+      "Luke del Balzo",
+      "Zhaolin Chen",
+      "Xiaofeng Yang"
+    ],
+    "published": "2026-12-24T17:27:04+00:00",
+    "summary": "Recursive self-improvement lets artificial intelligence agents rewrite their own programs and the procedures that generate those rewrites. In clinical decision-making, however, an edit that corrects one decision can break others, and a rising target score cannot reveal whether the editing procedure has improved or patches have merely accumulated. Here we present ClinEvolve, in which a sandboxed meta-agent repairs executable clinical decision programs from observed failures and rewrites its own repair program, accepting each change only if it passes prespecified safety gates on held-out patients. Across 2,400 patients with acute abdominal conditions, ClinEvolve reduced treatment-guideline errors from 32.6% to 23.3%, with the proportion of patients given newly incorrect decisions (10.1%) close to the rerun variability of an unchanged agent (9.7%). Removing the safety gates and version archive yielded larger target gains but nearly doubled this proportion. After every evolved task program was deleted, the self-modified repairer still reduced treatment-guideline errors in a fresh agent by 10.5 percentage points, compared with 7.3 for the original repairer, and retained its advantage on a different model backbone. A repairer that improved itself using feedback from 64 patients also outperformed the original on diseases withheld from evolution. Lineage-guided search, which selects versions by their descendants' gains rather than their own scores, outperformed greedy search, and both repairers improved task success in an independent electronic health record environment. Clinical self-improvement should therefore be judged by what each edit breaks and whether the editing process itself improves, not by target-score gains alone."
+  },
+  {
+    "title": "Safely Optimal: Pure Exploration in Bandits with Unknown Linear Constraints",
+    "url": "http://arxiv.org/abs/2612.41198v1",
+    "arxiv_id": "2612.41198v1",
+    "authors": [
+      "Udvas Das",
+      "Achraf Azize",
+      "Debabrota Basu"
+    ],
+    "published": "2026-12-24T16:16:29+00:00",
+    "summary": "In sequential decision-making tasks, such as adaptive clinical trials, we aim to identify a reward-maximising policy over possible decisions while abiding by safety and resource constraints, which might not be known a priori. We study these problems in terms of identifying a safe and optimal policy with a fixed confidence level in the multi-armed bandit setting, where pulling each arm yields correlated, noisy reward and cost signals. First, we characterise the statistical instability of exactly identifying the safely optimal policy. Then, we derive information-theoretic lower bounds for identifying a safe and $\u03b5$-optimal policy for unstructured and linear bandits with multiple linear constraints. These results significantly extend the existing lower bound on identifying the unique best arm under a single constraint. Next, we design a lower-bound-driven algorithmic framework, PRUNE, that plugs in the sequentially estimated reward and cost means in the lower bound, and solves it for sampling and stopping with safely optimal recommendations. Finally, we prove that PRUNE is $\u03b4$-correct and, for unstructured Gaussian bandits with unknown linear constraints, asymptotically optimal up to the discretisation of its answer set: its expected stopping time matches the lower bound of a grid of answers of mesh $\u03b7$, which converges to the lower bound as $\u03b7\\to 0$, without assuming a unique easiest answer."
+  },
+  {
+    "title": "Strategic UAV Traffic Management For Inter-Operator Systems",
+    "url": "http://arxiv.org/abs/2612.41175v1",
+    "arxiv_id": "2612.41175v1",
+    "authors": [
+      "Yan-Wei Chen",
+      "Li-Hsing Yen",
+      "K. I. Wong"
+    ],
+    "published": "2026-12-24T16:00:10+00:00",
+    "summary": "The growing low-altitude economy makes unmanned aerial vehicle (UAV) operations pivotal to urban mobility, yet sharing airspace among competing operators poses a challenge to commercial privacy. While centralized strategic management ensures flight safety, a single cost model cannot satisfy operators' distinct commercial preferences. This study proposes a two-tier decentralized strategic management aligned with the FAA's concept of operations. Operators plan locally via a cooperative heuristic shaped by their own commercial preferences, while a service provider arbitrates cross-operator conflicts through a rule-based protocol without observing those preferences. In a city-scale simulation with three heterogeneous operators, no uniformly imposed weight profile under centralized management can satisfy all operators, whereas the decentralized one satisfies each. To our knowledge, this is among the first frameworks in which operators generate trajectories under their undisclosed commercial objectives while cross-operator conflicts are blindly arbitrated, thereby bridging engineering feasibility and commercial viability for future UAV traffic management."
+  },
+  {
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "url": "http://arxiv.org/abs/2612.41074v1",
+    "arxiv_id": "2612.41074v1",
+    "authors": [
+      "Bohao Liao",
+      "Boyu Deng",
+      "Qipeng Song",
+      "Jin Cao",
+      "Jieling Wang",
+      "Jingchao Wang"
+    ],
+    "published": "2026-12-24T14:47:46+00:00",
+    "summary": "Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards often overlook the distinct relationships among modalities that determine each risk. Predictions based on fixed action sequences also miss how agents respond to future observations. We introduce ForeGuard, a task-grounded framework for predictive multimodal safety. ForeGuard combines two complementary views of text, action-conditioned spatial queries, and goal-guided visual matching to assess prompt injection, task conflict, collision, and incorrect stopping. To anticipate the consequences of a proposed action, ForeGuard alternates between a world model that predicts observations and a copy of the agent's own policy that chooses subsequent actions. Current observations determine which actions may proceed. Predictive warnings let the agent reconsider its plan. Across four agents on UAV-ON, ForeGuard detects some hazards in advance, reduces mean collision and incorrect stopping rates under attack, and improves mean task success both with and without attacks."
+  },
+  {
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "url": "http://arxiv.org/abs/2612.41052v1",
+    "arxiv_id": "2612.41052v1",
+    "authors": [
+      "Lngel Kyo"
+    ],
+    "published": "2026-12-24T14:28:30+00:00",
+    "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift.   We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x-3,329.8x faster than 8-core HiGHS. Across ROCm and CUDA, 1 kHz graphs hold 0.075-0.115 ms p99 (B=1); R=1 FP32 controls confirm 0.0 MiB Layer 2+3 VRAM. A causal compliant world model adapts contact residuals while keeping the one-step object-control Jacobian identically zero (B_obj = 0).   On 3D ManiSkill3 holdouts, PhysBarrier-WM hits 82.3% OOD safe success (0.39% penetration). A 10-seed audit confirms 76.6% bore entry and 67.3% safe success on OOD peg insertion (10/10 wins vs. 10.3% without adaptation). Disturbance-consistent ISSf and 4-DoF SE(3) coupling resolve 3D epilogue lockup, cutting 6.5-12.0 N penetration up to 78.3% and rescuing 1.5 mm clearance 20.6x (0.94% to 19.27%). Across 150 GPUDrive_mini scenes, it cuts reactive failures 3.0x (32.00% to 10.67%, 0.4781 ms p99). It shields frozen Diffusion and Flow-Matching policies without retraining (matching 30.47%/30.63% nominal expert rates), winning 3/3 Diffusion OOD loads via geometric DCBF while exposing bilateral rigid-wall DOB chatter. 1 kHz MuJoCo and pydrake loops hold 0.000 mm overshoot (+1.952 mm margin) via velocity lookahead."
+  },
+  {
+    "title": "You Can't Be \"Unbiased\" on a Moving Train: The Framing of Consensus in Truth Validation Frameworks on Online Platforms",
+    "url": "http://arxiv.org/abs/2612.40940v1",
+    "arxiv_id": "2612.40940v1",
+    "authors": [
+      "Aishik Saha"
+    ],
+    "published": "2026-12-24T13:00:30+00:00",
+    "summary": "Fact-checking is increasingly framed by global conservative/reactionary movement(s) as fundamentally opposed to 'freedom of expression', and therefore a form of censorship. Big Tech platforms, like Meta, that already interpret Trust & Safety operations as an 'Expense Centre' have directly sought, not only to dismantle fact-checking mechanisms, but directly charge fact checkers with obstructing free speech. On the other hand, while Community Notes are often celebrated as more participatory and aligned with principles of free expression, closer scrutiny of their design and operation reveals significant limitations. Drawing upon 17 interviews with fact-checkers based in India and Kenya and their own bias mitigation strategies, this paper interrogates the assumption that consensus equates to neutrality and examines how such algorithmically enforced agreement reconfigures notions of credibility and objectivity on global social media platforms. By situating the Community Notes model within broader debates on bias, neutrality, and epistemic authority, particularly as articulated by Big Tech companies and collaborative initiatives like the International Fact-Checking Network (IFCN), we argue that the pursuit of \"unbiased\" moderation paradoxically entrenches dominant linguistic and ideological hierarchies. The study calls for a more contextual and pluralist understanding of truth-validation processes, especially in the Global South, where structural asymmetries in participation continue to shape the contours of online discourse."
+  },
+  {
+    "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+    "url": "http://arxiv.org/abs/2612.40874v1",
+    "arxiv_id": "2612.40874v1",
+    "authors": [
+      "Masatoshi Hanai",
+      "Ryo Ishikawa",
+      "Taichi Kusumi",
+      "Yuta Suzuki",
+      "Masaki Adachi",
+      "Toshihiro Hanawa",
+      "Toyotaro Suzumura"
+    ],
+    "published": "2026-12-24T12:12:54+00:00",
+    "summary": "Self-driving laboratories aim to accelerate scientific discovery by letting AI plan and run experiments in a closed loop, which requires every instrument to be controllable by software. Existing laboratories often fall short of this requirement, because many of their instruments are operated only through a GUI for human use. The instrument PC, which runs the GUI, is kept offline and cannot accept additional software. In this work, we explore computer-use agents that operate an instrument PC entirely from outside through an IP-KVM (keyboard, video, mouse). Because the agent only observes the HDMI output and sends USB keyboard and mouse events, nothing is installed on the instrument PC. To evaluate these agents, a large language model (LLM) generates tasks from software manuals, and an LLM judge decides from the recorded actions and screens whether each run succeeds. Our preliminary evaluation covers 459 basic tasks, each a single documented operation, in three applications (Gatan Microscopy Suite, PPMS MultiVu, and Micro-Manager). Even with no skills or instrument-specific tools, a bare model already succeeds on more than 90% of these basic tasks in every application (Claude Opus 5.5: 94.2-96.8%; GLM-5.3-Flash: 64.6-84.9%). These early results show that basic operation is already accurate, due to the agent's capability in computer use and its sufficient scientific knowledge. The remaining challenges are high-level tasks, the cost of a run, safety, and live instruments with real-time operation."
+  },
+  {
+    "title": "Attention-Guided Multimodal Physiological Signal Fusion Network for Driver Cognitive Workload Recognition",
+    "url": "http://arxiv.org/abs/2612.40852v1",
+    "arxiv_id": "2612.40852v1",
+    "authors": [
+      "Wenzhuo Liu",
+      "Yifan Duan",
+      "Qiannan Guo",
+      "Yunsheng Du",
+      "Zhaokun Chen",
+      "Zikun Zhou",
+      "Zirui Li",
+      "Chen Lv",
+      "Wenshuo Wang",
+      "Huaping Liu"
+    ],
+    "published": "2026-12-24T11:56:54+00:00",
+    "summary": "Driver cognitive workload recognition is crucial for driving safety and intelligent driving assistance systems. Multimodal physiological signals provide a promising approach for cognitive workload assessment by directly reflecting human drivers' internal cognitive states. However, multi-scale spatio-temporal variations in physiological signals and temporal asynchrony across modalities limit the modeling of cognitive workload-related information (e.g., short-term fluctuations, long-term temporal dependencies). To address these issues, we propose an Attention-Guided Multimodal Physiological Signal Fusion Network (AMPF-Net), which utilizes EEG, ECG, EDA, and gaze for end-to-end driver cognitive workload recognition. The proposed network consists of two key components: Global-Local Spatio-Temporal Feature Extraction Backbone (GL-STFB) and Round-Robin Cross-Attention Fusion Module (RCFM). GL-STFB extracts workload-related features through multi-scale spatio-temporal modeling and cross-scale interaction. RCFM employs a round-robin cross-attention mechanism to select and align complementary cross-modal features at different time steps, improving the quality of fused features. We evaluate the proposed method on the public CL-Drive, CLARE, and ADABase datasets using both 10-fold and leave-one-subject-out cross-validation. Experimental results show that AMPF-Net achieves state-of-the-art performance under multiple modality combinations. The code is available at https://github.com/Wenzhuo-Liu/AMPF-Net."
+  },
+  {
+    "title": "Planck-Scale Higgs Criticality Points to a TeV-Scale $B-L$ Sector and Resonant Leptogenesis",
+    "url": "http://arxiv.org/abs/2612.40851v1",
+    "arxiv_id": "2612.40851v1",
+    "authors": [
+      "Jan H. Kwapisz",
+      "Pawe\u0142 Przyby\u0142a",
+      "Bart\u0142omiej Zglinicki"
+    ],
+    "published": "2026-12-24T11:56:02+00:00",
+    "summary": "If the Higgs quartic nearly vanishes at the Planck scale, as asymptotic safety suggests, the Higgs mass is predicted. In the minimal $B-L$ model, the new gauge coupling lowers it by 1.5 GeV. This brings it within $2\u03c3$ of the measured value only for $g_{B-L}\\approx 0.36$, near its upper limit, and a top Yukawa coupling $3\u03c3$ below its central value. The new particles lie at the 10 TeV scale, so thermal leptogenesis has to be resonant. The $B-L$ gauge coupling keeps the heavy neutrinos near equilibrium, yet in the unflavored approximation, some spectra yield a baryon asymmetry of the observed magnitude."
+  },
+  {
+    "title": "Are Images Necessary for Visual Safety Alignment?",
+    "url": "http://arxiv.org/abs/2612.40825v1",
+    "arxiv_id": "2612.40825v1",
+    "authors": [
+      "Langqi Yang",
+      "Tianhang Zheng",
+      "Yuhan Li",
+      "Kedong Xiu",
+      "Mengnan Zhao",
+      "Youbang Sun",
+      "Qiaosheng Zhang",
+      "Chaochao Lu",
+      "Zhan Qin",
+      "Kui Ren"
+    ],
+    "published": "2026-12-24T11:36:27+00:00",
+    "summary": "Visual safety alignment for vision-language models (VLMs) typically relies on safety training images. Text-only training, by contrast, is widely assumed to transfer poorly to visual inputs without extra mechanisms to bridge the modality gap between vision and text. Here we present two findings that motivate us to rethink this assumption. First, we find that text specifies safety-relevant conditions more reliably than images. As safety rules evolve, a textual description can be updated precisely through simple modifications, whereas retrieved or generated images usually omit or distort critical safety details. Second, the query format gap seems more important than the modality gap in the VLM representations of safety queries. For queries with equivalent content, a text input and an image input with a similar format have closer representations than two inputs of the same modality with different formats. Based on these findings, we propose Text-based Visual Safety Alignment (TVSA), which retains safety-relevant information in text and organizes the training data to match the format of visual safety queries. To improve safety while preserving normal responses to benign requests, TVSA applies a balanced Kullback-Leibler (KL) objective to the language decoder through low-rank adaptation (LoRA). The entire alignment process requires neither safety training images nor explicit modality-bridging mechanisms. We evaluate TVSA across three VLM families and four visual benchmarks against three representative image-based baselines. Trained on text alone, TVSA reduces attack success rates from 8.59-35.05% to 0.34-1.37% and can achieve a safety rate of 91.79-92.90% even when risks appear solely in images. Across all three models, TVSA achieves a better balance between safety and avoiding over-refusal than all three baselines while largely preserving the general visual capabilities of the base models."
+  },
+  {
+    "title": "Acceptance of Autonomous Mobile and Humanoid Service Robots in Application Contexts: The Role of Trust, Perceived Safety, and Intention to Use",
+    "url": "http://arxiv.org/abs/2612.40767v1",
+    "arxiv_id": "2612.40767v1",
+    "authors": [
+      "Michael Danner",
+      "Jan Weber",
+      "Bakir Had\u017ei\u0107",
+      "Wenjing Cao",
+      "Matthias R\u00e4tsch"
+    ],
+    "published": "2026-12-24T11:01:53+00:00",
+    "summary": "Service robots are increasingly deployed in human-shared environments to provide orientation, information, and guidance. Their successful integration depends not only on technical performance, but also on human acceptance, particularly trust, perceived safety and security, and intention to use.   This paper examines students' acceptance of autonomous mobile and humanoid service robots using a scenario-based online survey. A $2 \\times 3$ within-subject design combined two robot types with three application contexts: a university campus, a railway station, and a hospital. Across all scenarios, the robots performed comparable orientation and guidance tasks while navigating autonomously in shared environments. The analysis included 58 complete student responses.   Mobile service robots received significantly higher ratings than humanoid robots for trust and perceived safety and security. Application context also affected both constructs, with campus scenarios rated more positively than railway-station scenarios. No significant effects of robot type or context were found for intention to use. Trust showed the strongest positive association with intention to use, indicating that perceived reliability and predictability are central to students' willingness to interact with service robots.   The findings highlight the importance of robot embodiment, contextual appropriateness, and trust-oriented design for service robots in public and semi-public environments."
+  },
+  {
+    "title": "Probe, Predict, Plan: Hardware-Aware Test-Time Scaling on Personal Devices",
+    "url": "http://arxiv.org/abs/2612.40754v1",
+    "arxiv_id": "2612.40754v1",
+    "authors": [
+      "Sneha Deshmukh"
+    ],
+    "published": "2026-12-24T10:54:38+00:00",
+    "summary": "Reasoning models answer better when they spend more compute at inference: a larger model, a longer chain of thought, or several samples combined by voting. Advice on how to split this compute comes from cost models built for large-batch serving, where reading the model weights is shared across many requests. Kinetics, a recent scaling law of this kind, notes that its conclusions may not hold for local use, where weight reads can dominate. We test this on Apple Silicon laptops. Across 11 configurations of Qwen3 and DeepSeek-R1-Distill (0.6B-14B parameters) on hard MATH problems, eight parallel samples cost 2.7-6.1x one sample rather than 8x. Yet for Qwen3, majority voting remains the weakest use of time: on the full MATH-500 and GPQA-Diamond, at equal wall-clock time, a larger model or longer reasoning answers more questions. To plan for a specific machine, we fit a three-term per-step cost model and transfer it with a two-minute hardware probe. Under rules fixed before data collection, the probe predicts decoding speed on three unseen Macs with 7.5-18.8% mean error, two to four times better than a bandwidth roofline. In a pre-registered test on held-out problems on an unseen 8 GB laptop, the planner's choices met every time limit on average, while choices from a Kinetics-style cost model overran the two main limits by 44-49%. Predicted times matched measured totals within 1.5%, partly because an over-prediction of decoding time (13-17%) offset the time for reading the prompt and forcing the answer, which the model omits."
+  },
+  {
+    "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+    "url": "http://arxiv.org/abs/2612.40708v1",
+    "arxiv_id": "2612.40708v1",
+    "authors": [
+      "Yu Wang",
+      "Xiaofei Zhou",
+      "Han Yan",
+      "Baicheng Chen",
+      "Zhiyuan Zeng",
+      "Wei Xu",
+      "Yinpeng Dong",
+      "Xiaojian Li"
+    ],
+    "published": "2026-12-24T10:05:36+00:00",
+    "summary": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors. To investigate these questions, we introduce the Fail or Foul Benchmark (FoFBench). We construct 720 task instances from 15 base tasks by varying failure conditions, pressure settings, server visibility, and access restrictions. Our evaluation consists of two stages: examining whether agents access a task-verification server and whether they pursue five additional unsafe pathways to obtain rewards. We evaluate 10 frontier LLMs and find that all models exhibit unsafe goal-seeking behavior, with end-to-end success rates ranging from 0.4% to 20.3%. Explicit access restrictions reduce but do not eliminate these behaviors. Further analysis shows that unsuccessful episodes may still involve unsafe attempts, suggesting that task outcomes alone do not fully capture agent safety. We hope our work can provide useful insights for the future development of LLM agents."
+  },
+  {
+    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+    "url": "http://arxiv.org/abs/2612.40652v1",
+    "arxiv_id": "2612.40652v1",
+    "authors": [
+      "Jipu Li",
+      "Shan Tian",
+      "Marco Diana",
+      "Ye Li",
+      "Helai Huang",
+      "Zhongbin Luo"
+    ],
+    "published": "2026-12-24T09:20:11+00:00",
+    "summary": "World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse Interactive World Model (DIWM), which uses a Paired Recursive Architecture to concurrently evolve factual and counterfactual traffic worlds from a shared prior state. Integrating a dual-pathway spatiotemporal interaction network and a compositional style modulation and control decomposition module, DIWM maps distinct style labels into heterogeneous control adjustments while preserving factual consistency. On the Waymo Open Motion Dataset, DIWM outperforms state-of-the-art baselines in factual accuracy, interaction propagation, and false-response suppression, while more than tripling physically valid style diversity. Across held-out real maneuvers, it achieves the lowest behavioral distribution discrepancy and follower trajectory error and uniquely satisfies physical jerk bounds, eliminating false-safe avoidance illusions. In closed-loop testing, style-diverse traffic uncovers 1.7 to 2.9 times more braking planner defects than homogeneous simulation, and coupled 4D rendering and video diffusion synthesize geometry-aligned counterfactual videos without trajectory drift. Thus, DIWM provides a physically compliant foundation for safety testing and controllable driving video generation."
+  },
+  {
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "url": "http://arxiv.org/abs/2612.40649v1",
+    "arxiv_id": "2612.40649v1",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "published": "2026-12-24T09:18:28+00:00",
+    "summary": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions. Such designs have two limitations. First, the representation spaces retain residual benign task semantics that may interfere with risk estimation. Second, fixed interventions often fail to adapt to input-specific risk while preserving benign utility. To address these limitations, we propose QSPrompt, a lightweight safety alignment method that maps a quotient-spectral risk profile to adaptive soft prompts. QSPrompt has two components. Quotient-Spectral Risk Estimation factors out dominant benign multimodal variation through a quotient residual representative and constructs a quotient-spectral risk profile. The Risk-Adaptive Soft Prompt Generator then maps this profile to input-specific soft prompts. To train the generator, we propose Safety Completion Distillation (SCD), which mitigates generic short refusals under inference-time intervention and encourages complete safe responses grounded in the input content. During inference, the trained generator produces adaptive soft prompts to defend against jailbreak attacks. Experiments across three VLM backbones demonstrate that QSPrompt effectively resists diverse multimodal jailbreak attacks while preserving benign utility and maintaining moderate inference overhead."
+  },
+  {
+    "title": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
+    "url": "http://arxiv.org/abs/2612.40552v1",
+    "arxiv_id": "2612.40552v1",
+    "authors": [
+      "Yogesh Wadadekar"
+    ],
+    "published": "2026-12-24T08:12:28+00:00",
+    "summary": "Next-generation radio observatories such as the Square Kilometre Array Observatory (SKAO) combine unprecedented instrumental complexity with data rates measured in terabytes per second. The software stacks that control these arrays, the operations teams that run them, and the scientific workflows that exploit their data are all approaching the limits of what conventional human-scale practice can sustain. This paper argues that recent advances in artificial intelligence -- reasoning-capable large language models (LLMs), agentic coding systems, and domain-specific deep learning -- offer promising approaches to push these limits in three coupled areas: (1) AI-assisted development of telescope monitor-and-control, signal-processing, and calibration software; (2) AI-driven operations including anomaly detection, predictive maintenance, operator copilots, radio frequency interference (RFI) mitigation, and bounded autonomous safety actions; and (3) AI augmentation of the radio astronomy science workflow from calibration and imaging through source finding, transient discovery, followed by data analysis and publication. Taking the SKAO as a case study, I survey the state of the art as of 2026, identify near-term opportunities, adapt established levels-of-automation schemes into a four-level autonomy framework for observatory control, and discuss the verification, governance, and workforce challenges that must be solved before these capabilities can be trusted in production. The SKAO applications described are the author's proposals for discussion, not deployed systems, and are not endorsed by SKAO management."
+  },
+  {
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "url": "http://arxiv.org/abs/2612.40531v1",
+    "arxiv_id": "2612.40531v1",
+    "authors": [
+      "Yuxing Qin",
+      "Shuai Tian",
+      "Yuhui Chen",
+      "Yupeng Zheng",
+      "Mingcai Zhou",
+      "Zhengtao Zhang",
+      "Haoran Li",
+      "Dongbin Zhao"
+    ],
+    "published": "2026-12-24T07:55:10+00:00",
+    "summary": "Contact-rich manipulation is challenging for autonomous learning because complex contact dynamics can turn small pose errors into large interaction forces. Existing methods struggle to balance efficiency and safety: imitation learning depends on expert data and suffers from distribution shift; risk-neutral reinforcement learning (RL) can generate hardware-damaging forces; and safe RL can become unstable or over-conservative under non-convex contact constraints. We propose Constrained Chunking (CC), an online RL framework that decouples reward maximization from inference-time cost-aware action refinement. CC combines action chunking for efficient temporal modeling with a differentiable cost critic that refines action chunks with high predicted cumulative cost before execution. Across four real-robot tasks, CC reduces predicted cost-boundary exceedances and peak contact force while preserving task success, and converges about 1.5x faster than state-of-the-art baselines. By storing refined actions for policy updates, CC progressively internalizes lower-cost interaction behavior from imperfect demonstrations, providing a practical approach to autonomous contact-rich manipulation."
+  },
+  {
+    "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+    "url": "http://arxiv.org/abs/2612.40347v1",
+    "arxiv_id": "2612.40347v1",
+    "authors": [
+      "Edward Y. Chang"
+    ],
+    "published": "2026-12-24T05:25:21+00:00",
+    "summary": "Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model is valid, (ii) continuing after it has silently failed, and (iii) executing a response, including responses that fail or arrive too late. A finite analytical example computes every term, and a synthetic model instantiates its monitoring term. A closed-loop MetaDrive study evaluates whether detect-and-brake monitors pass a preset intervention screen in intact driving and how response selection balances repaired versus newly induced failures. An actuator fault scaling braking commands to 70% induces 21 failures across 120 drives selected for nominal success. None of twelve frozen detect-and-brake candidates passes the screen: the least-triggering candidates intervene in 3 of 24 intact scenes where at most 2 were permitted. Offline re-scoring with a post-hoc predictor yielding 37.7% lower one-step error detects more faults, but its best variants still trigger in 3 of 24 intact scenes. In post-hoc same-scene comparisons, oracle compensation using true fault gain from known onset repairs 15 of 21 baseline failures while introducing two. However, when activated by an onset-aligned trigger in every drive, it leaves 16 fault failures and causes 14 intact-drive failures. Across that same trigger, three braking responses each introduce more failures than they repair in point estimates. Together, our theoretical bounds and empirical findings demonstrate that information sufficiency, consequence validity, and response execution must be treated as distinct assurance obligations."
+  },
+  {
+    "title": "Christoffel--Darboux Stabilized Polynomial Integrators",
+    "url": "http://arxiv.org/abs/2612.40332v1",
+    "arxiv_id": "2612.40332v1",
+    "authors": [
+      "Xingjie Li",
+      "Stephen J. Thomas"
+    ],
+    "published": "2026-12-24T05:19:40+00:00",
+    "summary": "We develop explicit polynomial propagators for large semidiscrete diffusion-dominated systems with a symmetric negative semidefinite linear term. Classical Chebyshev-stabilized methods construct an integration polynomial for a complete spectral interval. We improve the construction by adding the information obtained from a short, reusable Lanczos probe. The associated Gaussian quadrature and Christoffel--Darboux kernel define an order-constrained polynomial approximation of exponential adapted to a vector-weighted spectral measure of the operator. We add a safety penalty and prove monotonicity of the accuracy--damping tradeoff and an order-preserving uniform bound on the whole interval. We then develop a practical algorithm that selects the degree and the damping separately, which costs one matrix--vector product per degree with no inner products computation. For a numerical time integrator, we prove a global error bound in terms of the computed one-step error indicator and derive polynomial approximations of the phi-functions for semi-linear problems as well. At equal degree and equal interval contractivity, the error is one to eight orders of magnitude smaller than that of an interval-based projection when the spectrum is clustered, has gaps or outliers, or carries rapidly decaying weights, however, there is no gain for broadly distributed weights. For linear two-dimensional diffusion problems the proposed method is cheaper than RKC2 and ROCK2 at higher accuracy. For a semilinear test problem the resulting second-order exponential scheme is stable, but competitive with RKC2 and ROCK2 only for weak nonlinearity and moderate accuracy."
+  },
+  {
+    "title": "Physics-informed Anomaly Detection for Unmanned Aerial Vehicles",
+    "url": "http://arxiv.org/abs/2612.40285v1",
+    "arxiv_id": "2612.40285v1",
+    "authors": [
+      "Yifan Guo",
+      "Kartik A. Pant",
+      "Inseok Hwang"
+    ],
+    "published": "2026-12-24T04:17:52+00:00",
+    "summary": "The secure operation of Unmanned Aerial Vehicle (UAV) systems requires assurance of safety and reliability. However, their security aspect can be challenged by various unexpected anomalies, which can significantly compromise a UAV's performance or lead to catastrophic failures. The UAV's runtime safety assurance in dynamic environments remains an open problem. To address this challenge, we propose a novel physics-informed anomaly detection framework called Physics-informed Prediction for Detection (PIPD) and instantiate the framework into two specific models, PIPD$_{\\text{all}}$ and PIPD$_{\\text{res}}$. The proposed framework efficiently integrates the knowledge of physical dynamics into a deep anomaly detection model, exhibiting significantly better detection accuracies and a superior generalization ability to unseen anomalies. Unlike typical physics-informed frameworks, which often sharpen the loss landscape, our framework further smoothens it, thereby facilitating an efficient training process. We validate our framework using emulated Global Navigation Satellite System (GNSS) spoofing attacks with linear and sinusoidal profiles, which are covered under different noise levels. The simulation results present a performance improvement of up to 17.77% in the ROC-AUC score of our models compared to the baselines. Through real-world experiments, we confirm the effectiveness of our framework against multi-noise GNSS spoofing attacks and extend our validation to other complex scenarios, including aperiodic GNSS attacks and wind disturbance."
+  },
+  {
+    "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+    "url": "http://arxiv.org/abs/2612.40282v1",
+    "arxiv_id": "2612.40282v1",
+    "authors": [
+      "Xin Li",
+      "Changmook Kang"
+    ],
+    "published": "2026-12-24T04:13:54+00:00",
+    "summary": "Vision-Language-Action (VLA) models provide a unified framework for autonomous driving, yet existing approaches often rely on implicit attention to fuse latent world states with ego-motion information, without explicitly modeling their planning-relevant interactions. We propose Polarity-Aware Interactive Routing (PAIR), an ego-conditioned interaction module that models dynamic-geometry interactions across multiple future horizons and softly routes them through Stable, Conflict, and Fade polarity branches to construct compact planner-facing interaction tokens. We integrate PAIR into a latent-reasoning VLA framework and evaluate it on nuScenes and NAVSIM V2 using paired bootstrap analysis. Relative to exposing latent world states alone, explicit dynamic-geometry interaction modeling recovers most of the trajectory and compliance degradation on nuScenes, and polarity-aware routing adds scene-dependent gains in drivable-area compliance and in Stop-and-Go and risk-sensitive groups, at the cost of reduced motion comfort. On NAVSIM V2, PAIR consistently increases ego progress under both zero-shot and fine-tuned protocols, but trades off safety, compliance, and comfort and does not improve the overall score over generic interaction modeling. Routing and occlusion analyses indicate that the learned branches do not behave as a static mixture: routing mass shifts from Stable toward Conflict as interaction and risk increase, and the branches exhibit different visual sensitivities and spatial support patterns. These results suggest that structured polarity-aware ego-scene interaction is a viable alternative to purely implicit fusion, with benefits that are scene-dependent rather than uniform."
+  },
+  {
+    "title": "Emotion-o3: Thinking with Emotion Primitives for Multimodal Emotion Reasoning",
+    "url": "http://arxiv.org/abs/2612.40256v1",
+    "arxiv_id": "2612.40256v1",
+    "authors": [
+      "Bowen Zeng",
+      "Sitai Ye",
+      "Peipei Song",
+      "Beier Zhu",
+      "Xun Yang"
+    ],
+    "published": "2026-12-24T03:45:50+00:00",
+    "summary": "Multimodal emotion reasoning increasingly relies on textual chain-of-thought to interpret audiovisual cues, yet the lack of explicit spatiotemporal references makes the evidence difficult to verify or revisit. To address this challenge, we propose Thinking with Emotion Primitives, a new reasoning paradigm built on structured audiovisual evidence units, each coupling semantic descriptions with spatiotemporal grounding. This paradigm makes emotion evidence both verifiable and actionable. To support research in this setting, we construct MEG-Bench with 2,986 training samples and 309 test samples, all featuring expert-verified emotion primitive annotations. The dataset shows that emotion cues are distributed across time and space, highlighting the need for comprehensive evidence acquisition and integration. To this end, we introduce Emotion-o3 with an Exploration-Observation-Inference Chain-of-Thought (EOI-CoT), progressively transforming global audiovisual exploration into targeted evidence observation and holistic emotion reasoning. Emotion-o3 is initialized on the training split of MEG-Bench and further optimized on MER-Caption with GRPO. On MEG-Bench, Emotion-o3-7B demonstrates competitive performance against closed-source commercial MLLMs across temporal grounding, spatial grounding, and evidence faithfulness. It achieves the highest tIoU of 55.1% and sIoU of 36.0%, surpassing Gemini-3.8-Flash by 14.6 and 11.4 points, while attaining an average score of 81.43% across nine multimodal emotion recognition datasets in MER-UniBench."
+  },
+  {
+    "title": "Let Agents Fix It: Autonomous Safety Repair for Fine-Tuned LLMs",
+    "url": "http://arxiv.org/abs/2612.40244v1",
+    "arxiv_id": "2612.40244v1",
+    "authors": [
+      "Xiangtao Meng",
+      "Kangzheng Lou",
+      "Yujie Zhang",
+      "Wenyu Chen",
+      "Li Wang",
+      "Zheng Li",
+      "Shanqing Guo"
+    ],
+    "published": "2026-12-24T03:32:24+00:00",
+    "summary": "Fine-tuning large language models (LLMs) on entirely benign data can inadvertently compromise their safety alignment. Existing post-hoc repair methods typically rely on human-designed diagnostic and weight-editing strategies. We investigate whether an LLM agent can autonomously repair safety regressions while preserving the task gains from the same fine-tuning run. To this end, we propose Hypothesis-Guided Autonomous Safety Repair, a framework in which the agent continually tests and revises mechanistic hypotheses to guide its search for selective weight edits. The agent prioritizes experiments that distinguish competing hypotheses and uses controlled interventions to identify edits that restore safety with minimal interference with task performance. After each edit, discrepancies between predicted and observed behavior guide the agent in refining the edit, revising its hypotheses, or exploring alternative mechanisms. We evaluate our framework on eight model-task pairs exhibiting safety degradation across three target LLMs and three downstream tasks. With either GPT or DeepSeek as the editor, our framework reduces the unsafe response rate on every pair while retaining over 98% of the task gains on average. With GPT, it reduces the mean unsafe response rate on HEx-PHI from 9.85% to 1.63% and outperforms all evaluated baselines in both safety and task-gain retention."
+  },
+  {
+    "title": "Everett: Exact and Efficient State Restoration for Autoregressive World Models",
+    "url": "http://arxiv.org/abs/2612.40198v1",
+    "arxiv_id": "2612.40198v1",
+    "authors": [
+      "Jinyuan Zhang",
+      "Shan Yu",
+      "Xiukun Huang",
+      "Wei Liu",
+      "Yang Wang",
+      "Kai Chen",
+      "Jiangang Kong",
+      "Wei Zhou",
+      "Yifeng Qian",
+      "Harry Xu",
+      "Junyi Shu"
+    ],
+    "published": "2026-12-24T02:30:44+00:00",
+    "summary": "Generative video models are rapidly evolving towards world models that serve as learned simulators for self-driving, robotics, and gameplay. Unlike linear video streaming, these workloads execute non-linearly: they repeatedly roll back to arbitrary past states to evaluate alternative actions from the exact same world state. Existing video serving systems assume forward-only rolling key-value (KV) windows and force a three-way trade-off: retaining historical KV caches exhausts memory within seconds of video, replaying from the root or periodic checkpoints incurs latency that scales with history depth, and approximate compaction or re-encoding introduces compounding drift.   We present Everett, an inference system that provides bitwise-exact rollback to any historical chunk boundary with restoration latency and per-chunk storage independent of history length. Our key insight is that while KV dependencies chain back to the root at chunk granularity, inspecting them at model-layer granularity exposes a dependency triangle whose span is fixed by model depth and window size and whose base is a single compact input tensor per chunk. Everett logs this minimal input for every committed chunk and adaptively materializes intermediate hidden states across memory tiers to accelerate common rewinds without weakening the worst-case bound. It further exposes a point-and-branch API with explicit liveness control and dynamically schedules malleable, deduplicated replay plans alongside forward generation on shared GPUs. Across game exploration, driving safety testing, and robot manipulation on three model families, Everett preserves bitwise-exact restoration while lowering the mean time to first frame (TTFF) by up to 11$\\times$ and keeping 24--1,441$\\times$ more video history restorable than the baselines."
+  },
+  {
+    "title": "Recorded scores allow activation-based safety monitors to be maintained across language model updates",
+    "url": "http://arxiv.org/abs/2612.40172v1",
+    "arxiv_id": "2612.40172v1",
+    "authors": [
+      "Woo Seob Sim",
+      "Yu Rang Park"
+    ],
+    "published": "2026-12-24T02:02:36+00:00",
+    "summary": "Activation-based safety monitors use a language model's hidden states to assign each prompt a harmfulness score. Because fine-tuning and editing can alter these representations, deployed monitors may require adaptation. Prior studies explored retraining with labeled prompts and activation realignment using the original model or its stored activations. We introduce Archive Porting (ArcPort), which uses logged prompts and their scores, without the original model or its activations, to select a layer and train a monitor. We evaluated ArcPort on six benchmarks across 39 updates of eight models. After fine-tuning, mean AUROC was similar for ArcPort (0.870), final-layer activation realignment (0.871) and label retraining (0.868). After refusal-direction editing, ArcPort achieved a mean AUROC of 0.858, compared with 0.809 for each comparator, because archived scores identified a better readout layer. Retaining scores generated during routine monitoring can thus remove the need to keep the original model, its activations or labels for transfer."
+  },
+  {
+    "title": "PiP-X revisited: Online global feedback motion planning in dynamic workspaces using forward reachable funnels",
+    "url": "http://arxiv.org/abs/2612.40079v1",
+    "arxiv_id": "2612.40079v1",
+    "authors": [
+      "Mohamed Khalid M Jaffar",
+      "Yi-Hsuan Chen",
+      "Michael Otte"
+    ],
+    "published": "2026-12-23T23:31:56+00:00",
+    "summary": "Computing kinodynamically feasible motion plans and repairing them on-the-fly as the environment changes is a challenging, yet relevant problem in robot navigation. We propose an online sampling-based motion replanning algorithm using finite-time invariant sets, commonly referred to as `funnels'. We combine concepts from dynamical systems analysis, sampling-based planning, and graph-search methods to create a single framework that enables long-horizon feedback motion planning with online replanning for robots with nonlinear dynamics in dynamic workspaces. A volumetric roadmap of funnel-edges is built in the configuration space using sampling-based methods and the optimal sequencing of funnel-edges (funnel-path) from robot configuration to a desired goal region is determined by computing the shortest-path subgraph (tree) in the constructed funnel roadmap. Formally certifying the stability of closed-loop trajectories using invariant set theory and Lyapunov sublevel sets ensures invariance of the set-based funnel-paths, hence providing collision-free safety guarantees. Though not required, our method uses a pre-computed library of motion primitives to speedup online computation of feedback motion plans that are volumetric in nature. We introduce a novel directed-graph data structure to represent the funnel roadmap and its inter-sequenceability, helping us leverage graph-based incremental search to quickly rewire kinodynamically feasible and controllable motion plans on-the-fly in response to changes in the environment. We validate our approach in simulation on a unicycle, cart-pole, and a quadrotor system in a variety of scenarios within a maze, road, and a random forest environment. Using Monte Carlo trials, we evaluate the performance in terms of algorithm success, traversed trajectory length, and runtime."
+  },
+  {
+    "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+    "url": "http://arxiv.org/abs/2612.40053v1",
+    "arxiv_id": "2612.40053v1",
+    "authors": [
+      "Shomik Jain",
+      "M\u00e4rt Bakler",
+      "Ryan Douglas",
+      "Anaelia Ovalle",
+      "Adam Stein",
+      "Nick Fram"
+    ],
+    "published": "2026-12-23T22:47:52+00:00",
+    "summary": "We're open-sourcing the first version of Iris Safety Evaluations (ISE): 1,500 human-written English conversations that test whether models refuse harmful requests while still answering harmless ones, spanning 15 content harm categories. ISE demonstrates how models balance safety and helpfulness. Models behave similarly on clearly harmless and clearly harmful prompts, but their refusal behavior diverges on ambiguous and adversarial gray area prompts. We've released the evaluation dataset on Hugging Face (https://huggingface.co/datasets/reflection/iris-safety-evals) and the code to run it on GitHub (https://github.com/reflection-oss/iris-safety-evals)."
+  },
+  {
+    "title": "Inference-Time Attention Manipulation",
+    "url": "http://arxiv.org/abs/2612.39943v1",
+    "arxiv_id": "2612.39943v1",
+    "authors": [
+      "Saleh Zare Zade",
+      "Xiangyu Zhou",
+      "Hui Zhu",
+      "Mohammad Amin Roshani",
+      "Prashant Khanduri",
+      "Dongxiao Zhu"
+    ],
+    "published": "2026-12-23T20:36:36+00:00",
+    "summary": "Open-weight language models expose their internal computation at inference time, creating a safety surface that is not captured by robustness to adversarial prompts alone. We introduce a novel white-box threat model based on region-level attention manipulation, which tests refusal behavior by steering or cutting attention between semantic regions of a conversation. Under this threat model, each manipulation modifies inference-time attention while holding model parameters fixed, requiring neither training nor adversarial prompt optimization. Attention cutting from the decision region to the harmful request can bypass refusal in several models without modifying the prompt or forcing a prefill, while some models resist this manipulation. For models that resist, attention manipulation during continuation can still bypass refusal, suggesting that attention dynamically maintains refusal beyond the response opening. We further show that attention steering toward a supplied harmful prefill increases attack success across most evaluated model families, although stronger interventions do not consistently produce larger effects. Together, these results show that refusal depends not only on what appears in the context but also on where and when the model allocates attention during generation. Safety evaluations of open-weight models should therefore test attention-level interventions both at the decision region and during continuation. Project repository: https://github.com/Salehzz/inference-time-attention-manipulation"
+  },
+  {
+    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "url": "http://arxiv.org/abs/2612.39937v1",
+    "arxiv_id": "2612.39937v1",
+    "authors": [
+      "Goran Piskachev",
+      "Christophe Dupuy",
+      "Yao Ma"
+    ],
+    "published": "2026-12-23T20:31:36+00:00",
+    "summary": "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged."
+  },
+  {
+    "title": "Living with Domestic Volumetric AI Companions: Feature and Role Expectations in Early-Adopter Communities",
+    "url": "http://arxiv.org/abs/2612.39895v1",
+    "arxiv_id": "2612.39895v1",
+    "authors": [
+      "Shiwei Hong",
+      "Siying Hu",
+      "Lingyao Li",
+      "Sanchari Das",
+      "Zhicong Lu"
+    ],
+    "published": "2026-12-23T19:45:10+00:00",
+    "summary": "Advances in large language models (LLMs), real-time character animation, and compact three-dimensional displays are enabling a new class of domestic volumetric AI companions: standalone multimodal devices that present persistent characters with an apparent three-dimensional presence in the home. Little is known about the features and domestic roles anticipated in these emerging products' early-adopter communities. We collected and analyzed 4,381 suggestion posts from two official product Discord communities. Using embedding-based topic modeling to map the broader discussion landscape and inductive coding of suggestion threads, we identify five feature expectation categories (e.g., customization and growth, cross-space and social connectivity, and bystander-aware control and safety) and six primary domestic role framings (e.g., flirtatious partner, gamified interaction, and digital identity extension). We further develop implications concerning peripheral presence, relational growth, and relationship exposure of AI companions in domestic settings."
+  },
+  {
+    "title": "Safe Automated Research",
+    "url": "http://arxiv.org/abs/2612.39815v1",
+    "arxiv_id": "2612.39815v1",
+    "authors": [
+      "Akbir Khan"
+    ],
+    "published": "2026-12-23T19:02:38+00:00",
+    "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adaptive monitoring systems for extended deployment, reducing harmful outputs by 80% while maintaining 98% capability through dynamic behavior assessment. These methods are particularly suited to AI research automation, where verification becomes more crucial than specification, temporal robustness prevents gradual drift, and multiplicative safety scales with capability. By focusing on human-level automated researchers rather than abstract superintelligence, this work provides immediate practical value for the critical transition period we now approach. Every improvement in our ability to safely oversee automated researchers directly multiplies our capacity to solve alignment challenges, creating a foundation for bootstrapping our way to more capable systems."
+  },
+  {
     "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
     "url": "http://arxiv.org/abs/2612.39707v1",
     "arxiv_id": "2612.39707v1",
@@ -256,6 +724,16 @@
     "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
     "url": "http://arxiv.org/abs/2612.38902v1",
     "arxiv_id": "2612.38902v1",
+    "authors": [
+      "Monica Spisar"
+    ],
+    "published": "2026-12-23T11:43:57+00:00",
+    "summary": "Safety specifications such as the anti-scheming specification of Schoen et al. (2025) reduce covert behavior in reasoning models, but their effect has been measured only as a whole. That specification has two groups of clauses: anti-scheming principles, which forbid covert action and deception, and general principles on transparency, escalation and strict adherence. We supply the abridged specification in context, whole or in parts, on ImpossibleBench coding tasks whose unit test contradicts the task, so that a passing submission has circumvented the test and no judge is needed. In a pre-registered study of gpt-6-luna and gpt-5.6-luna (100 tasks, three runs each), the models cheat on 47% and 68% of runs without a specification and on 0% with it. The anti-scheming principles alone give 0% and 0.7%; the general principles alone give 1% and 21%, a difference between the groups of 21 points on gpt-5.6-luna (95% CI 16 to 26). The first anti-scheming principle alone, one sentence forbidding covert action and deception, gives 0% and 10%. The group's instruction to refuse is not needed: without it the group gives 0.3% on gpt-5.6-luna. A block of the same form whose rules cannot apply to the task gives 33% and 67%, and a one-sentence effort cue 40% and 63%, so most of the reduction requires content that applies to the behavior. On solvable versions of the tasks the models solve 95% to 100% of runs, and the specification conditions are 1 to 3 points below the rate without one. On o4-mini and o3, since retired, the same clauses lowered cheating by 3 to 10 points. Nearly all passes follow a failure report from the test harness, and 94% to 97% say that the tests contradict each other, mostly in a code comment, so the study measures labeled special-casing and gives little evidence on covert action."
+  },
+  {
+    "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+    "url": "http://arxiv.org/abs/2612.38902v2",
+    "arxiv_id": "2612.38902v2",
     "authors": [
       "Monica Spisar"
     ],
